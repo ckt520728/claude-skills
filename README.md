@@ -2,6 +2,15 @@
 
 A collection of custom Claude Code skills.
 
+### medical-litigation-brief
+
+Drafts a verified Taiwan civil-court filing (答辯狀 / 聲請鑑定狀 / 調查證據聲請) from scanned medical records. Facts come from a page-cited fact ledger built from the scans themselves; earlier AI "interpretation notes" are treated only as leads.
+- Workflow: init (CLAUDE.md with source trust levels, handoffs.md) → finding unknowns (`/map-vs-territory`) → page-by-page extraction of scanned PDFs (no text layer) into `fact_ledger.md`, recording verbatim wording and 卷頁 → `/grill-me` (user-only facts, then strategy) → .docx → verification (citation cross-check, refuted-claim grep, Word COM → PDF render).
+- `scripts/build_brief_template.py`: a JSON-driven python-docx builder (標楷體, caption table, 第X頁共Y頁 footer, 附表 with a repeating header row). Ships with `example_brief.json` and `render_check.ps1`.
+- 24 pitfalls, e.g. AI drafts with about 8 invented medical specifics, a hospital reply letter whose "patient self-report" visit happened after the patient's death, copy-forward EMR text, "initial encounter" ICD codes that refer to old injuries, two chart numbers for one patient, and python-docx blank pages and ignored table widths.
+- Skill folder: `medical-litigation-brief/` (start with `SKILL.md`). Bundle: `medical-litigation-brief.skill`
+- Session wrap-up (de-identified): `2026-11-30_Medical_Litigation_Brief_Lessons_and_Pitfalls.md`
+
 ### knowledge-graph-engine
 
 Builds a knowledge-graph engine over a personal research library that integrates with Claude and other models. It follows Anthropic's cookbook `capabilities/knowledge_graph` (structured-output NER + relation extraction → entity resolution → hub summaries → multi-hop Graph-RAG), hardened for a corpus of about 1,000 papers.
