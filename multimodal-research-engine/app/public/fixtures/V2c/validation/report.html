@@ -1,0 +1,124 @@
+<!doctype html><meta charset="utf-8"><title>ICMOL 研究報告</title><style>body{font:15px system-ui;margin:4%;color:#123747}table{border-collapse:collapse}td,th{padding:6px;border:1px solid #ccc}th{background:#e1f5f2}pre{white-space:pre-wrap}</style><h1>ICMOL · V2c ｜模擬資料</h1><p>僅作工程驗證，不作臨床決策或因果推論。V2c-9e05e3b56bd94194</p><pre>{
+  &quot;input_rows&quot;: 9,
+  &quot;input_subjects&quot;: 3,
+  &quot;valid_rows&quot;: 9,
+  &quot;research&quot;: &quot;BLOCKED&quot;
+}</pre><h2>records</h2><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>subject_id</th>
+      <th>visit_id</th>
+      <th>acquired_at</th>
+      <th>value</th>
+      <th>status</th>
+      <th>delta</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>A</td>
+      <td>U0</td>
+      <td>2026-01-01 00:00:00+00:00</td>
+      <td>2.0</td>
+      <td>可比較</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>A</td>
+      <td>U1</td>
+      <td>2026-01-08 00:00:00+00:00</td>
+      <td>4.0</td>
+      <td>可比較</td>
+      <td>2.0</td>
+    </tr>
+    <tr>
+      <td>A</td>
+      <td>U2</td>
+      <td>2026-01-15 00:00:00+00:00</td>
+      <td>NaN</td>
+      <td>無法採樣</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>B</td>
+      <td>U0</td>
+      <td>2026-01-01 00:00:00+00:00</td>
+      <td>2.0</td>
+      <td>可比較</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>B</td>
+      <td>U1</td>
+      <td>2026-01-08 00:00:00+00:00</td>
+      <td>4.0</td>
+      <td>可比較</td>
+      <td>2.0</td>
+    </tr>
+    <tr>
+      <td>B</td>
+      <td>U2</td>
+      <td>2026-01-15 00:00:00+00:00</td>
+      <td>NaN</td>
+      <td>未檢出</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>C</td>
+      <td>U0</td>
+      <td>2026-01-01 00:00:00+00:00</td>
+      <td>2.0</td>
+      <td>可比較</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>C</td>
+      <td>U1</td>
+      <td>2026-01-08 00:00:00+00:00</td>
+      <td>4.0</td>
+      <td>可比較</td>
+      <td>2.0</td>
+    </tr>
+    <tr>
+      <td>C</td>
+      <td>U2</td>
+      <td>2026-01-15 00:00:00+00:00</td>
+      <td>NaN</td>
+      <td>漏採</td>
+      <td>NaN</td>
+    </tr>
+  </tbody>
+</table><h2>qc</h2><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>row</th>
+      <th>subject_id</th>
+      <th>field</th>
+      <th>reason</th>
+      <th>action</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>4</td>
+      <td>A</td>
+      <td>value</td>
+      <td>無法採樣</td>
+      <td>中斷連線</td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>B</td>
+      <td>value</td>
+      <td>未檢出</td>
+      <td>中斷連線</td>
+    </tr>
+    <tr>
+      <td>10</td>
+      <td>C</td>
+      <td>value</td>
+      <td>漏採</td>
+      <td>中斷連線</td>
+    </tr>
+  </tbody>
+</table>

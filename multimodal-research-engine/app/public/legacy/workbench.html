@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ICMOL · 多模態研究工作台</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#103546;--teal:#00786f;--line:#d7e4e6;--muted:#536d79;--tint:#e6f5f2}
+body{margin:0;color:var(--ink);background:#f5f8fa;font:15px/1.6 system-ui,"Microsoft JhengHei",sans-serif}
+header,nav,article,details,section{background:white;border:1px solid var(--line)}
+header{border-width:0 0 1px}
+main,header>div{max-width:1260px;margin:auto;padding:0 4%}
+header>div,.row,nav,footer,.actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header>div{min-height:74px;padding-block:12px}
+header strong{font-size:23px;letter-spacing:1px}
+aside{margin-left:auto;color:#955306;background:#fff5df;padding:4px 12px;border-radius:6px;font-weight:650;font-size:14px}
+nav{margin-top:26px;border-radius:12px;display:grid;grid-template-columns:repeat(4,1fr);gap:0;overflow:hidden}
+button,select,.btn,a{font:inherit;cursor:pointer;color:var(--teal);font-weight:600;border:1px solid #9bc4c1;background:white;border-radius:7px;padding:9px 16px;text-decoration:none}
+button:hover,a:hover,.btn:hover{background:#f1faf9}
+nav button{border:none;border-radius:0;padding:16px 6px;box-shadow:inset -1px 0 var(--line)}
+nav button[aria-current=true]{background:var(--tint);box-shadow:inset 0 -3px var(--teal)}
+nav span{display:inline-grid;place-items:center;border:1px solid currentColor;border-radius:50%;width:26px;height:26px;margin-right:8px;font-size:14px}
+[aria-current=true] span,.primary{background:var(--teal);color:white;border-color:var(--teal)}
+.primary:hover{background:#005e59}
+:disabled{opacity:.57;color:#58707c;cursor:default}
+.primary:disabled{background:#547b81;color:white}
+select{max-width:100%;color:var(--ink);border-color:#b6cbce;font-weight:500}
+.row{justify-content:space-between;margin:14px 0}
+h1,h2,h3,p{margin:0}
+h1{font-size:27px}h2{font-size:18px;margin-bottom:12px}h3{font-size:15px}
+p,small,footer,#status{color:var(--muted)}
+#status{margin-top:16px;font-size:14px;overflow-wrap:anywhere}
+#status.error{color:#982d12;background:#fff0ea;padding:12px}
+article,section{padding:22px;border-radius:12px;min-width:0;margin-bottom:16px}
+section{display:grid;grid-template-columns:repeat(auto-fit,minmax(125px,1fr));gap:14px}
+section strong{font-size:22px;display:block}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+label{display:block;font-weight:600;margin-bottom:8px}
+#case{width:100%;margin-bottom:12px}
+.actions{margin-top:16px}
+.actions label{margin:0}
+input[type=file]{position:absolute;width:1px;height:1px;opacity:0}
+.btn:focus-within{outline:2px solid var(--teal)}
+#empty{text-align:center;padding:42px 0}
+.scroller{overflow:auto;max-height:340px;border:1px solid var(--line);border-radius:8px}
+table{border-collapse:separate;border-spacing:0;white-space:nowrap;text-align:left;width:100%;font-size:14px;font-variant-numeric:tabular-nums}
+th,td{padding:8px 13px;border-bottom:1px solid #e7edef}
+td{max-width:370px;overflow:auto}
+th{position:sticky;top:0;background:#eff5f6;font-weight:600;z-index:1}
+tr:hover{background:#f1fbfa}
+details{padding:12px 16px;margin-top:8px;border-radius:8px}
+summary{cursor:pointer;font-weight:600;overflow-wrap:anywhere}
+details[open]>summary{margin-bottom:10px}
+#mapping select{padding:4px}
+#qc{max-height:345px;overflow:auto}
+.yes,.no{display:inline-block;width:100%;text-align:center;border-radius:4px;background:#cbefe8;color:#075b54}
+.no{background:#ffe7cf;color:#864002}
+.chart{display:block;width:100%;max-height:310px;font:13px system-ui;fill:#456371}
+pre{overflow:auto;font:14px/1.6 monospace}
+footer{font-size:13px;padding:15px 0 32px}
+[hidden]{display:none!important}
+@media(max-width:760px){.grid{grid-template-columns:1fr;gap:0}nav{grid-template-columns:1fr 1fr}article{padding:15px}header>div{gap:6px}aside{font-size:12px}header strong{font-size:18px}.row{gap:8px}}
+#msInput{border-left:4px solid var(--teal);background:#f2fbf9}
+#msInput h2{margin-bottom:4px}
+#msInput .actions{margin-top:10px}
+#proteinInfo{overflow-wrap:anywhere}
+#proteinInfo h2{font-size:22px;margin:0 0 3px}
+#proteinInfo strong{font-variant-numeric:tabular-nums}
+#proteinInfo section{padding:14px;grid-template-columns:1fr 1fr;border-radius:8px;margin:16px 0}
+#proteinInfo small{display:block}
+#proteinInfo .notice{color:#8b4506;background:#fff3dc;padding:6px 10px;border-radius:4px;margin-top:10px}
+.structure{display:grid;grid-template-columns:1.5fr 1fr;gap:22px;align-items:start}
+.structure>div{min-width:0}
+.molecule{background:radial-gradient(ellipse at 44% 40%,#f7fcff,#e9f1f7);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.molecule .row{margin:0;padding:10px 14px;gap:6px;font-size:14px}
+.molecule button{padding:3px 12px}
+.molecule label{margin:0;cursor:pointer}
+#backbone{width:100%;aspect-ratio:1.7;display:block;cursor:grab;touch-action:none}
+#backbone:active{cursor:grabbing}
+#backbone:focus-visible{outline:2px solid var(--teal);outline-offset:-3px}
+#confidence{height:16px;width:100%;display:block;border-radius:3px;margin-top:8px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;color:#345369;font-size:13px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px}
+#residue{font-variant-numeric:tabular-nums;color:var(--ink)}
+@media(max-width:800px){.structure{grid-template-columns:1fr}.molecule .row{font-size:13px}#backbone{aspect-ratio:1.25}}
+.public-note{padding:12px 0 0;color:#345369}header[hidden]{display:none}main{padding-top:4px;padding-bottom:24px}nav{margin-top:12px}
+</style>
+<header hidden><div><svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#00786f"/><path d="M7 24Q14 24 18 17T29 10M7 11Q14 11 18 18T29 25" stroke="white" stroke-width="2" fill="none"/><g fill="#a7f8dd"><circle cx="7" cy="11" r="3"/><circle cx="29" cy="25" r="3"/></g></svg><strong>ICMOL</strong>多模態研究工作台<aside>◈ 模擬資料</aside></div></header>
+<main><p class="public-note">公開版只使用原 repo 的合成資料。品質檢核與結果由原 Python 引擎預先重跑；不接受自訂檔案，不在網頁上重新訓練。</p>
+<nav aria-label="工作流程"><button id="step1"><span>1</span>匯入資料</button><button id="step2"><span>2</span>配對與 QC</button><button id="step3"><span>3</span>實驗設定</button><button id="step4"><span>4</span>結果比較</button></nav>
+<div id="status" role="status"></div>
+<div id="p1">
+<div class="row"><h1>匯入與欄位映射</h1><button class="primary" id="preview" disabled>檢查配對與品質 →</button></div>
+<div class="grid">
+<article><label for="case">驗證案例</label><select id="case"></select><p id="intro"></p>
+</article>
+<article><h2>資料來源</h2><p>選擇原引擎的內建範例，或 repo 隨附的驗收 CSV；兩者結果分開顯示。</p><label for="fixedSource">原始合成資料來源</label><select id="fixedSource"><option value="sample">原工作台內建範例（seed 42）</option><option value="validation">GitHub validation 驗收 CSV</option></select>
+<div class="actions"><button class="primary" id="load">↓ 載入範例</button><input id="file" type="file" hidden disabled aria-hidden="true"><a id="sample">下載範本</a></div></article>
+</div>
+<article><h2>資料預覽</h2><div id="empty"><svg width="76" height="60" viewBox="0 0 76 60" aria-hidden="true"><rect x="8" y="6" width="60" height="46" rx="6" fill="#e6f5f2" stroke="#74afa9"/><path d="M8 20H68M8 35H68M28 20V52M48 20V52" stroke="#74afa9"/><circle cx="60" cy="44" r="13" fill="#00786f"/><path d="M53 44H67M60 37V51" stroke="white" stroke-width="2"/></svg><h3>尚未載入資料</h3><p>載入選定的原始合成資料後，即可預覽內容與核對欄位。</p></div>
+<div id="raw"></div><div id="mapping"></div></article></div>
+<div id="p2" hidden><div class="row"><h1>配對與品質檢查</h1><button class="primary" id="setup">檢視實驗設定 →</button></div>
+<div id="flow"></div><div class="grid"><article><h2>模態可用性</h2><div id="heat"></div></article><article><h2>異常紀錄</h2><div id="qc"></div></article></div>
+<article><h2>配對與特徵預覽</h2><div id="records"></div></article></div>
+<div id="p3" hidden><div class="row"><h1>實驗設定</h1><button id="run" class="primary">查看原引擎輸出</button></div><article id="plan"></article></div>
+<div id="p4" hidden><div class="row"><h1>結果比較</h1></div><article><h2>下載原引擎輸出</h2><div id="downloads" class="actions"></div></article><div id="results"></div></div>
+<footer>ICMOL 2026　／　本機研究用原型　·　模擬資料僅供工程驗證，不能用於臨床決策。</footer>
+</main>
+<script id="display">
+const $=id=>document.getElementById(id)
+const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+const fmt=v=>v==null?'—':typeof v==='boolean'?(v?'✓ 有':'× 缺'):typeof v==='number'?String(+v.toFixed(5)):esc(v)
+const columns=rows=>[...new Set(rows.flatMap(r=>Object.keys(r)))]
+function table(rows,keys=columns(rows),render=fmt){
+ if(!rows.length)return '<p>無可用資料</p>'
+ return '<div class="scroller"><table><thead><tr>'+keys.map(k=>'<th>'+esc(k)+'</th>').join('')+'</tr></thead><tbody>'+rows.map((r,i)=>'<tr>'+keys.map(k=>'<td>'+render(r[k],k,i)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>'
+}
+const block=(title,content)=>'<article><h2>'+esc(title)+'</h2>'+content+'</article>'
+const fold=(title,content)=>'<details><summary>'+esc(title)+'</summary>'+content+'</details>'
+const stats=obj=>'<section>'+Object.entries(obj).filter(([,v])=>v!=null).map(([k,v])=>'<div><small>'+esc(k)+'</small><strong>'+fmt(v)+'</strong></div>').join('')+'</section>'
+</script>
+<script>
+'use strict'
+const cases={
+ V1:['類風濕性關節炎','追蹤 JAK inhibitor 治療前至第 6 個月的蛋白變化。以基線臨床與血清蛋白預測 DAS28-ESR 反應（good＋moderate）。'],
+ V2a:['腎細胞癌質譜','同次手術腫瘤與鄰近組織的蛋白及磷酸化位點 log₂ 差異。限匯出表，未驗證原始譜圖。'],
+ V2b:['透析患者血漿 miRNA','以同次血液生化與血漿 miRNA 比值辨識尿路上皮癌狀態。橫斷面資料無法驗證長期監測。'],
+ V2c:['透析患者尿液 miRNA','依採樣時間查看個人趨勢，遇無效測量時中斷。尿液專屬研究證據待核對。'],
+ V3:['多模態 BrainAge','以健康受試者同次 EEG、ERP、結構 MRI 估計實足年齡（年）。遺傳及認知資料未提供。'],
+ ALL:['七模態整合','整合同一基線的七類資料，辨識模擬二元標籤 target。']
+}
+const code=()=>$('case').value
+const fixture=()=>'../fixtures/'+code()+'/'+$('fixedSource').value+'/'
+let rows=[],expected=[],source='',sample=false,stage=1,unlocked=1,busy=false
+function status(msg,error=false){$('status').className=error?'error':'';$('status').textContent=msg}
+function show(n){
+ stage=n
+ for(let i=1;i<=4;i++){
+ $('p'+i).hidden=n!==i
+ $('step'+i).disabled=i>unlocked||busy
+ $('step'+i).setAttribute('aria-current',i===n)
+ }
+ if(window.parent===window)window.scrollTo(0,0)
+}
+for(let i=1;i<=4;i++)$('step'+i).onclick=()=>show(i)
+function reset(){
+ rows=[];unlocked=1;show(1);$('preview').disabled=true;$('empty').hidden=false
+ $('raw').innerHTML=$('mapping').innerHTML=''
+ $('intro').textContent=cases[code()][1]
+ $('sample').href=fixture()+'sample.csv'; $('sample').download=code()+'.csv'
+ status('○ 等待匯入')
+}
+$('case').innerHTML=Object.entries(cases).map(([k,v])=>'<option value="'+k+'">'+k+'　'+v[0]+'</option>').join('')
+const initial=new URLSearchParams(location.search).get('case')
+if(Object.hasOwn(cases,initial))$('case').value=initial
+$('case').onchange=reset; $('fixedSource').onchange=reset
+
+reset()
+async function work(msg,fn){
+ if(busy)return
+ busy=true
+ const controls=[...document.querySelectorAll('button,select,input')].filter(e=>!e.disabled)
+ controls.forEach(e=>e.disabled=true)
+ status('◌ '+msg)
+ try{await fn()}catch(e){status('⚠ '+source+'　'+e.message,true)}
+ finally{busy=false;controls.forEach(e=>e.disabled=false);show(stage);$('preview').disabled=!rows.length}
+}
+function parse(text){
+ const result=[]
+ let line=[],s='',quoted=false,closed=false
+ const invalid=()=>new Error('CSV 第 '+(result.length+1)+' 列，第 '+(line.length+1)+' 欄，請修正引號')
+ text=text.replace(/^\uFEFF/,'')
+ for(let i=0;i<text.length;i++){
+ const c=text[i]
+ if(quoted){
+ if(c!=='"')s+=c
+ else if(text[i+1]==='"'){s+='"';i++}
+ else{quoted=false;closed=true}
+ }else if(c===','||c==='\r'||c==='\n'){
+ line.push(s);s='';closed=false
+ if(c!==','){result.push(line);line=[];if(c==='\r'&&text[i+1]==='\n')i++}
+ }else if(closed)throw invalid()
+ else if(c==='"'){if(s)throw invalid();quoted=true}
+ else s+=c
+ }
+ if(quoted)throw invalid()
+ if(line.length||s||closed)result.push([...line,s])
+ if(result.length<2)throw Error('請加入標題及資料列')
+ const h=result[0]
+ if(new Set(h).size!==h.length||h.some(k=>!k.trim()))throw Error('第 1 列請填入唯一且非空的欄名')
+ result.forEach((r,i)=>{if(r.length!==h.length)throw Error('第 '+(i+1)+' 列共 '+r.length+' 欄，應為 '+h.length+' 欄，請核對分隔符號')})
+ return result
+}
+function load(file){
+ reset();sample=!file;source=code()+'.csv · '+$('fixedSource').selectedOptions[0].textContent
+ work('正在讀取資料…',async()=>{
+ const resp=await fetch(fixture()+'sample.csv')
+ if(!resp.ok)throw Error('無法載入選定的合成資料（HTTP '+resp.status+'）')
+ const template=parse(await resp.text())
+ expected=template[0]
+ const parsed=file?parse(new TextDecoder('utf-8',{fatal:true}).decode(await file.arrayBuffer())):template
+ const h=parsed[0]
+ if(h.length!==expected.length)throw Error('第 1 列需 '+expected.length+' 欄，請對照範本，缺少 '+expected.filter(k=>!h.includes(k)).join('、')+'，多出 '+h.filter(k=>!expected.includes(k)).join('、'))
+ rows=parsed;$('empty').hidden=true
+ $('raw').innerHTML='<p>'+esc(source)+' · '+(rows.length-1)+' 筆 × '+h.length+' 欄，預覽前 8 筆</p>'+table(rows.slice(1,9).map(r=>Object.fromEntries(h.map((k,i)=>[k,r[i]]))),h)
+ $('mapping').innerHTML='<details '+(file?'open':'')+'><summary>欄位映射 · '+h.length+' 欄</summary>'+table(h.map(k=>({'來源欄位':k,'研究欄位':k})),['來源欄位','研究欄位'],(v,k)=>k==='來源欄位'?esc(v):'<select aria-label="'+esc(v)+'"><option value="">選擇欄位</option>'+expected.map(e=>'<option '+(e===v?'selected':'')+'>'+esc(e)+'</option>').join('')+'</select>')+'</details>'
+ document.querySelectorAll('#mapping select').forEach(e=>e.disabled=true)
+ status('✓ 已載入 '+source+'，欄位映射與原範本相同')
+ })
+}
+$('mapping').onchange=()=>{sample=false;unlocked=1;show(1);status('◌ 欄位已變更，請重新檢查')}
+$('load').onclick=()=>load()
+$('file').onchange=e=>{if(e.target.files.length)load(e.target.files[0]);e.target.value=''}
+async function analyze(preview){
+ const resp=await fetch(fixture()+(preview?'qc.json':'results.json'))
+ if(!resp.ok)throw Error('無法載入原引擎輸出（HTTP '+resp.status+'）')
+ return resp.json()
+}
+$('preview').onclick=()=>work('正在核對訪視、特徵與品質…',async()=>{
+ const d=await analyze(true),s=d.summary
+ $('flow').innerHTML=stats({'輸入受試者':d.subjects,'輸入筆數':d.rows,'通過初檢筆數':s.valid_rows,'已定位觀測':s.mapped_rows,'結構數':s.models,'配對人數':s.paired,'建模候選人數':s.model_subjects,'異常紀錄':d.qc.length})
+ const a=d.availability||d.records.map(r=>r.status!=null?{subject_id:r.subject_id,visit_id:r.visit_id,value:r.value!=null}:{subject_id:r.subject_id,protein:r.log2_protein!=null,phosphosite:r.log2_phosphosite!=null})
+ $('heat').innerHTML=table(a,columns(a),v=>typeof v==='boolean'?'<span class="'+(v?'yes':'no')+'">'+fmt(v)+'</span>':fmt(v))
+ $('qc').innerHTML=d.qc.map(r=>fold('⚠ '+r.subject_id+' · 第 '+r.row+' 列 · '+r.field,'<p>'+esc(r.reason)+'　／　'+esc(r.action)+'。請核對原始欄位與範本。</p>')).join('')||'✓ 未發現異常'
+ $('records').innerHTML=table(d.records)
+ const reg=code()==='V3'
+ $('plan').innerHTML='<h2>'+esc(code()+' · '+cases[code()][0])+'</h2><p>'+cases[code()][1]+'</p><br>'+(d.modalities.length?
+ table([{'項目':'模態','固定方案':d.modalities.join(' · ')},{'項目':'主要指標','固定方案':reg?'MAE（年），越低越好':'AUPRC，越高越好'},{'項目':'切分','固定方案':'完整個案按人切分，測試集 25%，訓練集內 3 折，seed 42'},{'項目':'基準','固定方案':reg?'訓練年齡中位數':'訓練陽性率'},{'項目':'融合','固定方案':'正則化線性、gradient boosting、等權平均與折外 stacking'},{'項目':'不確定性','固定方案':'配對 bootstrap 1,000 次，95% 百分位信賴區間'}]):'描述性分析，不切分或訓練模型。')
+ unlocked=3;show(2);status('✓ '+code()+' 已完成品質檢查 · '+source)
+})
+$('setup').onclick=()=>show(3)
+function plot(points,xname,yname,diagonal=false,line=false){
+ const pts=points.filter(([x,y])=>Number.isFinite(x)&&Number.isFinite(y))
+ if(!pts.length)return '<p>沒有可繪製的觀測值</p>'
+ let xs=pts.map(p=>p[0]),ys=pts.map(p=>p[1])
+ if(diagonal){xs=ys=[...xs,...ys];if(xname==='預測機率')xs.push(0,1)}
+ else ys.push(0)
+ const lo=Math.min(...xs),dx=Math.max(...xs)-lo||1,b=Math.min(...ys),dy=Math.max(...ys)-b||1
+ const X=x=>66+380*(x-lo)/dx,Y=y=>224-192*(y-b)/dy
+ let svg='<svg class="chart" role="img" aria-label="'+esc(yname)+'" viewBox="0 0 490 280"><text x="12" y="16">'+esc(yname)+'</text><text x="255" y="272" text-anchor="middle">'+esc(xname)+'</text>'
+ for(let i=0;i<=4;i++){
+ const x=lo+i*dx/4,y=b+i*dy/4
+ svg+='<path d="M66 '+Y(y)+'H446" stroke="#dae6e7"/><text x="58" y="'+(Y(y)+4)+'" text-anchor="end">'+(+y.toPrecision(3))+'</text><text text-anchor="middle" x="'+X(x)+'" y="246">'+(+x.toPrecision(3))+'</text>'
+ }
+ svg+='<path d="M66 '+(diagonal?224:Y(0))+' L446 '+(diagonal?32:Y(0))+'" stroke="#758f9a" stroke-dasharray="5 4"/>'
+ if(line)svg+='<polyline points="'+pts.map(([x,y])=>X(x)+','+Y(y)).join(' ')+'" fill="none" stroke="#00877c" stroke-width="2"/>'
+ return svg+pts.map(([x,y,id])=>'<circle cx="'+X(x)+'" cy="'+Y(y)+'" r="4.5" fill="#007a72" opacity=".8"><title>'+esc(id)+'　'+fmt(x)+' / '+fmt(y)+'</title></circle>').join('')+'</svg>'
+}
+function render(d){
+ const r=$('results'),reg=d.case==='V3'
+ const files=['report.html','manifest.json','results.json',...['metrics','predictions','comparisons','calibration','coverage','age_bias','contributions','records','qc','proteins','residues'].filter(k=>d[k]?.length).map(k=>k+'.csv')]
+ $('downloads').innerHTML=files.map(f=>'<a download href="'+fixture()+f+'">↓ '+f+'</a>').join('')
+ if(!d.metrics){
+ const urine=d.case==='V2c',k=urine?'delta':'log2_protein'
+ r.innerHTML=block(urine?'尿液 miRNA · 相鄰有效測量變化':'蛋白 · 腫瘤相對鄰近組織',plot(d.records.map((v,i)=>[i+1,v[k],v.subject_id]),'紀錄序號',urine?'變化量':'log₂ 差異'))
+ }else{
+ r.innerHTML=block('共同測試集 · '+(reg?'MAE 越低越好':'AUPRC 越高越好'),'<div id="metrics">'+table(d.metrics)+'</div>')+
+ '<div class="grid">'+block(reg?'實足與預測年齡':'分類校準','<select aria-label="圖表模型" id="model">'+d.metrics.map(m=>'<option '+(m.model==='early'?'selected':'')+'>'+esc(m.model)+'</option>').join('')+'</select><div id="chart"></div>')+
+ block(reg?'殘差 · Brain Age Gap':'個案預測機率','<div id="residual"></div>')+'</div>'+
+ block('配對差異與 95% 信賴區間','<p>融合模型減去參照模型，'+(reg?'負值':'正值')+'代表改善。low 和 high 為區間上下界。</p>'+table(d.comparisons))+
+ block('個案追查 · early','<select aria-label="受試者" id="subject">'+d.predictions.map(p=>'<option>'+esc(p.subject_id)+'</option>').join('')+'</select><div id="person"></div><p>列出截距與非零特徵貢獻，單位為'+(reg?'年':'對數勝算')+'。模型關聯無法證明因果。</p>')+
+ block('模態覆蓋率','<p>若部分模態缺失，fallback 將可用單模態預測等權平均，另行列計。</p>'+table(d.coverage))+
+ (reg?block('年齡層偏差',table(d.age_bias)+fold('early 探索性校正 · 僅用未校正值評分，BAG 不作個人診斷',table(d.bag||[]))):'')
+ $('model').onchange=()=>{
+ const k=$('model').value
+ $('chart').innerHTML=reg?plot(d.predictions.map(v=>[v.actual,v[k],v.subject_id]),'實足年齡（年）','預測年齡（年）',true):
+ plot(d.calibration.filter(v=>v.model===k).map(v=>[v.predicted,v.observed,'n='+v.n]),'預測機率','觀察陽性率',true,true)
+ $('residual').innerHTML=plot(d.predictions.map((v,i)=>[reg?v.actual:i+1,reg?v[k]-v.actual:v[k],v.subject_id]),reg?'實足年齡（年）':'測試個案序號',reg?'預測減實足（年）':'陽性機率')
+ }
+ $('model').onchange()
+ $('subject').onchange=()=>{
+ const id=$('subject').value
+ $('person').innerHTML=table(d.predictions.filter(v=>v.subject_id===id))+table(d.contributions.filter(v=>v.subject_id===id))
+ }
+ $('subject').onchange()
+ }
+ r.insertAdjacentHTML('beforeend',block('研究紀錄',(d.summary.statistics?table(d.summary.statistics):'')+fold('分析摘要','<pre>'+esc(JSON.stringify(d.summary,null,2))+'</pre>')+fold('全部紀錄',table(d.records))))
+}
+$('run').onclick=()=>work('正在載入原引擎結果…',async()=>{
+ const d=await analyze(false)
+ render(d);unlocked=4;show(4);status('✓ 原引擎輸出 · 模擬資料 · '+d.run_id)
+})
+</script></html>

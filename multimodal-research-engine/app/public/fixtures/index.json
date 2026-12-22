@@ -1,0 +1,264 @@
+{
+  "V1": {
+    "sample": {
+      "rows": 246,
+      "subjects": 123,
+      "input_sha256": "407be4b71e7337ad902ba9666f45ae02eb007c5465254be29534d18b370f3f91",
+      "run_id": "V1-a868b0a7bad74c0d",
+      "published_files": [
+        "sample.csv",
+        "qc.json",
+        "results.json",
+        "input.csv",
+        "age_bias.csv",
+        "calibration.csv",
+        "comparisons.csv",
+        "contributions.csv",
+        "coverage.csv",
+        "manifest.json",
+        "metrics.csv",
+        "predictions.csv",
+        "qc.csv",
+        "records.csv",
+        "report.html"
+      ]
+    },
+    "validation": {
+      "rows": 246,
+      "subjects": 123,
+      "input_sha256": "87c88b571e89bb8aa807cca79433e34b47b55cd09c101ff40fa8caf4c8696e82",
+      "run_id": "V1-dd8989ecc4bf49a1",
+      "published_files": [
+        "sample.csv",
+        "qc.json",
+        "results.json",
+        "input.csv",
+        "age_bias.csv",
+        "calibration.csv",
+        "comparisons.csv",
+        "contributions.csv",
+        "coverage.csv",
+        "manifest.json",
+        "metrics.csv",
+        "predictions.csv",
+        "qc.csv",
+        "records.csv",
+        "report.html"
+      ]
+    }
+  },
+  "V2a": {
+    "sample": {
+      "rows": 246,
+      "subjects": 123,
+      "input_sha256": "409819b699088ba3a6e6c9cdf4aeadd99a699eca6a362bb2b03305add499d069",
+      "run_id": "V2a-4b96fc0321774559",
+      "published_files": [
+        "sample.csv",
+        "qc.json",
+        "results.json",
+        "input.csv",
+        "manifest.json",
+        "qc.csv",
+        "records.csv",
+        "report.html"
+      ]
+    },
+    "validation": {
+      "rows": 246,
+      "subjects": 123,
+      "input_sha256": "2c6fe90d0fdfb2b56a8c711232484cea10a2b7e6216e89333bbfe63112fe656e",
+      "run_id": "V2a-6bcecd3a26ac4c7b",
+      "published_files": [
+        "sample.csv",
+        "qc.json",
+        "results.json",
+        "input.csv",
+        "manifest.json",
+        "qc.csv",
+        "records.csv",
+        "report.html"
+      ]
+    }
+  },
+  "V2b": {
+    "sample": {
+      "rows": 123,
+      "subjects": 123,
+      "input_sha256": "9e85c7bf7787bd81ee9c9fb55d601e87fb56c878df66dc6a4a1546f290f81da2",
+      "run_id": "V2b-01536e4bcd424d75",
+      "published_files": [
+        "sample.csv",
+        "qc.json",
+        "results.json",
+        "input.csv",
+        "age_bias.csv",
+        "calibration.csv",
+        "comparisons.csv",
+        "contributions.csv",
+        "coverage.csv",
+        "manifest.json",
+        "metrics.csv",
+        "predictions.csv",
+        "qc.csv",
+        "records.csv",
+        "report.html"
+      ]
+    },
+    "validation": {
+      "rows": 123,
+      "subjects": 123,
+      "input_sha256": "047d5152e8b04d7294d6b9623af96184f9f578c16f16df2d7706d4392b465837",
+      "run_id": "V2b-dd1f3eebab8749c1",
+      "published_files": [
+        "sample.csv",
+        "qc.json",
+        "results.json",
+        "input.csv",
+        "age_bias.csv",
+        "calibration.csv",
+        "comparisons.csv",
+        "contributions.csv",
+        "coverage.csv",
+        "manifest.json",
+        "metrics.csv",
+        "predictions.csv",
+        "qc.csv",
+        "records.csv",
+        "report.html"
+      ]
+    }
+  },
+  "V2c": {
+    "sample": {
+      "rows": 9,
+      "subjects": 3,
+      "input_sha256": "dd7af29a9a52984d24ee74b3f4c92462dbc1adb95ff2af11b24c10ff138327b1",
+      "run_id": "V2c-1003bbd870034a3c",
+      "published_files": [
+        "sample.csv",
+        "qc.json",
+        "results.json",
+        "input.csv",
+        "manifest.json",
+        "qc.csv",
+        "records.csv",
+        "report.html"
+      ]
+    },
+    "validation": {
+      "rows": 9,
+      "subjects": 3,
+      "input_sha256": "4c711150c265a58004277087a6be4b937d7bf8815164750760bb3aaf9ba6151e",
+      "run_id": "V2c-9e05e3b56bd94194",
+      "published_files": [
+        "sample.csv",
+        "qc.json",
+        "results.json",
+        "input.csv",
+        "manifest.json",
+        "qc.csv",
+        "records.csv",
+        "report.html"
+      ]
+    }
+  },
+  "V3": {
+    "sample": {
+      "rows": 123,
+      "subjects": 123,
+      "input_sha256": "2f5a51cb6e0c9c32d4450386ead930228968c8466c885b9f123057636ebe7969",
+      "run_id": "V3-f8cc4a1314d64454",
+      "published_files": [
+        "sample.csv",
+        "qc.json",
+        "results.json",
+        "input.csv",
+        "age_bias.csv",
+        "bag.csv",
+        "calibration.csv",
+        "comparisons.csv",
+        "contributions.csv",
+        "coverage.csv",
+        "manifest.json",
+        "metrics.csv",
+        "predictions.csv",
+        "qc.csv",
+        "records.csv",
+        "report.html"
+      ]
+    },
+    "validation": {
+      "rows": 123,
+      "subjects": 123,
+      "input_sha256": "26058563404c9371ea6ee944e6d8f121ea9176f95db0a1fed82fef3414a2efd7",
+      "run_id": "V3-ebfd780266fa4342",
+      "published_files": [
+        "sample.csv",
+        "qc.json",
+        "results.json",
+        "input.csv",
+        "age_bias.csv",
+        "bag.csv",
+        "calibration.csv",
+        "comparisons.csv",
+        "contributions.csv",
+        "coverage.csv",
+        "manifest.json",
+        "metrics.csv",
+        "predictions.csv",
+        "qc.csv",
+        "records.csv",
+        "report.html"
+      ]
+    }
+  },
+  "ALL": {
+    "sample": {
+      "rows": 123,
+      "subjects": 123,
+      "input_sha256": "5920652ad731017ee0b8c8b5928bd475304b8e672d606831943987b6b6ca8f55",
+      "run_id": "ALL-41081bf4ece44198",
+      "published_files": [
+        "sample.csv",
+        "qc.json",
+        "results.json",
+        "input.csv",
+        "age_bias.csv",
+        "calibration.csv",
+        "comparisons.csv",
+        "contributions.csv",
+        "coverage.csv",
+        "manifest.json",
+        "metrics.csv",
+        "predictions.csv",
+        "qc.csv",
+        "records.csv",
+        "report.html"
+      ]
+    },
+    "validation": {
+      "rows": 123,
+      "subjects": 123,
+      "input_sha256": "fd974a8f1c214d5037ccabef9e81582ca7756e19935bf33bc1fdba5d3f7130d6",
+      "run_id": "ALL-480832e3a6bc4e63",
+      "published_files": [
+        "sample.csv",
+        "qc.json",
+        "results.json",
+        "input.csv",
+        "age_bias.csv",
+        "calibration.csv",
+        "comparisons.csv",
+        "contributions.csv",
+        "coverage.csv",
+        "manifest.json",
+        "metrics.csv",
+        "predictions.csv",
+        "qc.csv",
+        "records.csv",
+        "report.html"
+      ]
+    }
+  }
+}

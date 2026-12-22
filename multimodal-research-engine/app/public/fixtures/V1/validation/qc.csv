@@ -1,0 +1,8 @@
+﻿row,subject_id,field,reason,action
+242,S120,sample_id,重複鍵,隔離
+243,S120,sample_id,重複鍵,隔離
+242,S120,subject_id+visit_id,重複鍵,隔離
+243,S120,subject_id+visit_id,重複鍵,隔離
+245,S121,unit,預期 NPX,隔離
+6,C,visit_id,缺少基線或追蹤,隔離
+246,S122,ptx3,缺值或超出範圍,隔離

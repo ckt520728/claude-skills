@@ -1,0 +1,3968 @@
+{
+  "summary": {
+    "input_rows": 123,
+    "input_subjects": 123,
+    "valid_rows": 123,
+    "genetic": "未提供",
+    "cognition": "未提供",
+    "coverage": {
+      "eeg": 123,
+      "erp": 123,
+      "mri": 120
+    },
+    "model_subjects": 123
+  },
+  "records": [
+    {
+      "subject_id": "A",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 9.932954440732212,
+      "erp": 321.55374804561416,
+      "mri": 3037.217499447132
+    },
+    {
+      "subject_id": "B",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 5.469892023752017,
+      "erp": 287.94436128815335,
+      "mri": 3112.1950588676755
+    },
+    {
+      "subject_id": "C",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 8.618576473475,
+      "erp": 330.4594059131261,
+      "mri": 3572.647686188064
+    },
+    {
+      "subject_id": "S003",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 4.71844170083242,
+      "erp": 309.8353738601963,
+      "mri": 3312.678496143258
+    },
+    {
+      "subject_id": "S004",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 10.802573848327444,
+      "erp": 295.24564908671664,
+      "mri": 3297.696822848305
+    },
+    {
+      "subject_id": "S005",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 7.916859944432685,
+      "erp": 305.0854502775257,
+      "mri": 3454.472181057636
+    },
+    {
+      "subject_id": "S006",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 8.589148152846859,
+      "erp": 302.9993738428766,
+      "mri": 3715.9441685934407
+    },
+    {
+      "subject_id": "S007",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 6.6146949718776415,
+      "erp": 293.67112632066323,
+      "mri": 3631.726063909821
+    },
+    {
+      "subject_id": "S008",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 6.617062607401397,
+      "erp": 311.3325140021654,
+      "mri": 3490.2300372364552
+    },
+    {
+      "subject_id": "S009",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 8.226290130317903,
+      "erp": 315.546468631999,
+      "mri": 3433.1977876033893
+    },
+    {
+      "subject_id": "S010",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 4.7476478369861015,
+      "erp": 296.20865026106384,
+      "mri": 3331.9462150235395
+    },
+    {
+      "subject_id": "S011",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 11.050570915331887,
+      "erp": 276.93347705194503,
+      "mri": 3536.1566645763955
+    },
+    {
+      "subject_id": "S012",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 6.060671217791105,
+      "erp": 296.5786186826433,
+      "mri": 3390.7870365131485
+    },
+    {
+      "subject_id": "S013",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 7.134090845803103,
+      "erp": 324.2996427419424,
+      "mri": 3433.14038619167
+    },
+    {
+      "subject_id": "S014",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 4.491393258427751,
+      "erp": 298.462037971034,
+      "mri": 3313.6733781137
+    },
+    {
+      "subject_id": "S015",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 8.640145014859792,
+      "erp": 318.7261760659566,
+      "mri": 3400.2743739220514
+    },
+    {
+      "subject_id": "S016",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 7.011126146929241,
+      "erp": 296.4762192580501,
+      "mri": 3201.941842262359
+    },
+    {
+      "subject_id": "S017",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 7.982172187436834,
+      "erp": 313.99768550518843,
+      "mri": 3533.133758476691
+    },
+    {
+      "subject_id": "S018",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 7.090162990011095,
+      "erp": 304.3941017626271,
+      "mri": 3122.417773015945
+    },
+    {
+      "subject_id": "S019",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 4.265321332906886,
+      "erp": 294.9714722826609,
+      "mri": 3088.66406640991
+    },
+    {
+      "subject_id": "S020",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 6.199824342988321,
+      "erp": 311.3468483829872,
+      "mri": 3179.24183413448
+    },
+    {
+      "subject_id": "S021",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 6.399202293903672,
+      "erp": 314.9572247283392,
+      "mri": 3036.0465351534435
+    },
+    {
+      "subject_id": "S022",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 6.469595332186179,
+      "erp": 274.98865570414364,
+      "mri": 3453.524029461901
+    },
+    {
+      "subject_id": "S023",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 6.874783431255939,
+      "erp": 327.2701434448441,
+      "mri": 3304.474530689653
+    },
+    {
+      "subject_id": "S024",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 6.819646271063659,
+      "erp": 317.9722740712119,
+      "mri": 3474.907474846948
+    },
+    {
+      "subject_id": "S025",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 5.245005588986944,
+      "erp": 290.4168088773506,
+      "mri": 3246.803207042351
+    },
+    {
+      "subject_id": "S026",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 8.612765918989998,
+      "erp": 292.0472578296226,
+      "mri": 3070.7558588154493
+    },
+    {
+      "subject_id": "S027",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 8.389984394373004,
+      "erp": 330.79440610296786,
+      "mri": 3891.3703758927873
+    },
+    {
+      "subject_id": "S028",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 3.863136125749945,
+      "erp": 309.0839141463607,
+      "mri": 3274.7086299327743
+    },
+    {
+      "subject_id": "S029",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 6.62444182505492,
+      "erp": 317.5813892741357,
+      "mri": 3394.0275600728974
+    },
+    {
+      "subject_id": "S030",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 4.128760026626012,
+      "erp": 288.8461282851852,
+      "mri": 3374.966354502854
+    },
+    {
+      "subject_id": "S031",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 13.366737221469608,
+      "erp": 305.9254572514359,
+      "mri": 3322.1249389387845
+    },
+    {
+      "subject_id": "S032",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 12.997049841997324,
+      "erp": 274.8862155554209,
+      "mri": 3480.8373321463555
+    },
+    {
+      "subject_id": "S033",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 7.336617548718173,
+      "erp": 288.7408974440549,
+      "mri": 3310.584048745081
+    },
+    {
+      "subject_id": "S034",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 5.755297215430907,
+      "erp": 269.5947954657905,
+      "mri": 3085.481592547431
+    },
+    {
+      "subject_id": "S035",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 7.998217669263781,
+      "erp": 299.1805247373014,
+      "mri": 3472.6981405154997
+    },
+    {
+      "subject_id": "S036",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 7.837536144170321,
+      "erp": 333.8797898765592,
+      "mri": 3603.291444445937
+    },
+    {
+      "subject_id": "S037",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 6.185495123179391,
+      "erp": 286.4586199430506,
+      "mri": 3868.4036257258895
+    },
+    {
+      "subject_id": "S038",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 8.421776157436451,
+      "erp": 344.7418773318937,
+      "mri": 3333.720778461799
+    },
+    {
+      "subject_id": "S039",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 5.664711158777221,
+      "erp": 291.8450194949961,
+      "mri": 3286.785988589073
+    },
+    {
+      "subject_id": "S040",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 8.011124604496516,
+      "erp": 315.9169468047276,
+      "mri": 3020.3472891856995
+    },
+    {
+      "subject_id": "S041",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 4.886230852994459,
+      "erp": 281.99848704405395,
+      "mri": 3328.790655686127
+    },
+    {
+      "subject_id": "S042",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 8.56424414734038,
+      "erp": 298.55973421453257,
+      "mri": 3416.896609939649
+    },
+    {
+      "subject_id": "S043",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 13.412847857516644,
+      "erp": 305.9347068427434,
+      "mri": 3351.059681943274
+    },
+    {
+      "subject_id": "S044",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 7.578224698781679,
+      "erp": 276.2975092034082,
+      "mri": 3397.95066280633
+    },
+    {
+      "subject_id": "S045",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 14.294132236553654,
+      "erp": 284.98918796007376,
+      "mri": 3363.063877402666
+    },
+    {
+      "subject_id": "S046",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 6.590870063125437,
+      "erp": 310.9460944012316,
+      "mri": 3122.473452285948
+    },
+    {
+      "subject_id": "S047",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 6.344929947199215,
+      "erp": 272.8643938021985,
+      "mri": 3235.238934920684
+    },
+    {
+      "subject_id": "S048",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 3.6058640372810142,
+      "erp": 262.7673480886719,
+      "mri": 3746.9319523705767
+    },
+    {
+      "subject_id": "S049",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 11.23676646749166,
+      "erp": 346.51454015334184,
+      "mri": 3049.818641920269
+    },
+    {
+      "subject_id": "S050",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 12.440971817243511,
+      "erp": 276.948617820343,
+      "mri": 3317.8020247006552
+    },
+    {
+      "subject_id": "S051",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 7.324429583656618,
+      "erp": 304.3195788942349,
+      "mri": 3194.9812201715604
+    },
+    {
+      "subject_id": "S052",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 7.703416267823086,
+      "erp": 286.74989192784767,
+      "mri": 3472.872067551308
+    },
+    {
+      "subject_id": "S053",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 9.671268780855698,
+      "erp": 310.1775493119358,
+      "mri": 3491.161302222067
+    },
+    {
+      "subject_id": "S054",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 6.419481998346132,
+      "erp": 335.36934387672625,
+      "mri": 3649.730757476192
+    },
+    {
+      "subject_id": "S055",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 5.403641936289833,
+      "erp": 327.2954780347858,
+      "mri": 3487.2760347595126
+    },
+    {
+      "subject_id": "S056",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 10.817526804837968,
+      "erp": 313.40969739481176,
+      "mri": 3221.1267694223493
+    },
+    {
+      "subject_id": "S057",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 7.005952968127611,
+      "erp": 289.9128530168793,
+      "mri": 3336.8651137163124
+    },
+    {
+      "subject_id": "S058",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 11.619685871214145,
+      "erp": 246.39903477751207,
+      "mri": 3329.951983059444
+    },
+    {
+      "subject_id": "S059",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 6.702665855218774,
+      "erp": 266.4541761427804,
+      "mri": 3481.485214666342
+    },
+    {
+      "subject_id": "S060",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 12.769317248658243,
+      "erp": 308.9756474650198,
+      "mri": 3543.196650109008
+    },
+    {
+      "subject_id": "S061",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 9.731941576119304,
+      "erp": 302.1770182434186,
+      "mri": 3651.7014551186335
+    },
+    {
+      "subject_id": "S062",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 15.767065335649235,
+      "erp": 319.37657017556523,
+      "mri": 3671.564705367404
+    },
+    {
+      "subject_id": "S063",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 5.601529857118656,
+      "erp": 317.1225401100847,
+      "mri": 3137.647889558903
+    },
+    {
+      "subject_id": "S064",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 12.277499143691385,
+      "erp": 322.05853285638415,
+      "mri": 3834.54076234695
+    },
+    {
+      "subject_id": "S065",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 8.063103075378047,
+      "erp": 283.1368283683515,
+      "mri": 3362.113753729223
+    },
+    {
+      "subject_id": "S066",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 7.342706116961136,
+      "erp": 293.3267085706825,
+      "mri": 3542.566977570157
+    },
+    {
+      "subject_id": "S067",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 6.8313282991013295,
+      "erp": 312.15719937770376,
+      "mri": 3412.2618810005865
+    },
+    {
+      "subject_id": "S068",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 5.367261226797381,
+      "erp": 287.65620013007094,
+      "mri": 3517.0258805564126
+    },
+    {
+      "subject_id": "S069",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 6.602728896496799,
+      "erp": 249.79896751967848,
+      "mri": 3509.498364698275
+    },
+    {
+      "subject_id": "S070",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 6.455541686085992,
+      "erp": 319.59048331363016,
+      "mri": 3646.846406340867
+    },
+    {
+      "subject_id": "S071",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 8.373283622529831,
+      "erp": 284.8289968864469,
+      "mri": 3391.4532857642744
+    },
+    {
+      "subject_id": "S072",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 10.07841863716299,
+      "erp": 277.45657556836056,
+      "mri": 3361.2711660153723
+    },
+    {
+      "subject_id": "S073",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 7.015591245590594,
+      "erp": 317.3792237655546,
+      "mri": 3702.208037386372
+    },
+    {
+      "subject_id": "S074",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 9.848428531657907,
+      "erp": 316.93923583784715,
+      "mri": 3511.851645265278
+    },
+    {
+      "subject_id": "S075",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 5.3725744176734285,
+      "erp": 353.0339651334576,
+      "mri": 3517.9488928397827
+    },
+    {
+      "subject_id": "S076",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 4.402160983471132,
+      "erp": 275.9379797169645,
+      "mri": 3089.4536525671024
+    },
+    {
+      "subject_id": "S077",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 7.811592414997003,
+      "erp": 298.37825697634224,
+      "mri": 3045.9745571192384
+    },
+    {
+      "subject_id": "S078",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 4.464806188813459,
+      "erp": 288.39678450463845,
+      "mri": 3332.481415947316
+    },
+    {
+      "subject_id": "S079",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 8.142848083129543,
+      "erp": 311.84546700055745,
+      "mri": 3271.507076311305
+    },
+    {
+      "subject_id": "S080",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 9.455227656644109,
+      "erp": 290.5086738310254,
+      "mri": 3488.068423901592
+    },
+    {
+      "subject_id": "S081",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 9.3617339888796,
+      "erp": 257.7462434516785,
+      "mri": 3116.780043112664
+    },
+    {
+      "subject_id": "S082",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 4.718939271206651,
+      "erp": 301.6490094175694,
+      "mri": 3209.626500953631
+    },
+    {
+      "subject_id": "S083",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 11.848846918377305,
+      "erp": 300.39735204295386,
+      "mri": 3688.518285288646
+    },
+    {
+      "subject_id": "S084",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 6.145287623543359,
+      "erp": 271.2184096746067,
+      "mri": 3230.6646285123397
+    },
+    {
+      "subject_id": "S085",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 12.427197785815954,
+      "erp": 269.1342194997893,
+      "mri": 3446.3439917252854
+    },
+    {
+      "subject_id": "S086",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 6.050995832417199,
+      "erp": 254.0169880306316,
+      "mri": 3492.010443789519
+    },
+    {
+      "subject_id": "S087",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 4.724046567754005,
+      "erp": 281.4693280509703,
+      "mri": 3431.1280239861976
+    },
+    {
+      "subject_id": "S088",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 8.103158847560618,
+      "erp": 324.7100340421357,
+      "mri": 3314.410779142848
+    },
+    {
+      "subject_id": "S089",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 5.301422973601122,
+      "erp": 309.000128539936,
+      "mri": 3343.7582191203783
+    },
+    {
+      "subject_id": "S090",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 13.883025273454368,
+      "erp": 340.359372809245,
+      "mri": 3402.073849308255
+    },
+    {
+      "subject_id": "S091",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 5.709557802788408,
+      "erp": 308.1031227922188,
+      "mri": 3409.2445838077656
+    },
+    {
+      "subject_id": "S092",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 4.559579482918383,
+      "erp": 261.36550518329216,
+      "mri": 3204.774916433258
+    },
+    {
+      "subject_id": "S093",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 13.15684858597394,
+      "erp": 317.99178983369194,
+      "mri": 3166.3010010871344
+    },
+    {
+      "subject_id": "S094",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 7.080668483729108,
+      "erp": 306.83588906036624,
+      "mri": 3555.1279841156647
+    },
+    {
+      "subject_id": "S095",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 4.799276378339304,
+      "erp": 297.07345489228925,
+      "mri": 3889.001481769605
+    },
+    {
+      "subject_id": "S096",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 7.877169882966791,
+      "erp": 313.6232595902234,
+      "mri": 3408.7205379577363
+    },
+    {
+      "subject_id": "S097",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 8.313433073653547,
+      "erp": 281.4355879858068,
+      "mri": 3517.7803649579078
+    },
+    {
+      "subject_id": "S098",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 7.90406201267785,
+      "erp": 318.8468946261871,
+      "mri": 3435.9412192908494
+    },
+    {
+      "subject_id": "S099",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 7.602392087415468,
+      "erp": 268.6036842267064,
+      "mri": 3185.1870752464224
+    },
+    {
+      "subject_id": "S100",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 7.133147560099191,
+      "erp": 282.22469094750727,
+      "mri": 2929.841833114921
+    },
+    {
+      "subject_id": "S101",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 7.872983572443582,
+      "erp": 283.9170947076165,
+      "mri": 3444.101446186124
+    },
+    {
+      "subject_id": "S102",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 6.043693941476678,
+      "erp": 284.22936178662906,
+      "mri": 3417.6749725685163
+    },
+    {
+      "subject_id": "S103",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 6.185694927997236,
+      "erp": 321.0581152043354,
+      "mri": 3756.805459886043
+    },
+    {
+      "subject_id": "S104",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 9.971579707316618,
+      "erp": 287.4417745892361,
+      "mri": 3593.4508216446843
+    },
+    {
+      "subject_id": "S105",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 7.224284867465189,
+      "erp": 301.18175505942423,
+      "mri": 3673.115390263684
+    },
+    {
+      "subject_id": "S106",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 6.026780929802159,
+      "erp": 305.79074471586523,
+      "mri": 3054.288842593922
+    },
+    {
+      "subject_id": "S107",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 11.920085752847884,
+      "erp": 257.8520320258507,
+      "mri": 3300.059226217767
+    },
+    {
+      "subject_id": "S108",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 6.231300616378398,
+      "erp": 281.237254129898,
+      "mri": 3197.542352599328
+    },
+    {
+      "subject_id": "S109",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 5.154878710341069,
+      "erp": 312.7043289755605,
+      "mri": 3518.2065556528914
+    },
+    {
+      "subject_id": "S110",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 8.64137480336959,
+      "erp": 344.1668074935263,
+      "mri": 3417.2345801785477
+    },
+    {
+      "subject_id": "S111",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 5.002060664299272,
+      "erp": 272.3468152829673,
+      "mri": 3194.6030477037043
+    },
+    {
+      "subject_id": "S112",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 7.436834557458785,
+      "erp": 284.0531710165371,
+      "mri": 3573.6756784553063
+    },
+    {
+      "subject_id": "S113",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 6.641070603491603,
+      "erp": 317.6232724673045,
+      "mri": 3504.141858004306
+    },
+    {
+      "subject_id": "S114",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 6.489115155725356,
+      "erp": 268.9729589355095,
+      "mri": 3307.6372252201345
+    },
+    {
+      "subject_id": "S115",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 9.004819694118833,
+      "erp": 281.8562509466206,
+      "mri": 3341.7568438946137
+    },
+    {
+      "subject_id": "S116",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 4.667321714141628,
+      "erp": 256.868041879264,
+      "mri": 3325.986319604143
+    },
+    {
+      "subject_id": "S117",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 7.541642613810515,
+      "erp": 322.6846361429306,
+      "mri": 3901.979917467244
+    },
+    {
+      "subject_id": "S118",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 11.288036748213855,
+      "erp": 255.96344822355556,
+      "mri": 3033.7724705022424
+    },
+    {
+      "subject_id": "S119",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": true,
+      "eeg": 9.091374482448684,
+      "erp": 301.02073493826924,
+      "mri": 3006.8829934900987
+    },
+    {
+      "subject_id": "S120",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": false,
+      "eeg": 12.208437357888975,
+      "erp": 292.0869428973689
+    },
+    {
+      "subject_id": "S121",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": false,
+      "eeg": 8.660881740320958,
+      "erp": 303.232449730804
+    },
+    {
+      "subject_id": "S122",
+      "has_eeg": true,
+      "has_erp": true,
+      "has_mri": false,
+      "eeg": 4.064907761458225,
+      "erp": 289.535146375302
+    }
+  ],
+  "qc": [
+    {
+      "row": 122,
+      "subject_id": "S120",
+      "field": "mri",
+      "reason": "特徵缺失或無效",
+      "action": "隔離"
+    },
+    {
+      "row": 123,
+      "subject_id": "S121",
+      "field": "mri",
+      "reason": "特徵缺失或無效",
+      "action": "隔離"
+    },
+    {
+      "row": 124,
+      "subject_id": "S122",
+      "field": "mri",
+      "reason": "特徵缺失或無效",
+      "action": "隔離"
+    }
+  ],
+  "case": "V3",
+  "rows": 123,
+  "subjects": 123,
+  "modalities": [
+    "eeg",
+    "erp",
+    "mri"
+  ],
+  "simulated": true,
+  "availability": [
+    {
+      "subject_id": "A",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "B",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "C",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S003",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S004",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S005",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S006",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S007",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S008",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S009",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S010",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S011",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S012",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S013",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S014",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S015",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S016",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S017",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S018",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S019",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S020",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S021",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S022",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S023",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S024",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S025",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S026",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S027",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S028",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S029",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S030",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S031",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S032",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S033",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S034",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S035",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S036",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S037",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S038",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S039",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S040",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S041",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S042",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S043",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S044",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S045",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S046",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S047",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S048",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S049",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S050",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S051",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S052",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S053",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S054",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S055",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S056",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S057",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S058",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S059",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S060",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S061",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S062",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S063",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S064",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S065",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S066",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S067",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S068",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S069",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S070",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S071",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S072",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S073",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S074",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S075",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S076",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S077",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S078",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S079",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S080",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S081",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S082",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S083",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S084",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S085",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S086",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S087",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S088",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S089",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S090",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S091",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S092",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S093",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S094",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S095",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S096",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S097",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S098",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S099",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S100",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S101",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S102",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S103",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S104",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S105",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S106",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S107",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S108",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S109",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S110",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S111",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S112",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S113",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S114",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S115",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S116",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S117",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S118",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S119",
+      "eeg": true,
+      "erp": true,
+      "mri": true
+    },
+    {
+      "subject_id": "S120",
+      "eeg": true,
+      "erp": true,
+      "mri": false
+    },
+    {
+      "subject_id": "S121",
+      "eeg": true,
+      "erp": true,
+      "mri": false
+    },
+    {
+      "subject_id": "S122",
+      "eeg": true,
+      "erp": true,
+      "mri": false
+    }
+  ],
+  "metrics": [
+    {
+      "model": "baseline",
+      "n": 30,
+      "MAE": 15.20605545100424,
+      "RMSE": 17.89172599657945,
+      "R2": -0.3195853163814819
+    },
+    {
+      "model": "eeg",
+      "n": 30,
+      "MAE": 13.503002813023725,
+      "RMSE": 15.553470322012432,
+      "R2": 0.002787745207648684
+    },
+    {
+      "model": "erp",
+      "n": 30,
+      "MAE": 12.855409927636293,
+      "RMSE": 15.28643980371301,
+      "R2": 0.036735182886158735
+    },
+    {
+      "model": "mri",
+      "n": 30,
+      "MAE": 14.057266957351203,
+      "RMSE": 16.416895257621288,
+      "R2": -0.11100254015693656
+    },
+    {
+      "model": "early",
+      "n": 30,
+      "MAE": 12.05873104875965,
+      "RMSE": 14.394434211868944,
+      "R2": 0.1458735017273004
+    },
+    {
+      "model": "boost",
+      "n": 30,
+      "MAE": 13.475728429118165,
+      "RMSE": 15.063941955795409,
+      "R2": 0.0645722175406781
+    },
+    {
+      "model": "without_eeg",
+      "n": 30,
+      "MAE": 12.730640092155776,
+      "RMSE": 15.290838362560653,
+      "R2": 0.03618075862287862
+    },
+    {
+      "model": "without_erp",
+      "n": 30,
+      "MAE": 13.198994388481367,
+      "RMSE": 15.446432353403788,
+      "R2": 0.01646601564222494
+    },
+    {
+      "model": "without_mri",
+      "n": 30,
+      "MAE": 12.191028603470006,
+      "RMSE": 14.2516744285803,
+      "R2": 0.16273144204293777
+    },
+    {
+      "model": "late",
+      "n": 30,
+      "MAE": 13.29117724630621,
+      "RMSE": 15.46960472586975,
+      "R2": 0.013512853330300167
+    },
+    {
+      "model": "stack",
+      "n": 30,
+      "MAE": 12.348469633873718,
+      "RMSE": 14.506120571785972,
+      "R2": 0.1325677531281052
+    }
+  ],
+  "calibration": [],
+  "age_bias": [
+    {
+      "model": "baseline",
+      "band": "20–<30",
+      "n": 4,
+      "bias": 18.854567166027294
+    },
+    {
+      "model": "baseline",
+      "band": "30–<40",
+      "n": 2,
+      "bias": 8.653275387710938
+    },
+    {
+      "model": "baseline",
+      "band": "40–<50",
+      "n": 6,
+      "bias": -0.6129041398340078
+    },
+    {
+      "model": "baseline",
+      "band": "50–<60",
+      "n": 8,
+      "bias": -12.230689122187808
+    },
+    {
+      "model": "baseline",
+      "band": "60–<70",
+      "n": 6,
+      "bias": -21.917152213603185
+    },
+    {
+      "model": "baseline",
+      "band": "70–<80",
+      "n": 4,
+      "bias": -30.961869487843828
+    },
+    {
+      "model": "eeg",
+      "band": "20–<30",
+      "n": 4,
+      "bias": 20.883742492627306
+    },
+    {
+      "model": "eeg",
+      "band": "30–<40",
+      "n": 2,
+      "bias": 12.814911892758868
+    },
+    {
+      "model": "eeg",
+      "band": "40–<50",
+      "n": 6,
+      "bias": 2.8098878248859998
+    },
+    {
+      "model": "eeg",
+      "band": "50–<60",
+      "n": 8,
+      "bias": -9.694858041199712
+    },
+    {
+      "model": "eeg",
+      "band": "60–<70",
+      "n": 6,
+      "bias": -16.864214630756774
+    },
+    {
+      "model": "eeg",
+      "band": "70–<80",
+      "n": 4,
+      "bias": -23.98603071031385
+    },
+    {
+      "model": "erp",
+      "band": "20–<30",
+      "n": 4,
+      "bias": 19.970932274718017
+    },
+    {
+      "model": "erp",
+      "band": "30–<40",
+      "n": 2,
+      "bias": 6.342379878702388
+    },
+    {
+      "model": "erp",
+      "band": "40–<50",
+      "n": 6,
+      "bias": 1.948021128015186
+    },
+    {
+      "model": "erp",
+      "band": "50–<60",
+      "n": 8,
+      "bias": -7.664731639660971
+    },
+    {
+      "model": "erp",
+      "band": "60–<70",
+      "n": 6,
+      "bias": -19.272481647997164
+    },
+    {
+      "model": "erp",
+      "band": "70–<80",
+      "n": 4,
+      "bias": -23.552762148363293
+    },
+    {
+      "model": "mri",
+      "band": "20–<30",
+      "n": 4,
+      "bias": 22.064177306569032
+    },
+    {
+      "model": "mri",
+      "band": "30–<40",
+      "n": 2,
+      "bias": 11.392154572695791
+    },
+    {
+      "model": "mri",
+      "band": "40–<50",
+      "n": 6,
+      "bias": 1.45878073558152
+    },
+    {
+      "model": "mri",
+      "band": "50–<60",
+      "n": 8,
+      "bias": -11.266864613714498
+    },
+    {
+      "model": "mri",
+      "band": "60–<70",
+      "n": 6,
+      "bias": -18.765503115686418
+    },
+    {
+      "model": "mri",
+      "band": "70–<80",
+      "n": 4,
+      "bias": -24.38787772368478
+    },
+    {
+      "model": "early",
+      "band": "20–<30",
+      "n": 4,
+      "bias": 20.056094924699032
+    },
+    {
+      "model": "early",
+      "band": "30–<40",
+      "n": 2,
+      "bias": 8.286697002703765
+    },
+    {
+      "model": "early",
+      "band": "40–<50",
+      "n": 6,
+      "bias": 1.9590927207924906
+    },
+    {
+      "model": "early",
+      "band": "50–<60",
+      "n": 8,
+      "bias": -9.61053537974484
+    },
+    {
+      "model": "early",
+      "band": "60–<70",
+      "n": 6,
+      "bias": -17.072849373050346
+    },
+    {
+      "model": "early",
+      "band": "70–<80",
+      "n": 4,
+      "bias": -17.72845972625071
+    },
+    {
+      "model": "boost",
+      "band": "20–<30",
+      "n": 4,
+      "bias": 19.629190546936766
+    },
+    {
+      "model": "boost",
+      "band": "30–<40",
+      "n": 2,
+      "bias": 12.662583076676071
+    },
+    {
+      "model": "boost",
+      "band": "40–<50",
+      "n": 6,
+      "bias": 5.049938612808346
+    },
+    {
+      "model": "boost",
+      "band": "50–<60",
+      "n": 8,
+      "bias": -12.442455073197447
+    },
+    {
+      "model": "boost",
+      "band": "60–<70",
+      "n": 6,
+      "bias": -16.876233243930844
+    },
+    {
+      "model": "boost",
+      "band": "70–<80",
+      "n": 4,
+      "bias": -17.333313201607748
+    },
+    {
+      "model": "without_eeg",
+      "band": "20–<30",
+      "n": 4,
+      "bias": 20.537695135646246
+    },
+    {
+      "model": "without_eeg",
+      "band": "30–<40",
+      "n": 2,
+      "bias": 6.881150457638416
+    },
+    {
+      "model": "without_eeg",
+      "band": "40–<50",
+      "n": 6,
+      "bias": 1.4044362756013367
+    },
+    {
+      "model": "without_eeg",
+      "band": "50–<60",
+      "n": 8,
+      "bias": -9.353482316222394
+    },
+    {
+      "model": "without_eeg",
+      "band": "60–<70",
+      "n": 6,
+      "bias": -18.918173975712964
+    },
+    {
+      "model": "without_eeg",
+      "band": "70–<80",
+      "n": 4,
+      "bias": -20.835236963838334
+    },
+    {
+      "model": "without_erp",
+      "band": "20–<30",
+      "n": 4,
+      "bias": 21.368737088510805
+    },
+    {
+      "model": "without_erp",
+      "band": "30–<40",
+      "n": 2,
+      "bias": 12.76174550786995
+    },
+    {
+      "model": "without_erp",
+      "band": "40–<50",
+      "n": 6,
+      "bias": 2.126294440707811
+    },
+    {
+      "model": "without_erp",
+      "band": "50–<60",
+      "n": 8,
+      "bias": -11.43721881786404
+    },
+    {
+      "model": "without_erp",
+      "band": "60–<70",
+      "n": 6,
+      "bias": -16.542635014003892
+    },
+    {
+      "model": "without_erp",
+      "band": "70–<80",
+      "n": 4,
+      "bias": -20.36501625336884
+    },
+    {
+      "model": "without_mri",
+      "band": "20–<30",
+      "n": 4,
+      "bias": 19.486958199638515
+    },
+    {
+      "model": "without_mri",
+      "band": "30–<40",
+      "n": 2,
+      "bias": 7.76432061022426
+    },
+    {
+      "model": "without_mri",
+      "band": "40–<50",
+      "n": 6,
+      "bias": 2.505882728090422
+    },
+    {
+      "model": "without_mri",
+      "band": "50–<60",
+      "n": 8,
+      "bias": -7.931647550152937
+    },
+    {
+      "model": "without_mri",
+      "band": "60–<70",
+      "n": 6,
+      "bias": -17.40715730239214
+    },
+    {
+      "model": "without_mri",
+      "band": "70–<80",
+      "n": 4,
+      "bias": -20.40315753774928
+    },
+    {
+      "model": "late",
+      "band": "20–<30",
+      "n": 4,
+      "bias": 20.97295069130479
+    },
+    {
+      "model": "late",
+      "band": "30–<40",
+      "n": 2,
+      "bias": 10.183148781385682
+    },
+    {
+      "model": "late",
+      "band": "40–<50",
+      "n": 6,
+      "bias": 2.0722298961609
+    },
+    {
+      "model": "late",
+      "band": "50–<60",
+      "n": 8,
+      "bias": -9.542151431525062
+    },
+    {
+      "model": "late",
+      "band": "60–<70",
+      "n": 6,
+      "bias": -18.300733131480115
+    },
+    {
+      "model": "late",
+      "band": "70–<80",
+      "n": 4,
+      "bias": -23.975556860787307
+    },
+    {
+      "model": "stack",
+      "band": "20–<30",
+      "n": 4,
+      "bias": 19.926161741066167
+    },
+    {
+      "model": "stack",
+      "band": "30–<40",
+      "n": 2,
+      "bias": 7.99884043784262
+    },
+    {
+      "model": "stack",
+      "band": "40–<50",
+      "n": 6,
+      "bias": 2.0122540108341482
+    },
+    {
+      "model": "stack",
+      "band": "50–<60",
+      "n": 8,
+      "bias": -8.986992543135084
+    },
+    {
+      "model": "stack",
+      "band": "60–<70",
+      "n": 6,
+      "bias": -17.733259054379403
+    },
+    {
+      "model": "stack",
+      "band": "70–<80",
+      "n": 4,
+      "bias": -20.121904084413824
+    }
+  ],
+  "comparisons": [
+    {
+      "model": "early",
+      "reference": "baseline",
+      "delta": -3.147324402244589,
+      "low": -5.684495543078636,
+      "high": -0.8084419694106086,
+      "draws": 1000
+    },
+    {
+      "model": "early",
+      "reference": "eeg",
+      "delta": -1.4442717642640748,
+      "low": -3.24256013101288,
+      "high": 0.40619710742322623,
+      "draws": 1000
+    },
+    {
+      "model": "early",
+      "reference": "erp",
+      "delta": -0.7966788788766426,
+      "low": -2.569942945887007,
+      "high": 0.7673764207298358,
+      "draws": 1000
+    },
+    {
+      "model": "early",
+      "reference": "mri",
+      "delta": -1.9985359085915526,
+      "low": -3.5401116169226046,
+      "high": -0.6333630551834851,
+      "draws": 1000
+    },
+    {
+      "model": "early",
+      "reference": "without_eeg",
+      "delta": -0.6719090433961252,
+      "low": -1.7409799933391814,
+      "high": 0.22678001268215223,
+      "draws": 1000
+    },
+    {
+      "model": "early",
+      "reference": "without_erp",
+      "delta": -1.1402633397217166,
+      "low": -2.2776318291995077,
+      "high": 0.028445327327586152,
+      "draws": 1000
+    },
+    {
+      "model": "early",
+      "reference": "without_mri",
+      "delta": -0.13229755471035531,
+      "low": -1.2685449903296868,
+      "high": 0.9503791722368633,
+      "draws": 1000
+    },
+    {
+      "model": "boost",
+      "reference": "baseline",
+      "delta": -1.7303270218860742,
+      "low": -4.58749041524453,
+      "high": 0.7561901247759754,
+      "draws": 1000
+    },
+    {
+      "model": "boost",
+      "reference": "eeg",
+      "delta": -0.02727438390556003,
+      "low": -2.3029409223530695,
+      "high": 2.1971479422866733,
+      "draws": 1000
+    },
+    {
+      "model": "boost",
+      "reference": "erp",
+      "delta": 0.6203185014818722,
+      "low": -1.4898259270992757,
+      "high": 2.4844808766373507,
+      "draws": 1000
+    },
+    {
+      "model": "boost",
+      "reference": "mri",
+      "delta": -0.5815385282330379,
+      "low": -2.297097142902732,
+      "high": 1.024125478749677,
+      "draws": 1000
+    },
+    {
+      "model": "boost",
+      "reference": "without_eeg",
+      "delta": 0.7450883369623895,
+      "low": -0.7798329014524298,
+      "high": 2.1072195963129445,
+      "draws": 1000
+    },
+    {
+      "model": "boost",
+      "reference": "without_erp",
+      "delta": 0.2767340406367982,
+      "low": -1.281177268548884,
+      "high": 1.994005696112901,
+      "draws": 1000
+    },
+    {
+      "model": "boost",
+      "reference": "without_mri",
+      "delta": 1.2846998256481594,
+      "low": -0.4317809809931557,
+      "high": 3.0417908419666113,
+      "draws": 1000
+    },
+    {
+      "model": "late",
+      "reference": "baseline",
+      "delta": -1.914878204698029,
+      "low": -3.179420887463314,
+      "high": -0.7770437914860613,
+      "draws": 1000
+    },
+    {
+      "model": "late",
+      "reference": "eeg",
+      "delta": -0.21182556671751485,
+      "low": -1.2334590029180084,
+      "high": 0.9431284464252725,
+      "draws": 1000
+    },
+    {
+      "model": "late",
+      "reference": "erp",
+      "delta": 0.43576731866991736,
+      "low": -0.6852154384199312,
+      "high": 1.491196546759616,
+      "draws": 1000
+    },
+    {
+      "model": "late",
+      "reference": "mri",
+      "delta": -0.7660897110449927,
+      "low": -1.6733451996576465,
+      "high": 0.0362072547486274,
+      "draws": 1000
+    },
+    {
+      "model": "late",
+      "reference": "without_eeg",
+      "delta": 0.5605371541504347,
+      "low": -0.7292244129664549,
+      "high": 1.796727431938171,
+      "draws": 1000
+    },
+    {
+      "model": "late",
+      "reference": "without_erp",
+      "delta": 0.09218285782484337,
+      "low": -1.1694731218395984,
+      "high": 1.45815190635468,
+      "draws": 1000
+    },
+    {
+      "model": "late",
+      "reference": "without_mri",
+      "delta": 1.1001486428362046,
+      "low": 0.15916092043386443,
+      "high": 2.0875715154615966,
+      "draws": 1000
+    },
+    {
+      "model": "stack",
+      "reference": "baseline",
+      "delta": -2.8575858171305217,
+      "low": -4.885952292428448,
+      "high": -0.9952816887038941,
+      "draws": 1000
+    },
+    {
+      "model": "stack",
+      "reference": "eeg",
+      "delta": -1.1545331791500075,
+      "low": -2.621823478711511,
+      "high": 0.3812936699192957,
+      "draws": 1000
+    },
+    {
+      "model": "stack",
+      "reference": "erp",
+      "delta": -0.5069402937625753,
+      "low": -1.6154589507989898,
+      "high": 0.5179189202989929,
+      "draws": 1000
+    },
+    {
+      "model": "stack",
+      "reference": "mri",
+      "delta": -1.7087973234774854,
+      "low": -3.0035276024446618,
+      "high": -0.5240768838716849,
+      "draws": 1000
+    },
+    {
+      "model": "stack",
+      "reference": "without_eeg",
+      "delta": -0.382170458282058,
+      "low": -1.3216748957857896,
+      "high": 0.40633334889625966,
+      "draws": 1000
+    },
+    {
+      "model": "stack",
+      "reference": "without_erp",
+      "delta": -0.8505247546076493,
+      "low": -2.0818758230471435,
+      "high": 0.5080359151012327,
+      "draws": 1000
+    },
+    {
+      "model": "stack",
+      "reference": "without_mri",
+      "delta": 0.15744103040371193,
+      "low": -0.41276197085277994,
+      "high": 0.7551106865011231,
+      "draws": 1000
+    }
+  ],
+  "bag": [
+    {
+      "subject_id": "S044",
+      "actual": 44.6860148554788,
+      "predicted": 43.19882322919518,
+      "BAG": -1.4871916262836251,
+      "expected_bias": 2.108913234058292,
+      "adjusted": -3.5961048603419172
+    },
+    {
+      "subject_id": "S047",
+      "actual": 35.390523929568474,
+      "predicted": 38.604055725090475,
+      "BAG": 3.2135317955220017,
+      "expected_bias": 10.162811526535528,
+      "adjusted": -6.949279731013526
+    },
+    {
+      "subject_id": "S004",
+      "actual": 45.60010975031316,
+      "predicted": 48.13500526106729,
+      "BAG": 2.534895510754133,
+      "expected_bias": 1.3169133954970391,
+      "adjusted": 1.2179821152570938
+    },
+    {
+      "subject_id": "S055",
+      "actual": 59.01169052166515,
+      "predicted": 51.98766061805167,
+      "BAG": -7.0240299036134815,
+      "expected_bias": -10.3032913182453,
+      "adjusted": 3.2792614146318186
+    },
+    {
+      "subject_id": "S026",
+      "actual": 40.90031582662971,
+      "predicted": 41.56122328252714,
+      "BAG": 0.6609074558974299,
+      "expected_bias": 5.388958923661775,
+      "adjusted": -4.728051467764345
+    },
+    {
+      "subject_id": "S064",
+      "actual": 66.97973874255592,
+      "predicted": 63.617126335990704,
+      "BAG": -3.362612406565219,
+      "expected_bias": -17.207052558195493,
+      "adjusted": 13.844440151630273
+    },
+    {
+      "subject_id": "S073",
+      "actual": 75.84544333974114,
+      "predicted": 55.37796108743699,
+      "BAG": -20.46748225230415,
+      "expected_bias": -24.88857080031942,
+      "adjusted": 4.42108854801527
+    },
+    {
+      "subject_id": "S010",
+      "actual": 56.82529972377309,
+      "predicted": 42.98654988911306,
+      "BAG": -13.838749834660035,
+      "expected_bias": -8.408935306907871,
+      "adjusted": -5.429814527752164
+    },
+    {
+      "subject_id": "S040",
+      "actual": 57.92948526502541,
+      "predicted": 44.517060564066995,
+      "BAG": -13.412424700958418,
+      "expected_bias": -9.365635508774744,
+      "adjusted": -4.046789192183674
+    },
+    {
+      "subject_id": "S107",
+      "actual": 64.28545528214372,
+      "predicted": 42.37612888788465,
+      "BAG": -21.909326394259068,
+      "expected_bias": -14.872642774546712,
+      "adjusted": -7.036683619712356
+    },
+    {
+      "subject_id": "S018",
+      "actual": 64.82587379480245,
+      "predicted": 43.22664063621926,
+      "BAG": -21.59923315858319,
+      "expected_bias": -15.340877940501542,
+      "adjusted": -6.258355218081647
+    },
+    {
+      "subject_id": "S062",
+      "actual": 72.82906559481091,
+      "predicted": 63.763471465150815,
+      "BAG": -9.065594129660099,
+      "expected_bias": -22.275088654729487,
+      "adjusted": 13.209494525069388
+    },
+    {
+      "subject_id": "S011",
+      "actual": 35.68707198936426,
+      "predicted": 49.04693419924979,
+      "BAG": 13.359862209885527,
+      "expected_bias": 9.905873196815968,
+      "adjusted": 3.4539890130695596
+    },
+    {
+      "subject_id": "S036",
+      "actual": 74.25344104179614,
+      "predicted": 57.54232430737146,
+      "BAG": -16.711116734424678,
+      "expected_bias": -23.509211206379156,
+      "adjusted": 6.798094471954478
+    },
+    {
+      "subject_id": "S089",
+      "actual": 24.191412633821017,
+      "predicted": 46.08366016096832,
+      "BAG": 21.892247527147305,
+      "expected_bias": 19.86606486312569,
+      "adjusted": 2.026182664021615
+    },
+    {
+      "subject_id": "S091",
+      "actual": 53.81807182543432,
+      "predicted": 47.4270294162831,
+      "BAG": -6.3910424091512255,
+      "expected_bias": -5.803380868894301,
+      "adjusted": -0.5876615402569243
+    },
+    {
+      "subject_id": "S109",
+      "actual": 46.20569668303443,
+      "predicted": 49.581343752528404,
+      "BAG": 3.375647069493972,
+      "expected_bias": 0.7922143126551333,
+      "adjusted": 2.583432756838839
+    },
+    {
+      "subject_id": "A",
+      "actual": 57.18255079625219,
+      "predicted": 47.71638246523234,
+      "BAG": -9.466168331019844,
+      "expected_bias": -8.718468587673591,
+      "adjusted": -0.7476997433462529
+    },
+    {
+      "subject_id": "S088",
+      "actual": 45.49703949353709,
+      "predicted": 51.21338858669188,
+      "BAG": 5.71634909315479,
+      "expected_bias": 1.4062166255975725,
+      "adjusted": 4.310132467557217
+    },
+    {
+      "subject_id": "S104",
+      "actual": 29.959159060047327,
+      "predicted": 50.901890817129114,
+      "BAG": 20.942731757081788,
+      "expected_bias": 14.868712548559632,
+      "adjusted": 6.074019208522156
+    },
+    {
+      "subject_id": "S065",
+      "actual": 66.05249645513578,
+      "predicted": 44.32414170248282,
+      "BAG": -21.72835475265296,
+      "expected_bias": -16.403661415663194,
+      "adjusted": -5.3246933369897675
+    },
+    {
+      "subject_id": "S045",
+      "actual": 55.41593785122196,
+      "predicted": 50.75996211644933,
+      "BAG": -4.655975734772632,
+      "expected_bias": -7.187820976390626,
+      "adjusted": 2.5318452416179937
+    },
+    {
+      "subject_id": "S031",
+      "actual": 77.68782136373636,
+      "predicted": 53.018175575122456,
+      "BAG": -24.669645788613906,
+      "expected_bias": -26.484863598604257,
+      "adjusted": 1.8152178099903509
+    },
+    {
+      "subject_id": "S070",
+      "actual": 58.6217796634688,
+      "predicted": 54.300214373754294,
+      "BAG": -4.321565289714506,
+      "expected_bias": -9.965460597944919,
+      "adjusted": 5.643895308230412
+    },
+    {
+      "subject_id": "S042",
+      "actual": 69.20845960291899,
+      "predicted": 48.583377237811085,
+      "BAG": -20.625082365107907,
+      "expected_bias": -19.138084633290404,
+      "adjusted": -1.4869977318175032
+    },
+    {
+      "subject_id": "S012",
+      "actual": 22.772009135513606,
+      "predicted": 45.3333738174578,
+      "BAG": 22.56136468194419,
+      "expected_bias": 21.095879566025282,
+      "adjusted": 1.4654851159189093
+    },
+    {
+      "subject_id": "S015",
+      "actual": 65.30332948712609,
+      "predicted": 52.09084232599236,
+      "BAG": -13.21248716113373,
+      "expected_bias": -15.754560188786066,
+      "adjusted": 2.542073027652336
+    },
+    {
+      "subject_id": "S114",
+      "actual": 24.42744389521809,
+      "predicted": 39.25547962784094,
+      "BAG": 14.828035732622851,
+      "expected_bias": 19.6615601426877,
+      "adjusted": -4.83352441006485
+    },
+    {
+      "subject_id": "S076",
+      "actual": 52.57728410807999,
+      "predicted": 34.80295727401141,
+      "BAG": -17.77432683406858,
+      "expected_bias": -4.728324354098326,
+      "adjusted": -13.046002479970255
+    },
+    {
+      "subject_id": "S097",
+      "actual": 45.940688313074695,
+      "predicted": 46.89463713481294,
+      "BAG": 0.9539488217382441,
+      "expected_bias": 1.0218256882481782,
+      "adjusted": -0.06787686650993408
+    }
+  ],
+  "predictions": [
+    {
+      "subject_id": "S044",
+      "actual": 44.6860148554788,
+      "baseline": 44.192073347177306,
+      "eeg": 46.98328947291717,
+      "erp": 42.18845030658855,
+      "mri": 47.17945193998702,
+      "early": 43.19882322919518,
+      "boost": 46.613869962957594,
+      "without_eeg": 42.90296122420105,
+      "without_erp": 47.22282824724574,
+      "without_mri": 42.49035803990116,
+      "late": 45.45039723983091,
+      "stack": 43.0537084337366
+    },
+    {
+      "subject_id": "S047",
+      "actual": 35.390523929568474,
+      "baseline": 44.192073347177306,
+      "eeg": 45.47360352982373,
+      "erp": 41.43418059157714,
+      "mri": 43.87950744252235,
+      "early": 38.604055725090475,
+      "boost": 43.21080044159135,
+      "without_eeg": 39.45849593504166,
+      "without_erp": 42.51959080826376,
+      "without_mri": 40.562659521837,
+      "late": 43.59576385464107,
+      "stack": 40.028128376185805
+    },
+    {
+      "subject_id": "S004",
+      "actual": 45.60010975031316,
+      "baseline": 44.192073347177306,
+      "eeg": 50.93024098669652,
+      "erp": 46.35143535065185,
+      "mri": 45.14621123989627,
+      "early": 48.13500526106729,
+      "boost": 45.725145083066934,
+      "without_eeg": 44.912458637383835,
+      "without_erp": 49.03049270677352,
+      "without_mri": 49.600025458539825,
+      "late": 47.47596252574821,
+      "stack": 48.04155654738021
+    },
+    {
+      "subject_id": "S055",
+      "actual": 59.01169052166515,
+      "baseline": 44.192073347177306,
+      "eeg": 44.32136536725237,
+      "erp": 53.39291590743896,
+      "mri": 48.99105319019348,
+      "early": 51.98766061805167,
+      "boost": 50.2378462273442,
+      "without_eeg": 54.42791337497757,
+      "without_erp": 46.436916870746074,
+      "without_mri": 50.93270594151332,
+      "late": 48.9017781549616,
+      "stack": 51.48664694361257
+    },
+    {
+      "subject_id": "S026",
+      "actual": 40.90031582662971,
+      "baseline": 44.192073347177306,
+      "eeg": 48.249679632848704,
+      "erp": 45.64873550516071,
+      "mri": 40.54363836306054,
+      "early": 41.56122328252714,
+      "boost": 42.2533711990381,
+      "without_eeg": 40.42019386394022,
+      "without_erp": 41.91597825307013,
+      "without_mri": 46.778615352792094,
+      "late": 44.81401783368998,
+      "stack": 43.75478817859958
+    },
+    {
+      "subject_id": "S064",
+      "actual": 66.97973874255592,
+      "baseline": 44.192073347177306,
+      "eeg": 52.7357088058588,
+      "erp": 52.242337297162265,
+      "mri": 56.033903400542854,
+      "early": 63.617126335990704,
+      "boost": 59.38591462986736,
+      "without_eeg": 59.31465931908099,
+      "without_erp": 61.484353620712376,
+      "without_mri": 56.618398266021565,
+      "late": 53.670649834521306,
+      "stack": 58.874251624079164
+    },
+    {
+      "subject_id": "S073",
+      "actual": 75.84544333974114,
+      "baseline": 44.192073347177306,
+      "eeg": 46.29456537488073,
+      "erp": 51.214273651778655,
+      "mri": 53.350073210533,
+      "early": 55.37796108743699,
+      "boost": 58.90693328624331,
+      "without_eeg": 56.14310516069737,
+      "without_erp": 52.62933730220193,
+      "without_mri": 50.46274769362929,
+      "late": 50.28630407906413,
+      "stack": 52.84152911692911
+    },
+    {
+      "subject_id": "S010",
+      "actual": 56.82529972377309,
+      "baseline": 44.192073347177306,
+      "eeg": 43.518357757595105,
+      "erp": 46.563010709020105,
+      "mri": 45.84082062496533,
+      "early": 42.98654988911306,
+      "boost": 37.47246871621236,
+      "without_eeg": 45.68463727383841,
+      "without_erp": 42.56278854747162,
+      "without_mri": 43.83412581223158,
+      "late": 45.307396363860185,
+      "stack": 43.93495319096044
+    },
+    {
+      "subject_id": "S040",
+      "actual": 57.92948526502541,
+      "baseline": 44.192073347177306,
+      "eeg": 47.51320570063612,
+      "erp": 50.893005329099466,
+      "mri": 39.52130589731679,
+      "early": 44.517060564066995,
+      "boost": 42.41512691488236,
+      "without_eeg": 44.24397743112844,
+      "without_erp": 40.19958922485452,
+      "without_mri": 51.14011950814141,
+      "late": 45.97583897568413,
+      "stack": 47.186436230418494
+    },
+    {
+      "subject_id": "S107",
+      "actual": 64.28545528214372,
+      "baseline": 44.192073347177306,
+      "eeg": 52.298196223130745,
+      "erp": 38.13590234706952,
+      "mri": 45.194122967595,
+      "early": 42.37612888788465,
+      "boost": 46.12615923881865,
+      "without_eeg": 37.617593407019584,
+      "without_erp": 50.39745529471948,
+      "without_mri": 42.93982968705956,
+      "late": 45.20940717926509,
+      "stack": 42.1080439547474
+    },
+    {
+      "subject_id": "S018",
+      "actual": 64.82587379480245,
+      "baseline": 44.192073347177306,
+      "eeg": 46.38584924206587,
+      "erp": 48.361388406766096,
+      "mri": 41.59138981717964,
+      "early": 43.22664063621926,
+      "boost": 43.058942321349996,
+      "without_eeg": 43.72195702789418,
+      "without_erp": 41.14856208103542,
+      "without_mri": 47.841086933730885,
+      "late": 45.44620915533721,
+      "stack": 45.311890319771805
+    },
+    {
+      "subject_id": "S062",
+      "actual": 72.82906559481091,
+      "baseline": 44.192073347177306,
+      "eeg": 57.007314616824274,
+      "erp": 51.65309895515381,
+      "mri": 52.7285980643097,
+      "early": 63.763471465150815,
+      "boost": 57.98618572357447,
+      "without_eeg": 56.013037857057796,
+      "without_erp": 62.353721563243255,
+      "without_mri": 59.49992928072325,
+      "late": 53.79633721209593,
+      "stack": 59.563434801098595
+    },
+    {
+      "subject_id": "S011",
+      "actual": 35.68707198936426,
+      "baseline": 44.192073347177306,
+      "eeg": 51.233816174626746,
+      "erp": 42.328175084760375,
+      "mri": 49.982397621801965,
+      "early": 49.04693419924979,
+      "boost": 53.19196163069353,
+      "without_eeg": 45.38140089916791,
+      "without_erp": 54.08149612640888,
+      "without_mri": 46.04357761754426,
+      "late": 47.84812962706303,
+      "stack": 47.04714841843217
+    },
+    {
+      "subject_id": "S036",
+      "actual": 74.25344104179614,
+      "baseline": 44.192073347177306,
+      "eeg": 47.30071468167944,
+      "erp": 54.839516570699715,
+      "mri": 51.34395311812547,
+      "early": 57.54232430737146,
+      "boost": 60.10917356077466,
+      "without_eeg": 57.69526245525195,
+      "without_erp": 51.62635308612337,
+      "without_mri": 54.69737521997531,
+      "late": 51.16139479016821,
+      "stack": 55.574888256097594
+    },
+    {
+      "subject_id": "S089",
+      "actual": 24.191412633821017,
+      "baseline": 44.192073347177306,
+      "eeg": 44.19623831965022,
+      "erp": 49.37335162345014,
+      "mri": 46.08037900486766,
+      "early": 46.08366016096832,
+      "boost": 48.67169438829566,
+      "without_eeg": 48.3949638296392,
+      "without_erp": 43.452509064894734,
+      "without_mri": 47.034690111352226,
+      "late": 46.549989649322676,
+      "stack": 46.78802140607935
+    },
+    {
+      "subject_id": "S091",
+      "actual": 53.81807182543432,
+      "baseline": 44.192073347177306,
+      "eeg": 44.69583941964703,
+      "erp": 49.176275734461434,
+      "mri": 47.40850311501775,
+      "early": 47.4270294162831,
+      "boost": 48.67169438829566,
+      "without_eeg": 49.3342600297911,
+      "without_erp": 45.241214364774166,
+      "without_mri": 47.250637191673334,
+      "late": 47.09353942304207,
+      "stack": 47.52432788884187
+    },
+    {
+      "subject_id": "S109",
+      "actual": 46.20569668303443,
+      "baseline": 44.192073347177306,
+      "eeg": 44.01685231804694,
+      "erp": 50.18717984662584,
+      "mri": 49.618352792700044,
+      "early": 49.581343752528404,
+      "boost": 56.139775738909826,
+      "without_eeg": 52.09248280330108,
+      "without_erp": 46.760290242185455,
+      "without_mri": 47.659130975840085,
+      "late": 47.940794985790944,
+      "stack": 48.92257688859894
+    },
+    {
+      "subject_id": "A",
+      "actual": 57.18255079625219,
+      "baseline": 44.192073347177306,
+      "eeg": 49.86573293312439,
+      "erp": 52.13143397732996,
+      "mri": 39.86344938166607,
+      "early": 47.71638246523234,
+      "boost": 41.12929288244132,
+      "without_eeg": 45.63699183269414,
+      "without_erp": 42.80596367934344,
+      "without_mri": 54.20360271469859,
+      "late": 47.286872097373475,
+      "stack": 49.82077721741483
+    },
+    {
+      "subject_id": "S088",
+      "actual": 45.49703949353709,
+      "baseline": 44.192073347177306,
+      "eeg": 47.62586555170485,
+      "erp": 52.824883122165566,
+      "mri": 45.485185749120355,
+      "early": 51.21338858669188,
+      "boost": 53.91953895181094,
+      "without_eeg": 50.97680897288251,
+      "without_erp": 46.17588218800382,
+      "without_mri": 53.055853009875655,
+      "late": 48.64531147433025,
+      "stack": 51.50532725506274
+    },
+    {
+      "subject_id": "S104",
+      "actual": 29.959159060047327,
+      "baseline": 44.192073347177306,
+      "eeg": 49.913014430054375,
+      "erp": 44.63689170579641,
+      "mri": 51.14437617621356,
+      "early": 50.901890817129114,
+      "boost": 48.57878425511416,
+      "without_eeg": 48.41843523742262,
+      "without_erp": 53.9503853684933,
+      "without_mri": 47.16152880797612,
+      "late": 48.56476077068812,
+      "stack": 48.65687437495606
+    },
+    {
+      "subject_id": "S065",
+      "actual": 66.05249645513578,
+      "baseline": 44.192073347177306,
+      "eeg": 47.57683296146136,
+      "erp": 43.69107713806532,
+      "mri": 46.45264624225481,
+      "early": 44.32414170248282,
+      "boost": 45.896419643742945,
+      "without_eeg": 43.634242716009496,
+      "without_erp": 47.08041627678013,
+      "without_mri": 44.38763614150255,
+      "late": 45.906852113927165,
+      "stack": 44.34249336776526
+    },
+    {
+      "subject_id": "S045",
+      "actual": 55.41593785122196,
+      "baseline": 44.192073347177306,
+      "eeg": 55.204285461005334,
+      "erp": 44.09804823517866,
+      "mri": 46.471915630078485,
+      "early": 50.75996211644933,
+      "boost": 44.61058561130191,
+      "without_eeg": 44.01378076117803,
+      "without_erp": 54.45845867842951,
+      "without_mri": 50.91138991115272,
+      "late": 48.591416442087485,
+      "stack": 49.411888647065396
+    },
+    {
+      "subject_id": "S031",
+      "actual": 77.68782136373636,
+      "baseline": 44.192073347177306,
+      "eeg": 54.0690538254447,
+      "erp": 48.6978335689992,
+      "mri": 45.641636052377265,
+      "early": 53.018175575122456,
+      "boost": 54.28022596306112,
+      "without_eeg": 47.423418011724095,
+      "without_erp": 52.54629437504063,
+      "without_mri": 54.34308899475958,
+      "late": 49.46950781560705,
+      "stack": 52.148302828303954
+    },
+    {
+      "subject_id": "S070",
+      "actual": 58.6217796634688,
+      "baseline": 44.192073347177306,
+      "eeg": 45.60900424171699,
+      "erp": 51.700096560194574,
+      "mri": 52.22728807320301,
+      "early": 54.300214373754294,
+      "boost": 53.56455356377068,
+      "without_eeg": 55.63403896939157,
+      "without_erp": 50.86323879937855,
+      "without_mri": 50.36990332058566,
+      "late": 49.845462958371535,
+      "stack": 52.320347177844496
+    },
+    {
+      "subject_id": "S042",
+      "actual": 69.20845960291899,
+      "baseline": 44.192073347177306,
+      "eeg": 48.190283745126465,
+      "erp": 47.07955362013981,
+      "mri": 47.563693290037655,
+      "early": 48.583377237811085,
+      "boost": 47.01097911550797,
+      "without_eeg": 47.59255392495112,
+      "without_erp": 48.76539301352075,
+      "without_mri": 48.082508814780844,
+      "late": 47.611176885101315,
+      "stack": 48.02150747260737
+    },
+    {
+      "subject_id": "S012",
+      "actual": 22.772009135513606,
+      "baseline": 44.192073347177306,
+      "eeg": 45.12564015169503,
+      "erp": 46.644294308111945,
+      "mri": 47.03416696590887,
+      "early": 45.3333738174578,
+      "boost": 40.08122545977705,
+      "without_eeg": 46.759286413316744,
+      "without_erp": 45.28760001439016,
+      "without_mri": 45.20460581864797,
+      "late": 46.26803380857194,
+      "stack": 45.52786358683031
+    },
+    {
+      "subject_id": "S015",
+      "actual": 65.30332948712609,
+      "baseline": 44.192073347177306,
+      "eeg": 48.28319460249906,
+      "erp": 51.51020466749697,
+      "mri": 47.22657895295447,
+      "early": 52.09084232599236,
+      "boost": 53.91953895181094,
+      "without_eeg": 51.2653031154498,
+      "without_erp": 48.523362993891446,
+      "without_mri": 52.3429497072347,
+      "late": 49.00665940765017,
+      "stack": 51.59761229943554
+    },
+    {
+      "subject_id": "S114",
+      "actual": 24.42744389521809,
+      "baseline": 44.192073347177306,
+      "eeg": 45.65010179370964,
+      "erp": 40.579216186113605,
+      "mri": 45.347811803886074,
+      "early": 39.25547962784094,
+      "boost": 42.53508280916023,
+      "without_eeg": 39.92811978680647,
+      "without_erp": 44.134478630865054,
+      "without_mri": 39.89703278517779,
+      "late": 43.859043261236444,
+      "stack": 40.08191232099898
+    },
+    {
+      "subject_id": "S076",
+      "actual": 52.57728410807999,
+      "baseline": 44.192073347177306,
+      "eeg": 43.09544454434589,
+      "erp": 42.10946018490999,
+      "mri": 40.92284693276401,
+      "early": 34.80295727401141,
+      "boost": 33.74089086509285,
+      "without_eeg": 37.5786415521425,
+      "without_erp": 37.316179047010735,
+      "without_mri": 39.28643495370081,
+      "late": 42.04258388733996,
+      "stack": 37.80078211368216
+    },
+    {
+      "subject_id": "S097",
+      "actual": 45.940688313074695,
+      "baseline": 44.192073347177306,
+      "eeg": 47.8832639091697,
+      "erp": 43.31730755896649,
+      "mri": 49.60970925079278,
+      "early": 46.89463713481294,
+      "boost": 54.477795663134565,
+      "without_eeg": 45.95157707396721,
+      "without_erp": 50.48215992903609,
+      "without_mri": 44.281178453661596,
+      "late": 46.936760239642986,
+      "stack": 45.6254316836947
+    }
+  ],
+  "coverage": [
+    {
+      "model": "baseline",
+      "n": 123,
+      "total": 123,
+      "rate": 1.0
+    },
+    {
+      "model": "eeg",
+      "n": 123,
+      "total": 123,
+      "rate": 1.0
+    },
+    {
+      "model": "erp",
+      "n": 123,
+      "total": 123,
+      "rate": 1.0
+    },
+    {
+      "model": "mri",
+      "n": 120,
+      "total": 123,
+      "rate": 0.975609756097561
+    },
+    {
+      "model": "early",
+      "n": 120,
+      "total": 123,
+      "rate": 0.975609756097561
+    },
+    {
+      "model": "boost",
+      "n": 120,
+      "total": 123,
+      "rate": 0.975609756097561
+    },
+    {
+      "model": "without_eeg",
+      "n": 120,
+      "total": 123,
+      "rate": 0.975609756097561
+    },
+    {
+      "model": "without_erp",
+      "n": 120,
+      "total": 123,
+      "rate": 0.975609756097561
+    },
+    {
+      "model": "without_mri",
+      "n": 123,
+      "total": 123,
+      "rate": 1.0
+    },
+    {
+      "model": "late",
+      "n": 120,
+      "total": 123,
+      "rate": 0.975609756097561
+    },
+    {
+      "model": "stack",
+      "n": 120,
+      "total": 123,
+      "rate": 0.975609756097561
+    },
+    {
+      "model": "fallback",
+      "n": 123,
+      "total": 123,
+      "rate": 1.0
+    }
+  ],
+  "contributions": [
+    {
+      "subject_id": "S044",
+      "feature": "截距",
+      "value": 46.93422798286612
+    },
+    {
+      "subject_id": "S044",
+      "feature": "m1__erp__erp",
+      "value": -3.9795419823963845
+    },
+    {
+      "subject_id": "S044",
+      "feature": "m2__mri__mri",
+      "value": 0.2050392992300419
+    },
+    {
+      "subject_id": "S044",
+      "feature": "m0__eeg__eeg",
+      "value": 0.03909792949539773
+    },
+    {
+      "subject_id": "S047",
+      "feature": "截距",
+      "value": 46.93422798286612
+    },
+    {
+      "subject_id": "S047",
+      "feature": "m1__erp__erp",
+      "value": -4.612030101665481
+    },
+    {
+      "subject_id": "S047",
+      "feature": "m2__mri__mri",
+      "value": -2.5541458766480925
+    },
+    {
+      "subject_id": "S047",
+      "feature": "m0__eeg__eeg",
+      "value": -1.1639962794620697
+    },
+    {
+      "subject_id": "S004",
+      "feature": "截距",
+      "value": 46.93422798286612
+    },
+    {
+      "subject_id": "S004",
+      "feature": "m0__eeg__eeg",
+      "value": 3.1844902085900535
+    },
+    {
+      "subject_id": "S004",
+      "feature": "m2__mri__mri",
+      "value": -1.4950158389677994
+    },
+    {
+      "subject_id": "S004",
+      "feature": "m1__erp__erp",
+      "value": -0.48869709142108336
+    },
+    {
+      "subject_id": "S055",
+      "feature": "截距",
+      "value": 46.93422798286612
+    },
+    {
+      "subject_id": "S055",
+      "feature": "m1__erp__erp",
+      "value": 5.415892083506651
+    },
+    {
+      "subject_id": "S055",
+      "feature": "m0__eeg__eeg",
+      "value": -2.0822343190167603
+    },
+    {
+      "subject_id": "S055",
+      "feature": "m2__mri__mri",
+      "value": 1.7197748706956608
+    },
+    {
+      "subject_id": "S026",
+      "feature": "截距",
+      "value": 46.93422798286612
+    },
+    {
+      "subject_id": "S026",
+      "feature": "m2__mri__mri",
+      "value": -5.343368701393451
+    },
+    {
+      "subject_id": "S026",
+      "feature": "m1__erp__erp",
+      "value": -1.0779416213816324
+    },
+    {
+      "subject_id": "S026",
+      "feature": "m0__eeg__eeg",
+      "value": 1.0483056224361043
+    },
+    {
+      "subject_id": "S064",
+      "feature": "截距",
+      "value": 46.93422798286612
+    },
+    {
+      "subject_id": "S064",
+      "feature": "m2__mri__mri",
+      "value": 7.608518730253335
+    },
+    {
+      "subject_id": "S064",
+      "feature": "m0__eeg__eeg",
+      "value": 4.623297986876937
+    },
+    {
+      "subject_id": "S064",
+      "feature": "m1__erp__erp",
+      "value": 4.451081635994318
+    },
+    {
+      "subject_id": "S073",
+      "feature": "截距",
+      "value": 46.93422798286612
+    },
+    {
+      "subject_id": "S073",
+      "feature": "m2__mri__mri",
+      "value": 5.364485692564741
+    },
+    {
+      "subject_id": "S073",
+      "feature": "m1__erp__erp",
+      "value": 3.5890053407160725
+    },
+    {
+      "subject_id": "S073",
+      "feature": "m0__eeg__eeg",
+      "value": -0.5097579287099441
+    },
+    {
+      "subject_id": "S010",
+      "feature": "截距",
+      "value": 46.93422798286612
+    },
+    {
+      "subject_id": "S010",
+      "feature": "m0__eeg__eeg",
+      "value": -2.722164636542171
+    },
+    {
+      "subject_id": "S010",
+      "feature": "m2__mri__mri",
+      "value": -0.9142315500863105
+    },
+    {
+      "subject_id": "S010",
+      "feature": "m1__erp__erp",
+      "value": -0.311281907124578
+    },
+    {
+      "subject_id": "S040",
+      "feature": "截距",
+      "value": 46.93422798286612
+    },
+    {
+      "subject_id": "S040",
+      "feature": "m2__mri__mri",
+      "value": -6.198172346262717
+    },
+    {
+      "subject_id": "S040",
+      "feature": "m1__erp__erp",
+      "value": 3.319607812023004
+    },
+    {
+      "subject_id": "S040",
+      "feature": "m0__eeg__eeg",
+      "value": 0.46139711544059037
+    },
+    {
+      "subject_id": "S107",
+      "feature": "截距",
+      "value": 46.93422798286612
+    },
+    {
+      "subject_id": "S107",
+      "feature": "m1__erp__erp",
+      "value": -7.377780551639798
+    },
+    {
+      "subject_id": "S107",
+      "feature": "m0__eeg__eeg",
+      "value": 4.274636825239847
+    },
+    {
+      "subject_id": "S107",
+      "feature": "m2__mri__mri",
+      "value": -1.4549553685815175
+    },
+    {
+      "subject_id": "S018",
+      "feature": "截距",
+      "value": 46.93422798286612
+    },
+    {
+      "subject_id": "S018",
+      "feature": "m2__mri__mri",
+      "value": -4.467311457875784
+    },
+    {
+      "subject_id": "S018",
+      "feature": "m1__erp__erp",
+      "value": 1.1967363854640973
+    },
+    {
+      "subject_id": "S018",
+      "feature": "m0__eeg__eeg",
+      "value": -0.4370122742351774
+    },
+    {
+      "subject_id": "S062",
+      "feature": "截距",
+      "value": 46.93422798286612
+    },
+    {
+      "subject_id": "S062",
+      "feature": "m0__eeg__eeg",
+      "value": 8.02741275500626
+    },
+    {
+      "subject_id": "S062",
+      "feature": "m2__mri__mri",
+      "value": 4.844851192059216
+    },
+    {
+      "subject_id": "S062",
+      "feature": "m1__erp__erp",
+      "value": 3.95697953521922
+    },
+    {
+      "subject_id": "S011",
+      "feature": "截距",
+      "value": 46.93422798286612
+    },
+    {
+      "subject_id": "S011",
+      "feature": "m1__erp__erp",
+      "value": -3.862376649621686
+    },
+    {
+      "subject_id": "S011",
+      "feature": "m0__eeg__eeg",
+      "value": 3.426414399679528
+    },
+    {
+      "subject_id": "S011",
+      "feature": "m2__mri__mri",
+      "value": 2.5486684663258266
+    },
+    {
+      "subject_id": "S036",
+      "feature": "截距",
+      "value": 46.93422798286612
+    },
+    {
+      "subject_id": "S036",
+      "feature": "m1__erp__erp",
+      "value": 6.628929959255623
+    },
+    {
+      "subject_id": "S036",
+      "feature": "m2__mri__mri",
+      "value": 3.687106929299226
+    },
+    {
+      "subject_id": "S036",
+      "feature": "m0__eeg__eeg",
+      "value": 0.29205943595049527
+    },
+    {
+      "subject_id": "S089",
+      "feature": "截距",
+      "value": 46.93422798286612
+    },
+    {
+      "subject_id": "S089",
+      "feature": "m0__eeg__eeg",
+      "value": -2.1819501751806096
+    },
+    {
+      "subject_id": "S089",
+      "feature": "m1__erp__erp",
+      "value": 2.0453117676538946
+    },
+    {
+      "subject_id": "S089",
+      "feature": "m2__mri__mri",
+      "value": -0.7139294143710855
+    },
+    {
+      "subject_id": "S091",
+      "feature": "截距",
+      "value": 46.93422798286612
+    },
+    {
+      "subject_id": "S091",
+      "feature": "m1__erp__erp",
+      "value": 1.880055022090581
+    },
+    {
+      "subject_id": "S091",
+      "feature": "m0__eeg__eeg",
+      "value": -1.7838096261844947
+    },
+    {
+      "subject_id": "S091",
+      "feature": "m2__mri__mri",
+      "value": 0.3965560375108901
+    },
+    {
+      "subject_id": "S109",
+      "feature": "截距",
+      "value": 46.93422798286612
+    },
+    {
+      "subject_id": "S109",
+      "feature": "m1__erp__erp",
+      "value": 2.7277422988554876
+    },
+    {
+      "subject_id": "S109",
+      "feature": "m0__eeg__eeg",
+      "value": -2.3249059075859297
+    },
+    {
+      "subject_id": "S109",
+      "feature": "m2__mri__mri",
+      "value": 2.244279378392727
+    },
+    {
+      "subject_id": "A",
+      "feature": "截距",
+      "value": 46.93422798286612
+    },
+    {
+      "subject_id": "A",
+      "feature": "m2__mri__mri",
+      "value": -5.912095646862133
+    },
+    {
+      "subject_id": "A",
+      "feature": "m1__erp__erp",
+      "value": 4.358084355597912
+    },
+    {
+      "subject_id": "A",
+      "feature": "m0__eeg__eeg",
+      "value": 2.336165773630443
+    },
+    {
+      "subject_id": "S088",
+      "feature": "截距",
+      "value": 46.93422798286612
+    },
+    {
+      "subject_id": "S088",
+      "feature": "m1__erp__erp",
+      "value": 4.939571768782995
+    },
+    {
+      "subject_id": "S088",
+      "feature": "m2__mri__mri",
+      "value": -1.2115888172193232
+    },
+    {
+      "subject_id": "S088",
+      "feature": "m0__eeg__eeg",
+      "value": 0.5511776522620848
+    },
+    {
+      "subject_id": "S104",
+      "feature": "截距",
+      "value": 46.93422798286612
+    },
+    {
+      "subject_id": "S104",
+      "feature": "m2__mri__mri",
+      "value": 3.5202345046285997
+    },
+    {
+      "subject_id": "S104",
+      "feature": "m0__eeg__eeg",
+      "value": 2.3738451965644263
+    },
+    {
+      "subject_id": "S104",
+      "feature": "m1__erp__erp",
+      "value": -1.9264168669300321
+    },
+    {
+      "subject_id": "S065",
+      "feature": "截距",
+      "value": 46.93422798286612
+    },
+    {
+      "subject_id": "S065",
+      "feature": "m1__erp__erp",
+      "value": -2.719523716132509
+    },
+    {
+      "subject_id": "S065",
+      "feature": "m0__eeg__eeg",
+      "value": 0.5121027535111283
+    },
+    {
+      "subject_id": "S065",
+      "feature": "m2__mri__mri",
+      "value": -0.4026653177619179
+    },
+    {
+      "subject_id": "S045",
+      "feature": "截距",
+      "value": 46.93422798286612
+    },
+    {
+      "subject_id": "S045",
+      "feature": "m0__eeg__eeg",
+      "value": 6.590548388698139
+    },
+    {
+      "subject_id": "S045",
+      "feature": "m1__erp__erp",
+      "value": -2.378260665678197
+    },
+    {
+      "subject_id": "S045",
+      "feature": "m2__mri__mri",
+      "value": -0.3865535894367311
+    },
+    {
+      "subject_id": "S031",
+      "feature": "截距",
+      "value": 46.93422798286612
+    },
+    {
+      "subject_id": "S031",
+      "feature": "m0__eeg__eeg",
+      "value": 5.685863137559263
+    },
+    {
+      "subject_id": "S031",
+      "feature": "m1__erp__erp",
+      "value": 1.4788603573841204
+    },
+    {
+      "subject_id": "S031",
+      "feature": "m2__mri__mri",
+      "value": -1.0807759026870496
+    },
+    {
+      "subject_id": "S070",
+      "feature": "截距",
+      "value": 46.93422798286612
+    },
+    {
+      "subject_id": "S070",
+      "feature": "m2__mri__mri",
+      "value": 4.425690476767222
+    },
+    {
+      "subject_id": "S070",
+      "feature": "m1__erp__erp",
+      "value": 3.9963890809437714
+    },
+    {
+      "subject_id": "S070",
+      "feature": "m0__eeg__eeg",
+      "value": -1.056093166822821
+    },
+    {
+      "subject_id": "S042",
+      "feature": "截距",
+      "value": 46.93422798286612
+    },
+    {
+      "subject_id": "S042",
+      "feature": "m0__eeg__eeg",
+      "value": 1.0009720370096615
+    },
+    {
+      "subject_id": "S042",
+      "feature": "m2__mri__mri",
+      "value": 0.5263153200339239
+    },
+    {
+      "subject_id": "S042",
+      "feature": "m1__erp__erp",
+      "value": 0.12186189790138005
+    },
+    {
+      "subject_id": "S012",
+      "feature": "截距",
+      "value": 46.93422798286612
+    },
+    {
+      "subject_id": "S012",
+      "feature": "m0__eeg__eeg",
+      "value": -1.4412941685171314
+    },
+    {
+      "subject_id": "S012",
+      "feature": "m1__erp__erp",
+      "value": -0.24312205701546044
+    },
+    {
+      "subject_id": "S012",
+      "feature": "m2__mri__mri",
+      "value": 0.08356206012427322
+    },
+    {
+      "subject_id": "S015",
+      "feature": "截距",
+      "value": 46.93422798286612
+    },
+    {
+      "subject_id": "S015",
+      "feature": "m1__erp__erp",
+      "value": 3.8371564302268566
+    },
+    {
+      "subject_id": "S015",
+      "feature": "m0__eeg__eeg",
+      "value": 1.0750142674256127
+    },
+    {
+      "subject_id": "S015",
+      "feature": "m2__mri__mri",
+      "value": 0.24444364547377256
+    },
+    {
+      "subject_id": "S114",
+      "feature": "截距",
+      "value": 46.93422798286612
+    },
+    {
+      "subject_id": "S114",
+      "feature": "m1__erp__erp",
+      "value": -5.3289551194563325
+    },
+    {
+      "subject_id": "S114",
+      "feature": "m2__mri__mri",
+      "value": -1.3264514015850717
+    },
+    {
+      "subject_id": "S114",
+      "feature": "m0__eeg__eeg",
+      "value": -1.0233418339837728
+    },
+    {
+      "subject_id": "S076",
+      "feature": "截距",
+      "value": 46.93422798286612
+    },
+    {
+      "subject_id": "S076",
+      "feature": "m2__mri__mri",
+      "value": -5.026300743160926
+    },
+    {
+      "subject_id": "S076",
+      "feature": "m1__erp__erp",
+      "value": -4.045778651464496
+    },
+    {
+      "subject_id": "S076",
+      "feature": "m0__eeg__eeg",
+      "value": -3.0591913142292877
+    },
+    {
+      "subject_id": "S097",
+      "feature": "截距",
+      "value": 46.93422798286612
+    },
+    {
+      "subject_id": "S097",
+      "feature": "m1__erp__erp",
+      "value": -3.0329458427528837
+    },
+    {
+      "subject_id": "S097",
+      "feature": "m2__mri__mri",
+      "value": 2.2370522469316034
+    },
+    {
+      "subject_id": "S097",
+      "feature": "m0__eeg__eeg",
+      "value": 0.7563027477680969
+    }
+  ],
+  "run_id": "V3-ebfd780266fa4342"
+}

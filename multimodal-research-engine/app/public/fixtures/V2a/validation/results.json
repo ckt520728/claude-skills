@@ -1,0 +1,1031 @@
+{
+  "summary": {
+    "input_rows": 246,
+    "input_subjects": 123,
+    "valid_rows": 246,
+    "paired": 123,
+    "batches": {
+      "b0": {
+        "protein": {
+          "coverage": 1.0,
+          "missing": 0.0
+        },
+        "phosphosite": {
+          "coverage": 0.8548387096774194,
+          "missing": 0.14516129032258066
+        }
+      },
+      "b1": {
+        "protein": {
+          "coverage": 1.0,
+          "missing": 0.0
+        },
+        "phosphosite": {
+          "coverage": 0.8524590163934426,
+          "missing": 0.14754098360655737
+        }
+      }
+    },
+    "scope": "匯出表，原始譜圖未驗證"
+  },
+  "records": [
+    {
+      "subject_id": "A",
+      "plex": "P0",
+      "log2_protein": 1.0,
+      "log2_phosphosite": null
+    },
+    {
+      "subject_id": "B",
+      "plex": "P1",
+      "log2_protein": 0.0002721643515197769,
+      "log2_phosphosite": 0.6443984256986139
+    },
+    {
+      "subject_id": "C",
+      "plex": "P2",
+      "log2_protein": 1.3911469791281306,
+      "log2_phosphosite": 0.873962817227075
+    },
+    {
+      "subject_id": "S003",
+      "plex": "P3",
+      "log2_protein": 0.7548863447187735,
+      "log2_phosphosite": 0.6721631727952548
+    },
+    {
+      "subject_id": "S004",
+      "plex": "P4",
+      "log2_protein": 1.7939002504987531,
+      "log2_phosphosite": 1.0712706023920484
+    },
+    {
+      "subject_id": "S005",
+      "plex": "P5",
+      "log2_protein": 0.16856763961837373,
+      "log2_phosphosite": 1.3019690633077934
+    },
+    {
+      "subject_id": "S006",
+      "plex": "P6",
+      "log2_protein": 1.3510206301066363,
+      "log2_phosphosite": 1.7102130777235134
+    },
+    {
+      "subject_id": "S007",
+      "plex": "P7",
+      "log2_protein": 1.0962277125312214,
+      "log2_phosphosite": null
+    },
+    {
+      "subject_id": "S008",
+      "plex": "P8",
+      "log2_protein": 0.6370453539185537,
+      "log2_phosphosite": 0.9982301911544589
+    },
+    {
+      "subject_id": "S009",
+      "plex": "P9",
+      "log2_protein": 1.8397808659410337,
+      "log2_phosphosite": 1.3429861178356193
+    },
+    {
+      "subject_id": "S010",
+      "plex": "P10",
+      "log2_protein": 1.2840612984914133,
+      "log2_phosphosite": 1.1899535089421631
+    },
+    {
+      "subject_id": "S011",
+      "plex": "P11",
+      "log2_protein": 0.7362399934336334,
+      "log2_phosphosite": 0.9252954820961232
+    },
+    {
+      "subject_id": "S012",
+      "plex": "P12",
+      "log2_protein": 2.0260746271671763,
+      "log2_phosphosite": 1.3397485106845934
+    },
+    {
+      "subject_id": "S013",
+      "plex": "P13",
+      "log2_protein": 1.2739573924001233,
+      "log2_phosphosite": 1.1918588425048968
+    },
+    {
+      "subject_id": "S014",
+      "plex": "P14",
+      "log2_protein": 1.5379815475458587,
+      "log2_phosphosite": null
+    },
+    {
+      "subject_id": "S015",
+      "plex": "P15",
+      "log2_protein": 0.6506575006674735,
+      "log2_phosphosite": 1.1711318949875107
+    },
+    {
+      "subject_id": "S016",
+      "plex": "P16",
+      "log2_protein": 1.5235460575330562,
+      "log2_phosphosite": 0.9932311368604774
+    },
+    {
+      "subject_id": "S017",
+      "plex": "P17",
+      "log2_protein": 0.17166517810047477,
+      "log2_phosphosite": 0.9669017725184696
+    },
+    {
+      "subject_id": "S018",
+      "plex": "P18",
+      "log2_protein": 1.2776484442462595,
+      "log2_phosphosite": 1.34009844978846
+    },
+    {
+      "subject_id": "S019",
+      "plex": "P19",
+      "log2_protein": 1.1951891821799672,
+      "log2_phosphosite": 0.29125585422666234
+    },
+    {
+      "subject_id": "S020",
+      "plex": "P20",
+      "log2_protein": 0.9227933556087669,
+      "log2_phosphosite": 0.8011443781168337
+    },
+    {
+      "subject_id": "S021",
+      "plex": "P21",
+      "log2_protein": 0.42158839117615,
+      "log2_phosphosite": null
+    },
+    {
+      "subject_id": "S022",
+      "plex": "P22",
+      "log2_protein": 0.6979036761968747,
+      "log2_phosphosite": 1.5574696676338453
+    },
+    {
+      "subject_id": "S023",
+      "plex": "P23",
+      "log2_protein": 0.5070980696373999,
+      "log2_phosphosite": 0.5836153262843382
+    },
+    {
+      "subject_id": "S024",
+      "plex": "P24",
+      "log2_protein": 0.19054370584429225,
+      "log2_phosphosite": 0.2513365283993121
+    },
+    {
+      "subject_id": "S025",
+      "plex": "P25",
+      "log2_protein": 0.3656444968607442,
+      "log2_phosphosite": 1.2463649646427601
+    },
+    {
+      "subject_id": "S026",
+      "plex": "P26",
+      "log2_protein": 1.5889153617836493,
+      "log2_phosphosite": 1.4301764306779896
+    },
+    {
+      "subject_id": "S027",
+      "plex": "P27",
+      "log2_protein": 0.9114872581883118,
+      "log2_phosphosite": 1.2831975749805853
+    },
+    {
+      "subject_id": "S028",
+      "plex": "P28",
+      "log2_protein": 0.8846369600258974,
+      "log2_phosphosite": null
+    },
+    {
+      "subject_id": "S029",
+      "plex": "P29",
+      "log2_protein": 0.9552361500565656,
+      "log2_phosphosite": 0.535496147025909
+    },
+    {
+      "subject_id": "S030",
+      "plex": "P30",
+      "log2_protein": 0.9039144832476493,
+      "log2_phosphosite": 1.60293037760714
+    },
+    {
+      "subject_id": "S031",
+      "plex": "P31",
+      "log2_protein": 1.816435349824185,
+      "log2_phosphosite": 0.9546147883312983
+    },
+    {
+      "subject_id": "S032",
+      "plex": "P32",
+      "log2_protein": 0.5961975114640499,
+      "log2_phosphosite": 0.8451024205316804
+    },
+    {
+      "subject_id": "S033",
+      "plex": "P33",
+      "log2_protein": -0.48685349314089965,
+      "log2_phosphosite": 1.6601942548605484
+    },
+    {
+      "subject_id": "S034",
+      "plex": "P34",
+      "log2_protein": 0.15824876936981447,
+      "log2_phosphosite": 0.8196191551654932
+    },
+    {
+      "subject_id": "S035",
+      "plex": "P35",
+      "log2_protein": 0.48548334200802845,
+      "log2_phosphosite": null
+    },
+    {
+      "subject_id": "S036",
+      "plex": "P36",
+      "log2_protein": 0.41958366871754027,
+      "log2_phosphosite": 1.4220224402948132
+    },
+    {
+      "subject_id": "S037",
+      "plex": "P37",
+      "log2_protein": 1.4257253844445401,
+      "log2_phosphosite": 0.6962321610665674
+    },
+    {
+      "subject_id": "S038",
+      "plex": "P38",
+      "log2_protein": 1.3330803498781236,
+      "log2_phosphosite": 1.7333726429756426
+    },
+    {
+      "subject_id": "S039",
+      "plex": "P39",
+      "log2_protein": 1.0413974497962064,
+      "log2_phosphosite": 0.5265737064270022
+    },
+    {
+      "subject_id": "S040",
+      "plex": "P40",
+      "log2_protein": 1.2934435227187224,
+      "log2_phosphosite": 1.109400882280613
+    },
+    {
+      "subject_id": "S041",
+      "plex": "P41",
+      "log2_protein": 1.6820125324847455,
+      "log2_phosphosite": 0.8227358729476988
+    },
+    {
+      "subject_id": "S042",
+      "plex": "P42",
+      "log2_protein": 0.6236498077830923,
+      "log2_phosphosite": null
+    },
+    {
+      "subject_id": "S043",
+      "plex": "P43",
+      "log2_protein": 2.551393788101805,
+      "log2_phosphosite": -0.12686605284588026
+    },
+    {
+      "subject_id": "S044",
+      "plex": "P44",
+      "log2_protein": -0.008418154183669202,
+      "log2_phosphosite": 1.479123578161139
+    },
+    {
+      "subject_id": "S045",
+      "plex": "P45",
+      "log2_protein": 1.2734335289480354,
+      "log2_phosphosite": 1.3602192164776135
+    },
+    {
+      "subject_id": "S046",
+      "plex": "P46",
+      "log2_protein": 0.8848880201145191,
+      "log2_phosphosite": 0.4344480217851663
+    },
+    {
+      "subject_id": "S047",
+      "plex": "P47",
+      "log2_protein": 1.3725583843510583,
+      "log2_phosphosite": 0.8858792629271433
+    },
+    {
+      "subject_id": "S048",
+      "plex": "P48",
+      "log2_protein": 2.1235767225668614,
+      "log2_phosphosite": 1.5403823554939589
+    },
+    {
+      "subject_id": "S049",
+      "plex": "P49",
+      "log2_protein": 2.069868686266891,
+      "log2_phosphosite": null
+    },
+    {
+      "subject_id": "S050",
+      "plex": "P50",
+      "log2_protein": 0.33917455180734724,
+      "log2_phosphosite": 0.8110099772089896
+    },
+    {
+      "subject_id": "S051",
+      "plex": "P51",
+      "log2_protein": 0.17118643796652666,
+      "log2_phosphosite": 1.9807516460057935
+    },
+    {
+      "subject_id": "S052",
+      "plex": "P52",
+      "log2_protein": 1.9871476216193296,
+      "log2_phosphosite": 0.7475608050262892
+    },
+    {
+      "subject_id": "S053",
+      "plex": "P53",
+      "log2_protein": 1.4449042403854584,
+      "log2_phosphosite": 1.2612624374364065
+    },
+    {
+      "subject_id": "S054",
+      "plex": "P54",
+      "log2_protein": 0.7139825116172656,
+      "log2_phosphosite": 1.466432297046806
+    },
+    {
+      "subject_id": "S055",
+      "plex": "P55",
+      "log2_protein": 1.3661763726826086,
+      "log2_phosphosite": 1.1445771118342236
+    },
+    {
+      "subject_id": "S056",
+      "plex": "P56",
+      "log2_protein": 1.467914764815557,
+      "log2_phosphosite": null
+    },
+    {
+      "subject_id": "S057",
+      "plex": "P57",
+      "log2_protein": 2.6315372879197776,
+      "log2_phosphosite": 1.2877195083562247
+    },
+    {
+      "subject_id": "S058",
+      "plex": "P58",
+      "log2_protein": 2.0628617431918927,
+      "log2_phosphosite": 1.5955629712019332
+    },
+    {
+      "subject_id": "S059",
+      "plex": "P59",
+      "log2_protein": 0.12166210162954894,
+      "log2_phosphosite": 0.8929693400637255
+    },
+    {
+      "subject_id": "S060",
+      "plex": "P60",
+      "log2_protein": 0.25740826204174194,
+      "log2_phosphosite": 1.8934352730744486
+    },
+    {
+      "subject_id": "S061",
+      "plex": "P61",
+      "log2_protein": 0.062271781596047404,
+      "log2_phosphosite": 1.226995463539823
+    },
+    {
+      "subject_id": "S062",
+      "plex": "P62",
+      "log2_protein": 1.4011032032266488,
+      "log2_phosphosite": 0.9864872785335823
+    },
+    {
+      "subject_id": "S063",
+      "plex": "P63",
+      "log2_protein": 0.7422786906657048,
+      "log2_phosphosite": null
+    },
+    {
+      "subject_id": "S064",
+      "plex": "P64",
+      "log2_protein": 1.297473714020967,
+      "log2_phosphosite": 1.8308861485551633
+    },
+    {
+      "subject_id": "S065",
+      "plex": "P65",
+      "log2_protein": 0.5934639613273509,
+      "log2_phosphosite": 1.175698804384301
+    },
+    {
+      "subject_id": "S066",
+      "plex": "P66",
+      "log2_protein": 0.12985481240242702,
+      "log2_phosphosite": 0.44246225604606604
+    },
+    {
+      "subject_id": "S067",
+      "plex": "P67",
+      "log2_protein": 0.999527948287847,
+      "log2_phosphosite": 0.8349878146690566
+    },
+    {
+      "subject_id": "S068",
+      "plex": "P68",
+      "log2_protein": 2.243784720137813,
+      "log2_phosphosite": 0.47084850431853287
+    },
+    {
+      "subject_id": "S069",
+      "plex": "P69",
+      "log2_protein": 0.9720215942653603,
+      "log2_phosphosite": 0.9671895289313239
+    },
+    {
+      "subject_id": "S070",
+      "plex": "P70",
+      "log2_protein": 0.8189958683886065,
+      "log2_phosphosite": null
+    },
+    {
+      "subject_id": "S071",
+      "plex": "P71",
+      "log2_protein": 1.3071543057393553,
+      "log2_phosphosite": 0.604933171244169
+    },
+    {
+      "subject_id": "S072",
+      "plex": "P72",
+      "log2_protein": 0.6133957405514696,
+      "log2_phosphosite": -0.11197524351374533
+    },
+    {
+      "subject_id": "S073",
+      "plex": "P73",
+      "log2_protein": 1.5570512121736186,
+      "log2_phosphosite": 0.9906586371451507
+    },
+    {
+      "subject_id": "S074",
+      "plex": "P74",
+      "log2_protein": 1.141255955335792,
+      "log2_phosphosite": 0.5951365539769702
+    },
+    {
+      "subject_id": "S075",
+      "plex": "P75",
+      "log2_protein": 0.8357070543355984,
+      "log2_phosphosite": 0.9704717762333148
+    },
+    {
+      "subject_id": "S076",
+      "plex": "P76",
+      "log2_protein": 1.7031682308129863,
+      "log2_phosphosite": 1.1676237426608003
+    },
+    {
+      "subject_id": "S077",
+      "plex": "P77",
+      "log2_protein": 0.7509396956643908,
+      "log2_phosphosite": null
+    },
+    {
+      "subject_id": "S078",
+      "plex": "P78",
+      "log2_protein": 0.3219292107162035,
+      "log2_phosphosite": 0.586895223384154
+    },
+    {
+      "subject_id": "S079",
+      "plex": "P79",
+      "log2_protein": -0.0013025365683612122,
+      "log2_phosphosite": 0.37668193585835485
+    },
+    {
+      "subject_id": "S080",
+      "plex": "P80",
+      "log2_protein": 1.3573891210463058,
+      "log2_phosphosite": 0.7043203060599508
+    },
+    {
+      "subject_id": "S081",
+      "plex": "P81",
+      "log2_protein": 0.7729277929410232,
+      "log2_phosphosite": 0.41776140900267666
+    },
+    {
+      "subject_id": "S082",
+      "plex": "P82",
+      "log2_protein": 1.3646579633317204,
+      "log2_phosphosite": 0.7998214176017617
+    },
+    {
+      "subject_id": "S083",
+      "plex": "P83",
+      "log2_protein": 0.786153923134699,
+      "log2_phosphosite": 1.2895055208945525
+    },
+    {
+      "subject_id": "S084",
+      "plex": "P84",
+      "log2_protein": 0.4180481923991408,
+      "log2_phosphosite": null
+    },
+    {
+      "subject_id": "S085",
+      "plex": "P85",
+      "log2_protein": 1.3475448517532795,
+      "log2_phosphosite": 0.7833400477671688
+    },
+    {
+      "subject_id": "S086",
+      "plex": "P86",
+      "log2_protein": 1.6595692692056323,
+      "log2_phosphosite": 0.968464788387065
+    },
+    {
+      "subject_id": "S087",
+      "plex": "P87",
+      "log2_protein": 1.076658039052207,
+      "log2_phosphosite": 1.4181844399813892
+    },
+    {
+      "subject_id": "S088",
+      "plex": "P88",
+      "log2_protein": 2.0796401627829573,
+      "log2_phosphosite": 0.6541109972727774
+    },
+    {
+      "subject_id": "S089",
+      "plex": "P89",
+      "log2_protein": 1.4815649042655963,
+      "log2_phosphosite": 1.2749789631914998
+    },
+    {
+      "subject_id": "S090",
+      "plex": "P90",
+      "log2_protein": 1.0589004793484804,
+      "log2_phosphosite": 1.3725823091541347
+    },
+    {
+      "subject_id": "S091",
+      "plex": "P91",
+      "log2_protein": 0.9603480731320566,
+      "log2_phosphosite": null
+    },
+    {
+      "subject_id": "S092",
+      "plex": "P92",
+      "log2_protein": 0.9753663744916956,
+      "log2_phosphosite": 0.7929654967961044
+    },
+    {
+      "subject_id": "S093",
+      "plex": "P93",
+      "log2_protein": 1.0417389615646844,
+      "log2_phosphosite": 0.49741696797986634
+    },
+    {
+      "subject_id": "S094",
+      "plex": "P94",
+      "log2_protein": 1.8923015867922919,
+      "log2_phosphosite": 1.6976795441464114
+    },
+    {
+      "subject_id": "S095",
+      "plex": "P95",
+      "log2_protein": 1.2409509765069906,
+      "log2_phosphosite": 0.992771465198234
+    },
+    {
+      "subject_id": "S096",
+      "plex": "P96",
+      "log2_protein": 1.1547587161228776,
+      "log2_phosphosite": 1.0382792178237255
+    },
+    {
+      "subject_id": "S097",
+      "plex": "P97",
+      "log2_protein": 1.320486724895619,
+      "log2_phosphosite": 1.2615531998764817
+    },
+    {
+      "subject_id": "S098",
+      "plex": "P98",
+      "log2_protein": 0.8052479466084757,
+      "log2_phosphosite": null
+    },
+    {
+      "subject_id": "S099",
+      "plex": "P99",
+      "log2_protein": 1.509671875933484,
+      "log2_phosphosite": 1.502176469880789
+    },
+    {
+      "subject_id": "S100",
+      "plex": "P100",
+      "log2_protein": 0.17758540588358773,
+      "log2_phosphosite": 1.2999776071481186
+    },
+    {
+      "subject_id": "S101",
+      "plex": "P101",
+      "log2_protein": 1.7640048553765713,
+      "log2_phosphosite": 1.3190143709831714
+    },
+    {
+      "subject_id": "S102",
+      "plex": "P102",
+      "log2_protein": 0.5151701153530119,
+      "log2_phosphosite": -0.10706269832017323
+    },
+    {
+      "subject_id": "S103",
+      "plex": "P103",
+      "log2_protein": 1.701064517385836,
+      "log2_phosphosite": 1.4912665247705217
+    },
+    {
+      "subject_id": "S104",
+      "plex": "P104",
+      "log2_protein": 0.6342860432729065,
+      "log2_phosphosite": 0.5541322503772443
+    },
+    {
+      "subject_id": "S105",
+      "plex": "P105",
+      "log2_protein": 1.525597506998703,
+      "log2_phosphosite": null
+    },
+    {
+      "subject_id": "S106",
+      "plex": "P106",
+      "log2_protein": 0.3269626784946409,
+      "log2_phosphosite": 1.0335542902999233
+    },
+    {
+      "subject_id": "S107",
+      "plex": "P107",
+      "log2_protein": 1.1872745041969637,
+      "log2_phosphosite": 0.9238812326321844
+    },
+    {
+      "subject_id": "S108",
+      "plex": "P108",
+      "log2_protein": 1.6385353525267465,
+      "log2_phosphosite": 0.5637527060388487
+    },
+    {
+      "subject_id": "S109",
+      "plex": "P109",
+      "log2_protein": 0.9027513677744619,
+      "log2_phosphosite": 0.9689050214074868
+    },
+    {
+      "subject_id": "S110",
+      "plex": "P110",
+      "log2_protein": -0.27511305048871293,
+      "log2_phosphosite": -0.7897022532530364
+    },
+    {
+      "subject_id": "S111",
+      "plex": "P111",
+      "log2_protein": 0.9420228302853397,
+      "log2_phosphosite": 1.2983367440854954
+    },
+    {
+      "subject_id": "S112",
+      "plex": "P112",
+      "log2_protein": -0.054899744737299194,
+      "log2_phosphosite": null
+    },
+    {
+      "subject_id": "S113",
+      "plex": "P113",
+      "log2_protein": 0.5419049249792609,
+      "log2_phosphosite": 1.5729910023641454
+    },
+    {
+      "subject_id": "S114",
+      "plex": "P114",
+      "log2_protein": 1.0865315990999997,
+      "log2_phosphosite": 1.3352707729497348
+    },
+    {
+      "subject_id": "S115",
+      "plex": "P115",
+      "log2_protein": -0.0010216892247099096,
+      "log2_phosphosite": 1.1807652952287366
+    },
+    {
+      "subject_id": "S116",
+      "plex": "P116",
+      "log2_protein": 0.6052616490270291,
+      "log2_phosphosite": 1.4917106047558004
+    },
+    {
+      "subject_id": "S117",
+      "plex": "P117",
+      "log2_protein": 0.37119524325674114,
+      "log2_phosphosite": -0.023272609578711467
+    },
+    {
+      "subject_id": "S118",
+      "plex": "P118",
+      "log2_protein": 0.25614913650316495,
+      "log2_phosphosite": 0.9744506007702141
+    },
+    {
+      "subject_id": "S119",
+      "plex": "P119",
+      "log2_protein": 1.0921837243848573,
+      "log2_phosphosite": null
+    },
+    {
+      "subject_id": "S120",
+      "plex": "P120",
+      "log2_protein": 0.4103180255154557,
+      "log2_phosphosite": 0.28677571421005954
+    },
+    {
+      "subject_id": "S121",
+      "plex": "P121",
+      "log2_protein": 0.693198189762664,
+      "log2_phosphosite": 1.7235172582631098
+    },
+    {
+      "subject_id": "S122",
+      "plex": "P122",
+      "log2_protein": 0.32424169260124724,
+      "log2_phosphosite": 0.7249740707182939
+    }
+  ],
+  "qc": [
+    {
+      "row": 2,
+      "subject_id": "A",
+      "field": "phosphosite",
+      "reason": "強度無效或缺失",
+      "action": "該層不配對"
+    },
+    {
+      "row": 3,
+      "subject_id": "A",
+      "field": "phosphosite",
+      "reason": "強度無效或缺失",
+      "action": "該層不配對"
+    },
+    {
+      "row": 16,
+      "subject_id": "S007",
+      "field": "phosphosite",
+      "reason": "強度無效或缺失",
+      "action": "該層不配對"
+    },
+    {
+      "row": 17,
+      "subject_id": "S007",
+      "field": "phosphosite",
+      "reason": "強度無效或缺失",
+      "action": "該層不配對"
+    },
+    {
+      "row": 30,
+      "subject_id": "S014",
+      "field": "phosphosite",
+      "reason": "強度無效或缺失",
+      "action": "該層不配對"
+    },
+    {
+      "row": 31,
+      "subject_id": "S014",
+      "field": "phosphosite",
+      "reason": "強度無效或缺失",
+      "action": "該層不配對"
+    },
+    {
+      "row": 44,
+      "subject_id": "S021",
+      "field": "phosphosite",
+      "reason": "強度無效或缺失",
+      "action": "該層不配對"
+    },
+    {
+      "row": 45,
+      "subject_id": "S021",
+      "field": "phosphosite",
+      "reason": "強度無效或缺失",
+      "action": "該層不配對"
+    },
+    {
+      "row": 58,
+      "subject_id": "S028",
+      "field": "phosphosite",
+      "reason": "強度無效或缺失",
+      "action": "該層不配對"
+    },
+    {
+      "row": 59,
+      "subject_id": "S028",
+      "field": "phosphosite",
+      "reason": "強度無效或缺失",
+      "action": "該層不配對"
+    },
+    {
+      "row": 72,
+      "subject_id": "S035",
+      "field": "phosphosite",
+      "reason": "強度無效或缺失",
+      "action": "該層不配對"
+    },
+    {
+      "row": 73,
+      "subject_id": "S035",
+      "field": "phosphosite",
+      "reason": "強度無效或缺失",
+      "action": "該層不配對"
+    },
+    {
+      "row": 86,
+      "subject_id": "S042",
+      "field": "phosphosite",
+      "reason": "強度無效或缺失",
+      "action": "該層不配對"
+    },
+    {
+      "row": 87,
+      "subject_id": "S042",
+      "field": "phosphosite",
+      "reason": "強度無效或缺失",
+      "action": "該層不配對"
+    },
+    {
+      "row": 100,
+      "subject_id": "S049",
+      "field": "phosphosite",
+      "reason": "強度無效或缺失",
+      "action": "該層不配對"
+    },
+    {
+      "row": 101,
+      "subject_id": "S049",
+      "field": "phosphosite",
+      "reason": "強度無效或缺失",
+      "action": "該層不配對"
+    },
+    {
+      "row": 114,
+      "subject_id": "S056",
+      "field": "phosphosite",
+      "reason": "強度無效或缺失",
+      "action": "該層不配對"
+    },
+    {
+      "row": 115,
+      "subject_id": "S056",
+      "field": "phosphosite",
+      "reason": "強度無效或缺失",
+      "action": "該層不配對"
+    },
+    {
+      "row": 128,
+      "subject_id": "S063",
+      "field": "phosphosite",
+      "reason": "強度無效或缺失",
+      "action": "該層不配對"
+    },
+    {
+      "row": 129,
+      "subject_id": "S063",
+      "field": "phosphosite",
+      "reason": "強度無效或缺失",
+      "action": "該層不配對"
+    },
+    {
+      "row": 142,
+      "subject_id": "S070",
+      "field": "phosphosite",
+      "reason": "強度無效或缺失",
+      "action": "該層不配對"
+    },
+    {
+      "row": 143,
+      "subject_id": "S070",
+      "field": "phosphosite",
+      "reason": "強度無效或缺失",
+      "action": "該層不配對"
+    },
+    {
+      "row": 156,
+      "subject_id": "S077",
+      "field": "phosphosite",
+      "reason": "強度無效或缺失",
+      "action": "該層不配對"
+    },
+    {
+      "row": 157,
+      "subject_id": "S077",
+      "field": "phosphosite",
+      "reason": "強度無效或缺失",
+      "action": "該層不配對"
+    },
+    {
+      "row": 170,
+      "subject_id": "S084",
+      "field": "phosphosite",
+      "reason": "強度無效或缺失",
+      "action": "該層不配對"
+    },
+    {
+      "row": 171,
+      "subject_id": "S084",
+      "field": "phosphosite",
+      "reason": "強度無效或缺失",
+      "action": "該層不配對"
+    },
+    {
+      "row": 184,
+      "subject_id": "S091",
+      "field": "phosphosite",
+      "reason": "強度無效或缺失",
+      "action": "該層不配對"
+    },
+    {
+      "row": 185,
+      "subject_id": "S091",
+      "field": "phosphosite",
+      "reason": "強度無效或缺失",
+      "action": "該層不配對"
+    },
+    {
+      "row": 198,
+      "subject_id": "S098",
+      "field": "phosphosite",
+      "reason": "強度無效或缺失",
+      "action": "該層不配對"
+    },
+    {
+      "row": 199,
+      "subject_id": "S098",
+      "field": "phosphosite",
+      "reason": "強度無效或缺失",
+      "action": "該層不配對"
+    },
+    {
+      "row": 212,
+      "subject_id": "S105",
+      "field": "phosphosite",
+      "reason": "強度無效或缺失",
+      "action": "該層不配對"
+    },
+    {
+      "row": 213,
+      "subject_id": "S105",
+      "field": "phosphosite",
+      "reason": "強度無效或缺失",
+      "action": "該層不配對"
+    },
+    {
+      "row": 226,
+      "subject_id": "S112",
+      "field": "phosphosite",
+      "reason": "強度無效或缺失",
+      "action": "該層不配對"
+    },
+    {
+      "row": 227,
+      "subject_id": "S112",
+      "field": "phosphosite",
+      "reason": "強度無效或缺失",
+      "action": "該層不配對"
+    },
+    {
+      "row": 240,
+      "subject_id": "S119",
+      "field": "phosphosite",
+      "reason": "強度無效或缺失",
+      "action": "該層不配對"
+    },
+    {
+      "row": 241,
+      "subject_id": "S119",
+      "field": "phosphosite",
+      "reason": "強度無效或缺失",
+      "action": "該層不配對"
+    }
+  ],
+  "case": "V2a",
+  "rows": 246,
+  "subjects": 123,
+  "modalities": [],
+  "simulated": true,
+  "run_id": "V2a-6bcecd3a26ac4c7b"
+}

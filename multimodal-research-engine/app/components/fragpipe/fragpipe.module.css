@@ -1,0 +1,54 @@
+.tool{display:grid;gap:18px;margin-top:26px}
+.panel{background:#fff;border:1px solid var(--line);border-radius:18px;padding:clamp(16px,3vw,28px);min-width:0}
+.panel h2{font-size:1.35rem;margin:0 0 6px}
+.panel h3{font-size:1.05rem;margin:0 0 4px}
+.panel p{margin:4px 0 12px;max-width:72ch}
+.actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:14px 0}
+.button{font:inherit;font-weight:700;border-radius:8px;padding:9px 14px;border:1px solid var(--teal);background:#fff;color:var(--teal);cursor:pointer;display:inline-block;min-height:42px}
+.button:hover{background:#edf6f2}
+.button:focus-within{outline:3px solid #c48130;outline-offset:3px}
+.button input{position:absolute;width:1px;height:1px;opacity:0}
+.primary{composes:button;background:var(--teal);color:#fff}
+.primary:hover{background:#184b41}
+.primary:disabled{opacity:.55;cursor:default}
+.drop{border:2px dashed #9dbab3;border-radius:14px;padding:18px;background:#f8fbfa}
+.over{composes:drop;background:#e3f3ec;border-color:var(--teal)}
+.fields{display:grid;grid-template-columns:repeat(auto-fill,minmax(205px,1fr));gap:14px;margin:14px 0}
+.fields label,.inline label{display:grid;gap:4px;font-weight:650;font-size:.93rem;align-content:start}
+.fields small{font-weight:400;color:#49636a}
+.fields input,.fields select,.inline input,.inline select,.table input,.files input{font:inherit;min-height:38px;width:100%;padding:6px 8px;border:1px solid #7f9c98;border-radius:8px;background:#fff;color:inherit}
+.fields .check,.inline .check{display:flex;gap:8px;align-items:center;font-weight:500}
+.fields .check input,.inline .check input{width:18px;min-height:18px;flex:none}
+.inline{display:flex;flex-wrap:wrap;gap:14px;align-items:end;margin:12px 0}
+.inline input[type=number]{width:100px}
+.files{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:8px}
+.files li{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;padding:8px 12px;border:1px solid var(--line);border-radius:10px;overflow-wrap:anywhere}
+.files li>span:first-child{flex:1 1 220px}
+.files label{display:flex;align-items:center;gap:6px;font-size:.9rem}
+.files input{width:130px}
+.remove{font:inherit;border:0;background:none;color:#8b3520;cursor:pointer;text-decoration:underline;min-height:32px}
+.error{background:#fff0ea;color:#8b2a12;border-radius:10px;padding:10px 14px;white-space:pre-line}
+.warn{background:#fff7e7;border-left:4px solid #bb8336;padding:10px 14px;border-radius:4px}
+.note{color:#49636a;font-size:.92rem}
+.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px;margin:14px 0}
+.metrics div{padding:12px;background:#edf6f2;border-radius:9px;font-size:.92rem}
+.metrics strong{display:block;font-size:1.5rem;line-height:1.3}
+.charts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:26px;margin-top:18px}
+.charts>div{min-width:0}
+.frame{position:relative;max-width:760px}
+.frame svg{display:block;width:100%;height:auto;touch-action:pan-y}
+.tip{position:absolute;pointer-events:none;background:#fff;border:1px solid var(--line);box-shadow:0 4px 14px #0e2d3726;border-radius:8px;padding:8px 11px;font-size:.85rem;display:grid;white-space:nowrap;z-index:2}
+.legend{list-style:none;display:flex;flex-wrap:wrap;gap:6px 16px;padding:0;margin:6px 0;font-size:.9rem;color:#49636a}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.table{overflow:auto;max-height:430px;border:1px solid var(--line);border-radius:10px;margin:10px 0}
+.table table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:.93rem}
+.table th,.table td{padding:7px 11px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}
+.table th{position:sticky;top:0;background:#edf6f2;z-index:1}
+.table input{min-width:110px;min-height:34px}
+.num{text-align:right!important}
+.chosen td{background:#fff7e7}
+.guide ol{padding-left:1.4em;display:grid;gap:9px;max-width:74ch}
+.guide details{border-top:1px solid var(--line);padding:12px 0}
+.guide summary{cursor:pointer;font-weight:700}
+.guide pre{background:#f3f7f5;padding:12px;border-radius:8px;overflow:auto}
+@media(max-width:640px){.frame text{font-size:16px}}

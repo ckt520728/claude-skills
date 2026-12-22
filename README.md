@@ -2,6 +2,16 @@
 
 A collection of custom Claude Code skills.
 
+### multimodal-research-engine
+
+The ICMOL 2026 multimodal research engine as a Next.js app (Supabase optional), plus the workflow for extending and publishing it.
+- 3D structures in the AlphaFold DB style: Mol* cartoon, atom and surface views, pLDDT colours, PAE box selection highlighted in 3D, any UniProt accession, and peptide mapping via `/structures/?acc=…&peptides=…`.
+- FragPipe / TMT-Integrator page: reads `psm.tsv` and `tmt-report` in the browser, checks batch effects, compares two groups and links proteins to their 3D structure. The re-aggregation is a teaching version, not validated against official TMT-Integrator output.
+- Keeps the six synthetic analysis cases and the MS3D demo from the earlier engine.
+- 14 pitfalls, e.g. Mol* near-plane clipping on first load, AlphaFold DB returning 403 to the default curl user agent, and one static export serving both GitHub Pages and Vercel.
+- Live: https://ckt520728.github.io/kidney-cognition-lab/icmol/
+- Skill folder: `multimodal-research-engine/` (start with `SKILL.md`; app in `app/`). Bundle: `multimodal-research-engine.skill`
+
 ### medical-litigation-brief
 
 Drafts a verified Taiwan civil-court filing (答辯狀 / 聲請鑑定狀 / 調查證據聲請) from scanned medical records. Facts come from a page-cited fact ledger built from the scans themselves; earlier AI "interpretation notes" are treated only as leads.

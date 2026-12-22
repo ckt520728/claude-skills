@@ -1,0 +1,111 @@
+{
+  "summary": {
+    "input_rows": 9,
+    "input_subjects": 3,
+    "valid_rows": 9,
+    "research": "BLOCKED"
+  },
+  "records": [
+    {
+      "subject_id": "A",
+      "visit_id": "U0",
+      "acquired_at": "2026-01-01 00:00:00+00:00",
+      "value": 2.0,
+      "status": "可比較",
+      "delta": null
+    },
+    {
+      "subject_id": "A",
+      "visit_id": "U1",
+      "acquired_at": "2026-01-08 00:00:00+00:00",
+      "value": 4.0,
+      "status": "可比較",
+      "delta": 2.0
+    },
+    {
+      "subject_id": "A",
+      "visit_id": "U2",
+      "acquired_at": "2026-01-15 00:00:00+00:00",
+      "value": null,
+      "status": "無法採樣",
+      "delta": null
+    },
+    {
+      "subject_id": "B",
+      "visit_id": "U0",
+      "acquired_at": "2026-01-01 00:00:00+00:00",
+      "value": 2.0,
+      "status": "可比較",
+      "delta": null
+    },
+    {
+      "subject_id": "B",
+      "visit_id": "U1",
+      "acquired_at": "2026-01-08 00:00:00+00:00",
+      "value": 4.0,
+      "status": "可比較",
+      "delta": 2.0
+    },
+    {
+      "subject_id": "B",
+      "visit_id": "U2",
+      "acquired_at": "2026-01-15 00:00:00+00:00",
+      "value": null,
+      "status": "未檢出",
+      "delta": null
+    },
+    {
+      "subject_id": "C",
+      "visit_id": "U0",
+      "acquired_at": "2026-01-01 00:00:00+00:00",
+      "value": 2.0,
+      "status": "可比較",
+      "delta": null
+    },
+    {
+      "subject_id": "C",
+      "visit_id": "U1",
+      "acquired_at": "2026-01-08 00:00:00+00:00",
+      "value": 4.0,
+      "status": "可比較",
+      "delta": 2.0
+    },
+    {
+      "subject_id": "C",
+      "visit_id": "U2",
+      "acquired_at": "2026-01-15 00:00:00+00:00",
+      "value": null,
+      "status": "漏採",
+      "delta": null
+    }
+  ],
+  "qc": [
+    {
+      "row": 4,
+      "subject_id": "A",
+      "field": "value",
+      "reason": "無法採樣",
+      "action": "中斷連線"
+    },
+    {
+      "row": 7,
+      "subject_id": "B",
+      "field": "value",
+      "reason": "未檢出",
+      "action": "中斷連線"
+    },
+    {
+      "row": 10,
+      "subject_id": "C",
+      "field": "value",
+      "reason": "漏採",
+      "action": "中斷連線"
+    }
+  ],
+  "case": "V2c",
+  "rows": 9,
+  "subjects": 3,
+  "modalities": [],
+  "simulated": true,
+  "run_id": "V2c-9e05e3b56bd94194"
+}

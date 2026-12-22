@@ -1,0 +1,11 @@
+﻿model,n,total,rate
+baseline,123,123,1.0
+structured,123,123,1.0
+fluid,123,123,1.0
+early,123,123,1.0
+boost,123,123,1.0
+without_structured,123,123,1.0
+without_fluid,123,123,1.0
+late,123,123,1.0
+stack,123,123,1.0
+fallback,123,123,1.0

@@ -1,0 +1,4 @@
+﻿row,subject_id,field,reason,action
+4,A,value,無法採樣,中斷連線
+7,B,value,未檢出,中斷連線
+10,C,value,漏採,中斷連線
