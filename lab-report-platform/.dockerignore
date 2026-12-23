@@ -1,0 +1,6 @@
+.git
+.env
+node_modules
+e2e
+backups
+__pycache__

@@ -1,0 +1,3 @@
+{% extends "core/base.html" %}{% block title %}回報問題{% endblock %}
+{% block content %}<h1>回報問題</h1><form method="post" class="card stack">{% csrf_token %}{{ form.page }}<label class="f">{{ form.text.label }}{{ form.text }}</label><p class="sub">請寫下當時在做什麼、看到什麼、原本預期什麼。請勿填寫真實病患資料。</p>
+{% if error %}<div class="err" role="alert">{{ error }}</div>{% endif %}<div class="row"><button class="p">送出</button><a class="btn" href="{% url 'home' %}">取消</a></div></form>{% endblock %}

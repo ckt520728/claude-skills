@@ -1,0 +1,7 @@
+{% extends "core/base.html" %}{% block title %}核對照片辨識結果{% endblock %}
+{% block content %}<h1>核對照片辨識結果</h1><p>以下資料由照片辨識,可能有錯,空白表示無法辨識。請對照原圖修正。確認前,報告尚未上傳。</p>
+{% if draft.blurry %}<div class="note a"><b>第 {% for n in draft.blurry %}{{ n }}{% if not forloop.last %}、{% endif %}{% endfor %} 張照片可能模糊。</b>若看不清楚檢驗數值,請取消後重拍。</div>{% endif %}
+<div class="g2 viewer"><div><iframe class="doc" src="{% url 'draft_file' draft.pk %}#navpanes=0&amp;view=FitH" title="照片合併後的報告"></iframe><p><a class="btn" href="{% url 'draft_file' draft.pk %}" target="_blank" rel="noopener">看不到照片時,在新分頁開啟</a></p></div><div class="card">
+<form method="post" class="stack">{% csrf_token %}<label class="f">姓名{{ form.name }}</label><label class="f">病歷號{{ form.mrn }}</label><label class="f">身分證字號{{ form.national_id }}</label><label class="f">報告日期{{ form.date }}</label><p class="sub">檢驗數值不做辨識,閱讀報告時請看原圖。</p><label class="c">{{ form.ok }}我已逐項對照原圖</label>
+{% if error %}<div class="err" role="alert">{{ error }}</div>{% endif %}{% if ack %}<input type="hidden" name="ack" value="{{ ack }}">{% endif %}<button class="p">確認並上傳</button></form>
+<form method="post" style="margin-top:.8rem">{% csrf_token %}<button name="discard" value="1">取消,重新拍照</button></form></div></div>{% endblock %}

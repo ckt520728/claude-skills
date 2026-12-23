@@ -1,0 +1,6 @@
+{% extends "core/base.html" %}{% block title %}發布公告{% endblock %}
+{% block content %}<h1>發布公告</h1><div class="note a"><b>請勿在公告中填寫病患姓名、病歷號或身分證字號。</b></div>
+<form method="post" class="card stack">{% csrf_token %}<label class="f">{{ form.title.label }}{{ form.title }}</label><label class="f">{{ form.body.label }}{{ form.body }}</label>
+<div class="g g3"><label class="f">{{ form.audience.label }}{{ form.audience }}</label><label class="f">{{ form.start.label }}{{ form.start }}</label><label class="f">{{ form.end.label }}{{ form.end }}</label></div>
+<label class="c">{{ form.important }}{{ form.important.label }}</label><label class="c">{{ form.on_login }}{{ form.on_login.label }}</label>
+{% if error %}<div class="err" role="alert">{{ error }}</div>{% endif %}<div class="row"><button class="p">發布</button><a class="btn" href="{% url 'board' %}">取消</a></div></form>{% endblock %}

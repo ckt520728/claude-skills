@@ -1,0 +1,9 @@
+{% extends "core/entry.html" %}{% block title %}登入{% endblock %}
+{% block card %}<div class="card"><h1>登入</h1><p class="sub">僅限院內人員與代檢單位人員使用。</p>
+<form method="post" class="stack">{% csrf_token %}
+<label class="f">帳號(身分證字號)<input name="national_id" autocomplete="username" required maxlength="20"></label>
+<label class="f">密碼<input name="password" type="password" autocomplete="current-password" required></label>
+{% if error %}<div class="err" role="alert">{{ error }}</div>{% endif %}<button class="p">登入</button></form>
+<p class="sub">忘記密碼請洽系統管理者。同一帳號最多同時在 {{ max_devices }} 台裝置登入,超過時會登出最久沒使用的裝置。</p></div>
+{% if news %}<section class="board" aria-label="電子看板"><h2>電子看板</h2>{% for a in news %}{% include "core/_news.html" %}{% endfor %}</section>{% endif %}
+{% if demo %}<div class="card"><h2>展示帳號</h2><p class="sub">密碼為 <b id="demo-password">{{ demo_password }}</b>,驗證碼為 123456。正式環境不會有這個區塊。</p>{% for u in demo %}<button type="button" class="acc" data-fill="{{ u.national_id }}"><b>{{ u.role_text }}</b>|{{ u.name }}({{ u.unit }}){% if u.must_change_password %},首次登入{% endif %}</button>{% endfor %}</div>{% endif %}{% endblock %}
