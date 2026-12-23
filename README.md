@@ -2,6 +2,15 @@
 
 A collection of custom Claude Code skills.
 
+### hospital-his-platform
+
+A reusable, stage-gated workflow for building an in-hospital web platform that exchanges data with a HIS, distilled from `lab-report-platform` below (Traditional Chinese). It runs from requirements interview and legal check, through prototype, build and independent verification, to a trial site and a go-live checklist.
+
+- Covers patient matching, critical values, corrected and voided reports, server-side permissions, append-only audit logs, and a replaceable HIS adapter with a simulated receiver
+- Includes stage prompts, rubric / deviation-log / `CLAUDE.md` templates, and `scripts/check_deid.py`, a read-only scan for identifiers and secrets before publishing
+- Not proven: no real HIS has been connected and no real patient data has been used. Re-check the regulations for every project
+- Skill folder: `hospital-his-platform/` (start with `SKILL.md`). Bundle: `hospital-his-platform.skill`
+
 ### lab-report-platform
 
 A hospital lab-report integration platform for send-out tests (Django 5.2, PostgreSQL, Docker; Traditional Chinese UI). The sending unit registers an order, the external lab returns the report as a PDF or phone photos, the clinical laboratory checks it against the original and files it to the patient, and staff search, view and export it to the HIS.
