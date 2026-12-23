@@ -2,6 +2,15 @@
 
 A collection of custom Claude Code skills.
 
+### lab-report-platform
+
+A hospital lab-report integration platform for send-out tests (Django 5.2, PostgreSQL, Docker; Traditional Chinese UI). The sending unit registers an order, the external lab returns the report as a PDF or phone photos, the clinical laboratory checks it against the original and files it to the patient, and staff search, view and export it to the HIS.
+- De-identified example: hospital, logo and lab names are placeholders. **Fictional data only.** The HIS side is an export interface with a mock receiver, not a live connection.
+- Safety rules enforced on the server: an upload never creates an order, nothing is filed automatically, each external lab sees only its own reports, and the audit log cannot be edited by the web app's database account.
+- Also covers critical-value call-backs, corrected and voided report reminders, TOTP second factor, a two-device limit per account, a notice board, backup/restore and a Google Cloud trial script.
+- Tests are named after acceptance criteria: 229 server tests, plus browser flows on desktop, phone and keyboard only.
+- Folder: `lab-report-platform/` (start with its `README.md`, in Chinese)
+
 ### multimodal-research-engine
 
 The ICMOL 2026 multimodal research engine as a Next.js app (Supabase optional), plus the workflow for extending and publishing it.

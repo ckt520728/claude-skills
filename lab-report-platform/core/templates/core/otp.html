@@ -1,0 +1,5 @@
+{% extends "core/entry.html" %}{% block title %}第二道驗證{% endblock %}
+{% block card %}<div class="card"><h1>第二道驗證</h1><p>請輸入手機驗證器 App 顯示的 6 位數字。</p><form method="post" class="stack">{% csrf_token %}
+<label class="f">驗證碼<input name="code" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" autocomplete="one-time-code" required autofocus></label>
+{% if error %}<div class="err" role="alert">{{ error }}</div>{% endif %}<div class="row"><button class="p">確認</button></div></form>
+<form method="post" action="{% url 'logout' %}">{% csrf_token %}<p><button>返回登入</button></p></form><p class="sub">更換手機時,請洽系統管理者重設。</p></div>{% endblock %}

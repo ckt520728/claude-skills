@@ -1,0 +1,29 @@
+# 在 Google Cloud Build 上執行全部測試,用於本機資源不足時。只使用虛構資料,不對外開放。
+# gcloud builds submit . --config deploy/test.yaml --ignore-file deploy/test.gcloudignore --project <專案> --region asia-east1
+options: {machineType: E2_HIGHCPU_8, logging: CLOUD_LOGGING_ONLY, env: [APP_IMAGE=lab:test]}
+timeout: 1500s
+steps:
+  - id: build
+    name: docker:28-cli
+    script: |
+      set -e
+      sh scripts/setup.sh >/dev/null
+      mkdir -p backups e2e/shots && chmod -R a+rwX backups e2e
+      docker compose build web
+  - id: server
+    name: docker:28-cli
+    waitFor: [build]
+    script: COMPOSE_PROJECT_NAME=labtest sh scripts/test.sh --tb=short
+  - id: browser
+    name: docker:28-cli
+    waitFor: [build]
+    script: |
+      set -e
+      docker run --rm --network host -v /workspace:/workspace -v /var/run/docker.sock:/var/run/docker.sock -w /workspace \
+        -e APP_IMAGE -e CHROME_PATH=/usr/bin/chromium-browser docker:28-cli sh -c \
+        "apk add -q --no-progress nodejs npm curl chromium font-noto-cjk && sh scripts/e2e.sh --keep"
+      sh scripts/test-restore.sh labe2e
+  - id: audit
+    name: docker:28-cli
+    waitFor: [build]
+    script: sh scripts/audit.sh || true

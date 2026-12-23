@@ -1,0 +1,12 @@
+{% extends "core/base.html" %}{% block title %}上傳報告{% endblock %}
+{% block content %}<h1>上傳報告</h1>{% if order %}<div class="card"><dl>{% include "core/_identity.html" %}</dl></div>
+{% if same %}<div class="note a"><b>這位病患還有其他尚未回報的送檢</b>,請確認沒有選錯:{% for o in same %}<br>{{ o.order_date|date:"Y-m-d" }}({% for i in o.items.all %}{{ i }} {% endfor %}){{ o.code }}{% endfor %}</div>{% endif %}
+{% else %}<div class="note a">這份報告會進入「待處理」,由檢驗科找出對應的送檢,不會自動新增送檢紀錄。</div>{% endif %}
+<div class="note r"><b>危急值請務必以電話通知送檢單位。</b>上傳不等於已通知。</div>
+<form method="post" enctype="multipart/form-data" class="card stack">{% csrf_token %}
+{% if need_lab %}<label class="f">代檢單位{{ form.lab }}</label>{% endif %}
+<label class="f">報告檔案<input type="file" name="files" accept=".pdf,.jpg,.jpeg,.png,.heic,.heif" multiple required></label><p class="sub">可選擇一個 PDF,或一到多張照片(JPG、PNG、HEIC),每檔上限 20 MB。多張照片會依選擇順序合併為一份 PDF,並可在下一步核對辨識結果。</p>
+{% if active %}<fieldset><legend>這筆送檢已有報告,這次上傳是</legend>{% if missing %}<label class="c"><input type="radio" name="kind" value="partial" required{% if post.kind == 'partial' %} checked{% endif %}>補齊其他項目</label>{% endif %}<label class="c"><input type="radio" name="kind" value="correction" required{% if post.kind == 'correction' %} checked{% endif %}>更正先前的報告</label></fieldset>{% endif %}
+<fieldset><legend>這份報告包含的檢驗項目</legend>{% for i in items %}<label class="c"><input type="checkbox" name="items" value="{{ i.pk }}"{% if i.pk|stringformat:"d" in checked %} checked{% endif %}>{{ i }}</label>{% endfor %}</fieldset>
+<label class="c"><input type="checkbox" name="critical"{% if post.critical %} checked{% endif %}>這份報告含有危急值</label><label class="c" id="called"><input type="checkbox" name="called"{% if post.called %} checked{% endif %}>我已打電話通知送檢單位(危急值必須勾選)</label>
+{% if error %}<div class="err" role="alert">{{ error }} 請重新選擇檔案後再送出。</div>{% endif %}<div class="row"><button class="p" data-busy="處理中,照片較多時需要一兩分鐘…">上傳</button><a class="btn" href="{% url 'home' %}">取消</a></div></form>{% endblock %}

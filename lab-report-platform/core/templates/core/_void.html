@@ -1,0 +1,1 @@
+<details class="d"><summary>作廢報告</summary><form class="box stack" method="post" action="{% url 'void' r.pk %}">{% csrf_token %}<p>作廢後不再顯示於查詢,也無法在平台上復原。資料仍會保留。</p><label class="f">作廢理由<input name="reason" required maxlength="200"></label><button class="d">確認作廢</button></form></details>

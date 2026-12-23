@@ -1,0 +1,1 @@
+<article class="news{% if a.important %} imp{% endif %}"><p>{% if a.important %}<span class="t r">重要</span>{% endif %}{% if a.is_new %}<span class="t b">新</span>{% endif %}<b>{{ a.title }}</b> <span class="sub">{{ a.start|date:"Y-m-d" }}</span></p><p class="nb">{{ a.body|linebreaksbr }}</p></article>

@@ -1,0 +1,1 @@
+{% if page.paginator.num_pages > 1 %}<div class="pages">{% if page.has_previous %}<a class="btn" href="?page={{ page.previous_page_number }}{{ extra }}">上一頁</a>{% endif %}<span>第 {{ page.number }} / {{ page.paginator.num_pages }} 頁</span>{% if page.has_next %}<a class="btn" href="?page={{ page.next_page_number }}{{ extra }}">下一頁</a>{% endif %}</div>{% endif %}

@@ -1,0 +1,14 @@
+Django==5.2.20
+psycopg[binary]==3.3.10
+argon2-cffi==25.1.0
+cryptography==51.0.1
+pyotp==2.12.5
+qrcode==8.3.1
+Pillow==13.0.0
+pillow-heif==1.9.0
+opencv-python-headless==5.1.0.95
+numpy==2.5.5
+pytesseract==0.3.13
+pypdf==7.4.2
+gunicorn==27.0.1
+whitenoise==6.12.0

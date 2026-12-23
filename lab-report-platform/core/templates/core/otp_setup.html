@@ -1,0 +1,5 @@
+{% extends "core/entry.html" %}{% block title %}設定手機驗證器{% endblock %}
+{% block card %}<div class="card"><h1>設定手機驗證器</h1><p>1. 在手機安裝 Google Authenticator 或 Microsoft Authenticator。</p><p>2. 用 App 掃描下方圖碼。</p><div class="qr" role="img" aria-label="驗證器設定圖碼">{{ qr }}</div>
+<details><summary>無法掃描,改用手動輸入</summary><div class="box"><p class="secret">{{ secret }}</p></div></details>
+<p>3. 輸入 App 顯示的 6 位數字。</p><form method="post" class="stack">{% csrf_token %}<label class="f">驗證碼<input name="code" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" autocomplete="one-time-code" required></label>
+{% if error %}<div class="err" role="alert">{{ error }}</div>{% endif %}<button class="p">完成設定</button></form></div>{% endblock %}

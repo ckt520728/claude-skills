@@ -1,0 +1,66 @@
+name: lab-report-platform
+x-web: &web
+  image: ${APP_IMAGE:-lab-report-platform:dev}
+  build: {context: ., target: dev}
+  environment: &env
+    SECRET_KEY: ${SECRET_KEY:?請先執行 scripts/setup}
+    FIELD_KEY: ${FIELD_KEY:?請先執行 scripts/setup}
+    DB_HOST: db
+    DB_NAME: lab
+    DB_USER: lab_app
+    DB_PASSWORD: ${DB_APP_PASSWORD:?}
+    ALLOWED_HOSTS: ${ALLOWED_HOSTS:-localhost,127.0.0.1}
+    HTTPS: ${HTTPS:-0}
+    DEMO_MODE: ${DEMO_MODE:-0}
+    TRIAL_MODE: ${TRIAL_MODE:-0}
+    MAX_DEVICES: ${MAX_DEVICES:-2}
+    NETWORK_MODE: ${NETWORK_MODE:-internal}
+    INTERNAL_NETWORKS: ${INTERNAL_NETWORKS:-}
+    TRUSTED_PROXY: ${TRUSTED_PROXY:-0}
+    REPORT_STORAGE: ${REPORT_STORAGE:-core.adapters.storage.LocalStorage}
+    OCR_ENGINE: ${OCR_ENGINE:-core.adapters.ocr.TesseractEngine}
+    HIS_ADAPTER: ${HIS_ADAPTER:-core.adapters.his.SimulatedReceiver}
+  volumes: [files:/data]
+x-owner: &owner
+  <<: *env
+  DB_USER: lab_owner
+  DB_PASSWORD: ${DB_OWNER_PASSWORD:?}
+services:
+  db:
+    image: postgres:17-alpine
+    # 資料庫錯誤紀錄不寫入欄位內容,避免留下個資
+    command: [postgres, -c, log_error_verbosity=terse, -c, log_min_error_statement=panic]
+    environment:
+      POSTGRES_DB: lab
+      POSTGRES_USER: lab_owner
+      POSTGRES_PASSWORD: ${DB_OWNER_PASSWORD:?}
+      APP_PASSWORD: ${DB_APP_PASSWORD:?}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./scripts/db-init.sh:/docker-entrypoint-initdb.d/10-app-role.sh:ro
+    healthcheck: {test: [CMD-SHELL, "pg_isready -h 127.0.0.1 -U lab_owner -d lab"], interval: 2s, timeout: 3s, retries: 40}
+  migrate:
+    <<: *web
+    environment: *owner
+    command: sh -c "python manage.py migrate --noinput && python manage.py setup_db_roles"
+    depends_on: {db: {condition: service_healthy}}
+  web:
+    <<: *web
+    command: sh scripts/start-web.sh
+    ports: ["127.0.0.1:${WEB_PORT:-8000}:8000"]
+    restart: unless-stopped
+    depends_on: {migrate: {condition: service_completed_successfully}}
+  test:
+    <<: *web
+    profiles: [tools]
+    environment: *owner
+    volumes: [".:/app:ro"]
+    command: python -m pytest -n 4 -q -p no:cacheprovider
+    depends_on: {db: {condition: service_healthy}}
+  owner:
+    <<: *web
+    profiles: [tools]
+    environment: *owner
+    volumes: ["files:/data", "./backups:/backups"]
+    depends_on: {db: {condition: service_healthy}}
+volumes: {pgdata: {}, files: {}}

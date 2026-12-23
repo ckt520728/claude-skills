@@ -1,0 +1,24 @@
+{% load static %}<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block title %}檢驗報告整合平台{% endblock %}|示範醫院</title>
+<link rel="stylesheet" href="{% static 'app.css' %}"><link rel="icon" href="{% static 'logo.png' %}">
+<script src="{% static 'app.js' %}" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要內容</a>
+{% if DEMO_MODE %}<div class="demo"><span>展示模式:只能使用虛構資料</span></div>{% endif %}
+{% if TRIAL_MODE %}<div class="demo"><span>試用版:請勿輸入真實病患資料</span>{% if user.is_authenticated and not user.must_change_password %}<a href="{% url 'feedback' %}?page={{ page_name }}">回報問題</a>{% endif %}</div>{% endif %}
+<header><div class="hin"><a class="brand" href="{% url 'home' %}"><img src="{% static 'logo.png' %}" width="202" height="52" alt="示範醫院"><span>檢驗報告整合平台</span></a>
+{% if user.is_authenticated %}<div class="who"><span>{{ user.name }}|{{ user.role_text }}|{{ user.unit }}</span><a class="btn" href="{% url 'password' %}">更改密碼</a><form method="post" action="{% url 'logout' %}">{% csrf_token %}<button>登出</button></form></div>{% endif %}</div></header>
+{% if nav %}<nav aria-label="主選單"><div>{% for name, label, n, on in nav %}<a href="{% url name %}"{% if on %} aria-current="page"{% endif %}>{{ label }}{% if n %}<span class="n">{{ n }}</span>{% endif %}</a>{% endfor %}</div></nav>{% endif %}
+<main id="main"{% block mainattr %}{% endblock %}>
+{% block aside %}{% endblock %}
+{% for m in messages %}<div class="note {% if m.tags == 'error' %}r{% else %}g1{% endif %}" role="{% if m.tags == 'error' %}alert{% else %}status{% endif %}">{{ m }}</div>{% endfor %}
+{% if corrections %}<div class="note a" role="status"><b>您看過的報告已有更正版,請重新查看:</b> {% for r in corrections %}<a href="{% url 'order' r.order.code %}">{{ r.order.code }}</a> {% endfor %}</div>{% endif %}
+{% if voided_seen %}<div class="note a" role="status"><b>您看過的報告已作廢,請勿作為判讀依據:</b> {% for o in voided_seen %}<a href="{% url 'order' o.code %}">{{ o.code }}</a> {% endfor %}</div>{% endif %}
+{% if show_board %}<section class="board" aria-label="電子看板"><h2>電子看板</h2>{% for a in board %}{% include "core/_news.html" %}{% empty %}<p class="sub">目前沒有公告。</p>{% endfor %}{% if board_more %}<p><a class="btn" href="{% url 'board' %}">查看另外 {{ board_more }} 則公告</a></p>{% endif %}</section>{% elif board %}<section class="row alert-news" aria-label="重要公告">{% for a in board %}<a class="btn" href="{% url 'board' %}">重要公告:{{ a.title }}</a>{% endfor %}{% if board_more %}<a class="btn" href="{% url 'board' %}">另有 {{ board_more }} 則重要公告</a>{% endif %}</section>{% endif %}
+{% block content %}{% endblock %}
+</main>
+</body></html>

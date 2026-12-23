@@ -1,0 +1,2 @@
+{% extends "core/base.html" %}{% block title %}尚未回報{% endblock %}
+{% block content %}<h1>尚未回報的送檢</h1><p>請選擇要回報的送檢。找不到時,請用下方按鈕上傳,由示範醫院檢驗科處理。</p>{% include "core/_list.html" with orders=page.object_list action='upload' %}{% include "core/_pages.html" %}<p><a class="btn" href="{% url 'upload_unmatched' %}">清單中找不到這位病患</a></p>{% endblock %}

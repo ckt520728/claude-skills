@@ -1,0 +1,10 @@
+{% extends "core/base.html" %}{% block title %}核對與歸戶{% endblock %}
+{% block content %}<a class="btn" href="{% url 'match' %}">← 返回</a><h1 style="margin-top:1rem">核對與歸戶</h1>{% if order.critical_open %}<div class="note r"><b>危急值未通知。</b>歸戶後仍須有通知紀錄才能完成。</div>{% endif %}
+<div class="g2 viewer"><div>{% for f in r.files.all %}{% if f.role == 'final' %}<iframe class="doc" src="{% url 'report_file' f.pk %}#navpanes=0&amp;view=FitH" title="報告內容"></iframe><p><a class="btn" href="{% url 'report_file' f.pk %}" target="_blank" rel="noopener">看不到報告時,在新分頁開啟</a></p>{% endif %}{% endfor %}</div>
+<div><div class="card"><h2>送檢登錄</h2><dl>{% include "core/_identity.html" %}</dl></div>
+<div class="card"><h2>報告上的資料</h2><p class="sub">請依報告原件填寫或核對,不要照抄上方的登錄資料。{% if r.doc_confirmed %}已由{{ r.uploaded_by }}對照過原件。{% else %}欄位若已帶出,是從 PDF 文字讀取。{% endif %}</p>
+{% if order.no_id_reason %}<div class="note">這位病患沒有證號({{ order.get_no_id_reason_display }}),改核對病歷號、姓名{% if order.no_id_reason == 'newborn' %}和出生日期{% endif %}。</div>{% endif %}
+<form method="post" class="stack">{% csrf_token %}<label class="f">姓名{{ form.name }}</label><label class="f">病歷號{{ form.mrn }}</label>{% if order.no_id_reason != 'newborn' and order.no_id_reason != 'unknown' %}<label class="f">身分證字號{{ form.national_id }}</label>{% endif %}{% if order.no_id_reason == 'newborn' or order.prior_identity %}<label class="f">出生日期{{ form.birth_date }}</label>{% endif %}
+{% if bad %}<div class="note r" role="alert"><b>{{ bad|join:"、" }}不一致,不能歸戶。</b>請先查明是送檢登錄有誤,還是報告有誤。</div>{% endif %}{% if error %}<div class="err" role="alert">{{ error }}</div>{% endif %}
+<label class="c">{{ form.ok }}我已對照報告原件,確認是這位病患的這次送檢</label><button class="p">核對並歸戶</button></form>
+<div class="row" style="margin-top:1rem"><a class="btn" href="{% url 'order_edit' order.code %}">送檢登錄有誤,修改</a>{% include "core/_void.html" %}</div></div></div></div>{% endblock %}
