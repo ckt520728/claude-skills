@@ -148,18 +148,20 @@ It runs on Claude or any OpenAI-compatible endpoint, in English or Traditional C
 
 ### cognitive_task_pilot_skill
 
-Simulate and analyse a cognitive-psychology task battery before (and while) running real participants. Ten headless virtual participants (SIM01–SIM10) run each task. Descriptive and inferential statistics are computed at the participant level with Holm correction, and each new participant's data is compared against the simulation baseline with quality checks.
+Simulate, quality-check and analyse a cognitive-psychology task battery before and while running real participants. First built for the 2026 Attention & Memory battery (35 tasks). Version 2.1 was checked against that project's 350 simulated sessions and its real task modules.
 
-It was first generated in Antigravity for the 2026 Attention & Memory battery (35 tasks), then audited and corrected in Claude Code. The rules it now enforces:
-- **One session per participant per cohort.** Repeat sessions, demo vs full presets and different task versions are never pooled.
-- **N < 2 or zero variance is reported as not estimable**, never as p = 0 or t = ∞. A missing primary DV is never silently swapped for another column.
-- **Each hypothesis declares its design.** `one_sample`; `between` (for example the M08 control − misled contrast, using Welch t and an exact label permutation); or `proportion` (one 0/1 value per person, Wilson CI).
-- **Direction warnings require the primary DV, N ≥ 2, p < .05 and the opposite sign.** The empirical/simulation ratio is only a note, because simulated effect sizes are set by whoever wrote the responder.
-- **Simulated summaries are exactly what `summarize` returns.** Responders add trial-level RT noise so that SIMs differ.
+- **Simulate:** headless virtual participants with trial-level noise and a separate random stream per participant and task.
+- **Check each new participant:** timeouts, anticipations, dropped frames, tab switches and chance-level accuracy are computed from the trials, so every task is covered. The report lists exclusion candidates and what was not checked.
+- **Analyse the group:** one session per participant per cohort, Holm correction, and a declared design per hypothesis (`one_sample`, `between`, `proportion`, `estimate`). N < 2 or zero variance is reported as not estimable, and a missing primary DV is never swapped for another column.
+- **Plan the study:** participants × trials trade-off, or a conservative estimate from real pilot data. Simulated effect sizes are refused.
+- **Check reliability:** split-half reliability of a condition difference.
+- **Calibrate a measure:** large simulated samples show whether the programmed effect is recovered and whether null data stay near 5% false positives. A simulated responder that reads a missing field now fails at once.
+- **Share it:** a starter website (Next.js, Supabase login and shared notes, Vercel) that shows group-level results only, with a permission test and a pre-share check. Step-by-step guide in `references/share-website.md`.
 
-Bundled files: `pilot_stats.py` (shared selection and statistics), an analysis template, an empirical-vs-simulation comparison report, a simulation template, and a SHA-256 verifier that actually fails on mismatch.
+Only 5 of the 35 literature benchmarks have been checked so far; the registry marks the rest as unverified.
 
-- Skill folder: `cognitive_task_pilot_skill/`
+- Skill folder: `cognitive_task_pilot_skill/` (start with `SKILL.md`; tests in `tests/`). Bundle: `cognitive-task-pilot.skill`
+- Session wrap-up and pitfalls: `2026-12-24_Cognitive_Task_Battery_Website_Lessons_and_Pitfalls.md`
 
 ### voice2txt (app)
 

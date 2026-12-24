@@ -1,0 +1,15 @@
+{
+  "title": "作業庫範例（請用 export_site_data.py 覆蓋）",
+  "familySize": 1,
+  "tasks": [
+    {
+      "id": "T01", "name": "範例：受試者內差值", "statement": "這是示範用的假說文字。", "metric": "example_cost_ms", "unit": "ms",
+      "design": "one_sample", "oneShot": false, "dvNote": null, "benchmark": null, "benchmarkStatus": "unverified",
+      "result": { "simulated": true, "n": 10, "estimate": 50, "ciLow": 40, "ciHigh": 60, "p": 0.0001, "pHolm": 0.0001, "note": "", "qcStatus": "NORMAL" }
+    },
+    {
+      "id": "T02", "name": "範例：只有第一次有效", "statement": "這項作業示範「可能成為受試者的人請不要閱讀」的提示。", "metric": "example_rate", "unit": "proportion",
+      "design": "proportion", "oneShot": true, "dvNote": null, "benchmark": null, "benchmarkStatus": "unverified", "result": null
+    }
+  ]
+}

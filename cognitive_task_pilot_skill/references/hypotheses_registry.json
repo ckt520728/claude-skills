@@ -13,7 +13,12 @@
     "unit": "items",
     "expectedDirection": "greater_than_zero",
     "expectedSign": "+",
-    "benchmark": "+2.0 ~ +4.5 items"
+    "benchmark": "+2.0 ~ +4.5 items",
+    "benchmark_check": {
+      "status": "conflict",
+      "note": "次級來源：12 字母陣列全部報告 3–4 個、部分報告推得 9–12 個可用，差值約 5–9 個，高於規劃參考值；請以 Sperling (1960) 原文與實際陣列大小重訂。",
+      "source": "https://faculty.college.emory.edu/sites/wyttenbach/psycog/mem/icon/index.html"
+    }
   },
   "M02": {
     "id": "M02",
@@ -29,7 +34,10 @@
     "unit": "proportion",
     "expectedDirection": "greater_than_zero",
     "expectedSign": "+",
-    "benchmark": "+15% ~ +35%"
+    "benchmark": "+15% ~ +35%",
+    "benchmark_check": {
+      "status": "unverified"
+    }
   },
   "M03": {
     "id": "M03",
@@ -45,7 +53,10 @@
     "unit": "proportion/log-ratio",
     "expectedDirection": "greater_than_zero",
     "expectedSign": "+",
-    "benchmark": "> 0.0"
+    "benchmark": "> 0.0",
+    "benchmark_check": {
+      "status": "unverified"
+    }
   },
   "M04": {
     "id": "M04",
@@ -61,7 +72,10 @@
     "unit": "proportion",
     "expectedDirection": "greater_than_zero",
     "expectedSign": "+",
-    "benchmark": "+25% ~ +50%"
+    "benchmark": "+25% ~ +50%",
+    "benchmark_check": {
+      "status": "unverified"
+    }
   },
   "M05": {
     "id": "M05",
@@ -77,7 +91,13 @@
     "unit": "ms/item",
     "expectedDirection": "greater_than_zero",
     "expectedSign": "+",
-    "benchmark": "30 ~ 50 ms/item"
+    "benchmark": "30 ~ 50 ms/item",
+    "chance": 0.5,
+    "benchmark_check": {
+      "status": "consistent",
+      "note": "Sternberg：37.9 ± 3.8 與 38.3 ± 6.1 ms／項，落在參考範圍內；序列竭盡搜尋只是其中一種解釋。",
+      "source": "https://www.sas.upenn.edu/~saul/hss.html"
+    }
   },
   "M06": {
     "id": "M06",
@@ -93,7 +113,12 @@
     "unit": "d′",
     "expectedDirection": "greater_than_zero",
     "expectedSign": "+",
-    "benchmark": "尚無本實作之實測參考範圍"
+    "benchmark": "尚無本實作之實測參考範圍",
+    "benchmark_check": {
+      "status": "different_metric",
+      "note": "統合分析（生成 − 閱讀）以答對比例差表示：整體 .102，再認 .144；本作業用 d′，不可直接套用。",
+      "source": "https://link.springer.com/10.3758/s13423-020-01762-3"
+    }
   },
   "M07": {
     "id": "M07",
@@ -109,7 +134,10 @@
     "unit": "proportion",
     "expectedDirection": "greater_than_zero",
     "expectedSign": "+",
-    "benchmark": "+15% ~ +35%"
+    "benchmark": "+15% ~ +35%",
+    "benchmark_check": {
+      "status": "unverified"
+    }
   },
   "M08": {
     "id": "M08",
@@ -131,7 +159,10 @@
     "unit": "proportion",
     "expectedDirection": "greater_than_zero",
     "expectedSign": "+",
-    "benchmark": "+0.05 ~ +0.20（control − misled）"
+    "benchmark": "+0.05 ~ +0.20（control − misled）",
+    "benchmark_check": {
+      "status": "unverified"
+    }
   },
   "M09": {
     "id": "M09",
@@ -147,7 +178,11 @@
     "unit": "proportion",
     "expectedDirection": "greater_than_zero",
     "expectedSign": "+",
-    "benchmark": "+0.10 ~ +0.30"
+    "benchmark": "+0.10 ~ +0.30",
+    "benchmark_check": {
+      "status": "unverified"
+    },
+    "dv_note": "主要 DV 只檢定內隱促發是否存在；「雙重分離」需要編碼方式 × 測驗形式的交互作用。"
   },
   "A01": {
     "id": "A01",
@@ -163,7 +198,10 @@
     "unit": "ms",
     "expectedDirection": "greater_than_zero",
     "expectedSign": "+",
-    "benchmark": "+25 ~ +65 ms"
+    "benchmark": "+25 ~ +65 ms",
+    "benchmark_check": {
+      "status": "unverified"
+    }
   },
   "A02": {
     "id": "A02",
@@ -179,7 +217,10 @@
     "unit": "items",
     "expectedDirection": "greater_than_zero",
     "expectedSign": "+",
-    "benchmark": "+1.5 ~ +3.5 items"
+    "benchmark": "+1.5 ~ +3.5 items",
+    "benchmark_check": {
+      "status": "unverified"
+    }
   },
   "A03": {
     "id": "A03",
@@ -195,7 +236,11 @@
     "unit": "ms",
     "expectedDirection": "greater_than_zero",
     "expectedSign": "+",
-    "benchmark": "+30 ~ +70 ms"
+    "benchmark": "+30 ~ +70 ms",
+    "chance": 0.5,
+    "benchmark_check": {
+      "status": "unverified"
+    }
   },
   "A04": {
     "id": "A04",
@@ -211,7 +256,11 @@
     "unit": "ms/item",
     "expectedDirection": "greater_than_zero",
     "expectedSign": "+",
-    "benchmark": "20 ~ 45 ms/item"
+    "benchmark": "20 ~ 45 ms/item",
+    "chance": 0.5,
+    "benchmark_check": {
+      "status": "unverified"
+    }
   },
   "A05": {
     "id": "A05",
@@ -227,7 +276,11 @@
     "unit": "ms",
     "expectedDirection": "greater_than_zero",
     "expectedSign": "+",
-    "benchmark": "+25 ~ +60 ms"
+    "benchmark": "+25 ~ +60 ms",
+    "chance": 0.5,
+    "benchmark_check": {
+      "status": "unverified"
+    }
   },
   "A06": {
     "id": "A06",
@@ -243,7 +296,11 @@
     "unit": "proportion",
     "expectedDirection": "greater_than_zero",
     "expectedSign": "+",
-    "benchmark": "+25% ~ +55%"
+    "benchmark": "+25% ~ +55%",
+    "benchmark_check": {
+      "status": "unverified"
+    },
+    "trial_accuracy": "secondary"
   },
   "A07": {
     "id": "A07",
@@ -259,7 +316,11 @@
     "unit": "ms/item",
     "expectedDirection": "greater_than_zero",
     "expectedSign": "+",
-    "benchmark": "+15 ~ +35 ms/item"
+    "benchmark": "+15 ~ +35 ms/item",
+    "chance": 0.5,
+    "benchmark_check": {
+      "status": "unverified"
+    }
   },
   "A08": {
     "id": "A08",
@@ -275,7 +336,11 @@
     "unit": "ms",
     "expectedDirection": "greater_than_zero",
     "expectedSign": "+",
-    "benchmark": "+60 ~ +150 ms"
+    "benchmark": "+60 ~ +150 ms",
+    "chance": 0.5,
+    "benchmark_check": {
+      "status": "unverified"
+    }
   },
   "A09": {
     "id": "A09",
@@ -291,7 +356,10 @@
     "unit": "ms",
     "expectedDirection": "greater_than_zero",
     "expectedSign": "+",
-    "benchmark": "+15 ~ +45 ms"
+    "benchmark": "+15 ~ +45 ms",
+    "benchmark_check": {
+      "status": "unverified"
+    }
   },
   "A10": {
     "id": "A10",
@@ -307,7 +375,10 @@
     "unit": "proportion",
     "expectedDirection": "greater_than_zero",
     "expectedSign": "+",
-    "benchmark": "+15% ~ +40%"
+    "benchmark": "+15% ~ +40%",
+    "benchmark_check": {
+      "status": "unverified"
+    }
   },
   "A11": {
     "id": "A11",
@@ -323,7 +394,11 @@
     "unit": "ms",
     "expectedDirection": "greater_than_zero",
     "expectedSign": "+",
-    "benchmark": "+20 ~ +50 ms"
+    "benchmark": "+20 ~ +50 ms",
+    "chance": 0.5,
+    "benchmark_check": {
+      "status": "unverified"
+    }
   },
   "A12": {
     "id": "A12",
@@ -340,7 +415,14 @@
     "unit": "proportion",
     "expectedDirection": "greater_than_zero",
     "expectedSign": "+",
-    "benchmark": "0.40 ~ 0.75"
+    "benchmark": "0.40 ~ 0.75",
+    "benchmark_check": {
+      "status": "conflict",
+      "note": "Mack & Rock (1998) 靜態十字作業約 25% 受試者沒看到，低於參考範圍 0.40–0.75。本作業的非預期刺激同樣在象限內（約 2.3°），建議以此重訂。",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5777565"
+    },
+    "trial_accuracy": "secondary",
+    "session_policy": "first"
   },
   "A13": {
     "id": "A13",
@@ -356,7 +438,10 @@
     "unit": "ms",
     "expectedDirection": "greater_than_zero",
     "expectedSign": "+",
-    "benchmark": "+15 ~ +40 ms"
+    "benchmark": "+15 ~ +40 ms",
+    "benchmark_check": {
+      "status": "unverified"
+    }
   },
   "A14": {
     "id": "A14",
@@ -369,10 +454,15 @@
       "zh-TW": "一致映射練習使字母算術從依加數大小線性增加之計數演算法，轉變為直接記憶實例提取，符合 Logan 實例理論與冪定律擬合。"
     },
     "dvKey": "instance_retrieval_transition_point",
-    "unit": "ms",
+    "unit": "block",
     "expectedDirection": "greater_than_zero",
     "expectedSign": "+",
-    "benchmark": "> 0"
+    "benchmark": "> 0",
+    "chance": 0.5,
+    "design": "estimate",
+    "benchmark_check": {
+      "status": "unverified"
+    }
   },
   "A15": {
     "id": "A15",
@@ -388,7 +478,14 @@
     "unit": "ms",
     "expectedDirection": "greater_than_zero",
     "expectedSign": "+",
-    "benchmark": "200 ~ 400 ms"
+    "benchmark": "200 ~ 400 ms",
+    "chance": 0.5,
+    "design": "estimate",
+    "benchmark_check": {
+      "status": "consistent",
+      "note": "Posner & Cohen (1984)、Samuel & Kat (2003)：IOR 約在 SOA 300 ms 出現，落在參考範圍內。",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3051188"
+    }
   },
   "A16": {
     "id": "A16",
@@ -404,7 +501,11 @@
     "unit": "index",
     "expectedDirection": "greater_than_zero",
     "expectedSign": "+",
-    "benchmark": "> 0.2"
+    "benchmark": "> 0.2",
+    "chance": 0.5,
+    "benchmark_check": {
+      "status": "unverified"
+    }
   },
   "A17": {
     "id": "A17",
@@ -420,7 +521,13 @@
     "unit": "°/s",
     "expectedDirection": "greater_than_zero",
     "expectedSign": "+",
-    "benchmark": "6.0 ~ 10.0 °/s"
+    "benchmark": "6.0 ~ 10.0 °/s",
+    "chance": 0.5,
+    "design": "estimate",
+    "benchmark_check": {
+      "status": "unverified"
+    },
+    "dv_note": "假說敘述的是追蹤數量上限，主要 DV 是 80% 正確率的速度閾值；兩者需分開分析。"
   },
   "A18": {
     "id": "A18",
@@ -436,7 +543,11 @@
     "unit": "ms",
     "expectedDirection": "greater_than_zero",
     "expectedSign": "+",
-    "benchmark": "+15 ~ +40 ms"
+    "benchmark": "+15 ~ +40 ms",
+    "chance": 0.5,
+    "benchmark_check": {
+      "status": "unverified"
+    }
   },
   "A19": {
     "id": "A19",
@@ -452,7 +563,11 @@
     "unit": "ms",
     "expectedDirection": "greater_than_zero",
     "expectedSign": "+",
-    "benchmark": "+30 ~ +80 ms"
+    "benchmark": "+30 ~ +80 ms",
+    "chance": 0.5,
+    "benchmark_check": {
+      "status": "unverified"
+    }
   },
   "A20": {
     "id": "A20",
@@ -468,7 +583,11 @@
     "unit": "ms",
     "expectedDirection": "greater_than_zero",
     "expectedSign": "+",
-    "benchmark": "+20 ~ +50 ms"
+    "benchmark": "+20 ~ +50 ms",
+    "chance": 0.5,
+    "benchmark_check": {
+      "status": "unverified"
+    }
   },
   "A21": {
     "id": "A21",
@@ -484,7 +603,12 @@
     "unit": "proportion",
     "expectedDirection": "greater_than_zero",
     "expectedSign": "+",
-    "benchmark": "+30% ~ +60%"
+    "benchmark": "+30% ~ +60%",
+    "benchmark_check": {
+      "status": "unverified"
+    },
+    "design": "estimate",
+    "dv_note": "blink_depth 取 lag 2、3 中較低的一個，抽樣誤差會讓它系統性偏高：沒有瞬脫時仍有 21–25% 達顯著（full preset，每研究 10 人，兩次獨立模擬各 200 個研究）。因此只給估計，不檢定。要檢定請改用 blink_depth_mean（設計文件亦建議）；是否正式更換主要 DV 由 PI 決定。"
   },
   "A22": {
     "id": "A22",
@@ -500,7 +624,10 @@
     "unit": "ms",
     "expectedDirection": "greater_than_zero",
     "expectedSign": "+",
-    "benchmark": "+15 ~ +40 ms"
+    "benchmark": "+15 ~ +40 ms",
+    "benchmark_check": {
+      "status": "unverified"
+    }
   },
   "A23": {
     "id": "A23",
@@ -516,7 +643,12 @@
     "unit": "ms/item",
     "expectedDirection": "greater_than_zero",
     "expectedSign": "+",
-    "benchmark": "10 ~ 30 ms/item"
+    "benchmark": "10 ~ 30 ms/item",
+    "chance": 0.5,
+    "benchmark_check": {
+      "status": "unverified"
+    },
+    "dv_note": "假說敘述的是正確率閾值 log-log 斜率（summary：log_log_accuracy_slope），主要 DV 卻是 RT 斜率；顯著的 RT 斜率不能支持此敘述。收案前由 PI 擇一。"
   },
   "A24": {
     "id": "A24",
@@ -532,7 +664,11 @@
     "unit": "ms/item",
     "expectedDirection": "greater_than_zero",
     "expectedSign": "+",
-    "benchmark": "+15 ~ +35 ms/item"
+    "benchmark": "+15 ~ +35 ms/item",
+    "chance": 0.5,
+    "benchmark_check": {
+      "status": "unverified"
+    }
   },
   "A25": {
     "id": "A25",
@@ -548,7 +684,11 @@
     "unit": "ms",
     "expectedDirection": "greater_than_zero",
     "expectedSign": "+",
-    "benchmark": "+30 ~ +70 ms"
+    "benchmark": "+30 ~ +70 ms",
+    "chance": 0.5,
+    "benchmark_check": {
+      "status": "unverified"
+    }
   },
   "A26": {
     "id": "A26",
@@ -564,6 +704,9 @@
     "unit": "proportion",
     "expectedDirection": "greater_than_zero",
     "expectedSign": "+",
-    "benchmark": "+0.15 ~ +0.35"
+    "benchmark": "+0.15 ~ +0.35",
+    "benchmark_check": {
+      "status": "unverified"
+    }
   }
 }
