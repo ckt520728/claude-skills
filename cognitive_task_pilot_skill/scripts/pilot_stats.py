@@ -3,11 +3,12 @@
 共用統計與資料選取（cognitive_task_pilot_skill；與網站 web/js/app/pilot-analysis.js 同一規則）。
 
 - select_sessions：只收完成場次、指定資料來源（實測／模擬）、同一 cohort，且每位受試者只取最新一場。
-- test_hypothesis：依 design（one_sample / between / proportion）計算；N < 2 或零變異一律不可估計（NaN），
+- test_hypothesis：依 design（one_sample / between / proportion / estimate）計算；N < 2 或零變異一律不可估計（NaN），
   絕不回報 p = 0 或 t = ±inf。
 - holm：只對可估計的檢定做 Holm-Bonferroni。
 """
 import itertools, json, math
+from datetime import datetime, timezone
 import numpy as np
 from scipy import stats
 
@@ -25,9 +26,22 @@ def cohort_key(s):
     return json.dumps([s.get('study_id') or '', s.get('task_version') or '', s.get('platform') or '', s.get('fidelity') or '', cfg], sort_keys=True)
 
 
-def select_sessions(sessions, task_id, simulation=False, cohort='largest'):
-    """回傳 (included, excluded_counts, cohort_key)。cohort='largest' 取人數最多的 cohort；None 不篩。"""
-    ex = {'incomplete': 0, 'source': 0, 'cohort': 0, 'missing_id': 0, 'duplicate': 0}
+def started(s):
+    """started_at 轉成可比較的時間；無法解析回傳 None（與網站 Date.parse 規則一致）。"""
+    try:
+        d = datetime.fromisoformat(str(s.get('started_at')).replace('Z', '+00:00'))
+    except ValueError:
+        return None
+    return d if d.tzinfo else d.replace(tzinfo=timezone.utc)
+
+
+def select_sessions(sessions, task_id, simulation=False, cohort='largest', metric=None):
+    """回傳 (included, excluded_counts, cohort_key)。
+
+    cohort：'largest' 取人數最多的 cohort（同人數取場次多者）；None 不篩；或直接給 cohort_key。
+    metric：給定時，缺該指標的場次先排除，再取每人最新一場（網站 analyzePilots 的順序）。
+    """
+    ex = {'incomplete': 0, 'source': 0, 'cohort': 0, 'missing_id': 0, 'missing': 0, 'duplicate': 0}
     pool = []
     for s in sessions:
         if s.get('task_id') != task_id:
@@ -43,16 +57,19 @@ def select_sessions(sessions, task_id, simulation=False, cohort='largest'):
     if cohort == 'largest':
         counts = {}
         for s in pool:
-            counts.setdefault(cohort_key(s), set()).add(s['participant_id'])
-        key = max(counts, key=lambda k: len(counts[k])) if counts else None
+            c = counts.setdefault(cohort_key(s), [set(), 0]); c[0].add(s['participant_id']); c[1] += 1
+        key = max(counts, key=lambda k: (len(counts[k][0]), counts[k][1])) if counts else None
     latest = {}
     for s in pool:
         if key is not None and cohort_key(s) != key:
             ex['cohort'] += 1; continue
+        when = started(s)
+        if when is None or (metric and not _num((s.get('summary') or {}).get(metric))):
+            ex['missing'] += 1; continue
         prev = latest.get(s['participant_id'])
         if prev is not None:
             ex['duplicate'] += 1
-        if prev is None or str(s.get('started_at', '')) > str(prev.get('started_at', '')):
+        if prev is None or when > started(prev):
             latest[s['participant_id']] = s
     return [latest[k] for k in sorted(latest)], ex, key
 
@@ -95,7 +112,7 @@ def test_hypothesis(included, hyp, metric=None):
         design = 'one_sample'
     out = dict(metric=key, design=design, n=0, estimate=NAN, sd=NAN, sem=NAN, ci95_low=NAN, ci95_high=NAN, t=NAN, df=NAN,
                p=NAN, effect_size=NAN, effect_size_type='', p_permutation=NAN, estimable=False, note='')
-    vals = [(s, s.get('summary', {}).get(key)) for s in included]
+    vals = [(s, (s.get('summary') or {}).get(key)) for s in included]
     vals = [(s, float(v)) for s, v in vals if _num(v)]
     if design == 'between':
         gk, (ga, gb) = hyp.get('groupKey', 'group'), hyp['groups']
@@ -124,6 +141,17 @@ def test_hypothesis(included, hyp, metric=None):
         return out
     n = len(x)
     out['n'] = n
+    if design == 'estimate':
+        # 門檻、時間點、區塊序號必為正值：檢定「> 0」永遠成立，因此只給估計與 CI，不給 p、不進 Holm 家族
+        out['note'] = '描述性估計（必為正值的量，對 0 檢定沒有意義）'
+        if n:
+            out['estimate'] = float(x.mean())
+        if n >= 2:
+            sd = float(x.std(ddof=1)); out['sd'] = sd
+            if sd > EPS * max(1.0, abs(out['estimate'])):
+                out['sem'] = sd / math.sqrt(n); h = stats.t.ppf(0.975, n - 1) * out['sem']
+                out.update(ci95_low=out['estimate'] - h, ci95_high=out['estimate'] + h)
+        return out
     if n:
         out['estimate'] = float(x.mean())
     if n >= 2:

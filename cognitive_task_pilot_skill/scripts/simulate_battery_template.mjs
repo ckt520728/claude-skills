@@ -15,6 +15,22 @@ import { writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 
+// 以字串雜湊產生種子：每個「受試者 × 作業」都不同。
+// 舊式 baseSeed + i*100 + 題號 會讓 M01 與 A01（同為 1）共用亂數序列。
+export function seedFor(...parts) {
+  let h = 2166136261;
+  for (const ch of parts.join('|')) { h = Math.imul(h ^ ch.codePointAt(0), 16777619); }
+  h = Math.imul(h ^ (h >>> 16), 2246822507);
+  h = Math.imul(h ^ (h >>> 13), 3266489909);
+  return (h ^ (h >>> 16)) >>> 0;
+}
+
+// RFC 4180：欄位內的雙引號要寫成兩個（JSON.stringify 的 \" 會讓 pandas／Excel 切錯欄）。
+export function csvField(v) {
+  const s = v === null || v === undefined ? '' : String(v);
+  return /[",\r\n]/.test(s) ? `"${s.replaceAll('"', '""')}"` : s;
+}
+
 export async function runBatterySimulation({
   projectRoot = process.cwd(),
   taskModules = {},
@@ -37,7 +53,7 @@ export async function runBatterySimulation({
   const allSessions = [], allTrials = [], executionAudit = [];
   for (let i = 1; i <= participantCount; i++) {
     const pid = `SIM${String(i).padStart(2, '0')}`;
-    const personRng = createRng(baseSeed + i);
+    const personRng = createRng(seedFor(baseSeed, pid));
     const ability = (personRng.random() - 0.5) * 0.16;
     const gain = 0.8 + personRng.random() * 0.4;
     const participantSessions = [];
@@ -45,7 +61,7 @@ export async function runBatterySimulation({
     for (const tid of taskIds) {
       const mod = taskModules[tid];
       if (!mod) { console.warn(`Module for task ${tid} not provided, skipping.`); continue; }
-      const rng = createRng(baseSeed + i * 100 + parseInt(tid.replace(/\D/g, '') || '0', 10));
+      const rng = createRng(seedFor(baseSeed, pid, tid));
       const noise = rng.fork('rt-noise');
       const custom = responders[tid];
       const responder = (req, plan) => {
@@ -59,7 +75,7 @@ export async function runBatterySimulation({
       const ov = typeof overrides[tid] === 'function' ? overrides[tid](i) : (overrides[tid] || {});
       const session = await runTaskHeadless(mod, { preset: presets[tid] || preset, seed: i, participant_id: pid, responder, overrides: ov });
       Object.assign(session, { session_id: `pilot-${pid}-${tid}`, data_source: 'simulation' });
-      session.simulation_provenance = { runner: 'cognitive_task_pilot_skill', ability, gain, rt_noise_sd: rtNoiseSd, ui_executed: false };
+      session.simulation_provenance = { runner: 'cognitive_task_pilot_skill', base_seed: baseSeed, ability, gain, rt_noise_sd: rtNoiseSd, ui_executed: false };
       const val = validateSession(session);
       if (!val.ok) throw new Error(`Session validation failed for ${pid} ${tid}: ${JSON.stringify(val.errors)}`);
 
@@ -82,7 +98,7 @@ export async function runBatterySimulation({
   writeFileSync(path.join(outDir, 'execution-audit.json'), JSON.stringify(executionAudit, null, 2), 'utf-8');
   if (allTrials.length) {
     const headers = Object.keys(allTrials[0]);
-    writeFileSync(path.join(outDir, 'trials.csv'), [headers.join(','), ...allTrials.map((r) => headers.map((h) => JSON.stringify(r[h] ?? '')).join(','))].join('\n'), 'utf-8');
+    writeFileSync(path.join(outDir, 'trials.csv'), [headers.join(','), ...allTrials.map((r) => headers.map((h) => csvField(r[h])).join(','))].join('\n'), 'utf-8');
   }
   console.log(`Simulation complete: ${allSessions.length} sessions, ${allTrials.length} trials -> ${outDir}`);
   return { sessions: allSessions, audit: executionAudit };
