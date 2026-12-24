@@ -4,7 +4,7 @@ import assert from 'node:assert/strict';
 import { mkdtempSync, mkdirSync, writeFileSync, readFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
-import { runBatterySimulation, seedFor, csvField } from '../scripts/simulate_battery_template.mjs';
+import { runBatterySimulation, seedFor, csvField, createFieldGuard } from '../scripts/simulate_battery_template.mjs';
 
 function project() {
   const root = mkdtempSync(path.join(tmpdir(), 'pilot-'));
@@ -39,4 +39,18 @@ test('CSV quoting follows RFC 4180', async () => {
   assert.equal(csvField('{"a":"b"}'), '"{""a"":""b""}"'); assert.equal(csvField(null), ''); assert.equal(csvField(3), '3');
   const root = project(); await run(root, 'c');
   assert.match(readFileSync(path.join(root, 'c/trials.csv'), 'utf8').split('\n')[1], /""cue""/);
+});
+test('a responder that reads a missing field fails instead of silently using undefined', async () => {
+  const root = project();
+  const go = (responder, extra) => runBatterySimulation({ projectRoot: root, outDir: path.join(root, 'd'), participantCount: 1, taskIds: ['M01'],
+    taskModules: { M01: { meta: { id: 'M01' } } }, responders: { M01: responder }, ...extra });
+  const wrong = (q, p) => ({ value: p.condition.search_type, rt_ms: 400 });
+  await assert.rejects(go(wrong), /M01 plan\.condition\.search_type 不存在；可用欄位：cue/);
+  await go(wrong, { strictFields: false });
+  await go((q, p) => ({ value: 'search_type' in p.condition ? 1 : p.condition.cue, rt_ms: 400 }));
+});
+test('the guard keeps object identity and leaves the original plan untouched', () => {
+  const view = createFieldGuard(); const plan = { condition: { a: 1 }, stimulus: { letters: ['X'] } };
+  assert.equal(view(plan, 'T').stimulus, view(plan, 'T').stimulus);
+  assert.equal(JSON.stringify(view(plan, 'T')), JSON.stringify(plan)); assert.equal(plan.condition.b, undefined);
 });

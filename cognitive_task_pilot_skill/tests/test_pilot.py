@@ -12,8 +12,10 @@ from pilot_common import load_registry, load_sessions  # noqa: E402
 from pilot_qc import task_qc  # noqa: E402
 from plan_sample_size import dz_ci, n_for_power, power_dz  # noqa: E402
 from split_half import split_half  # noqa: E402
+from check_calibration import null_rate, recovery  # noqa: E402
 from compare_empirical_pilot import run_comparison  # noqa: E402
 from analyze_battery_template import run_analysis  # noqa: E402
+from export_site_data import build, leaked_ids  # noqa: E402
 
 
 def trial(rt=500, correct=True, flags=(), practice=False, dropped=0):
@@ -48,6 +50,19 @@ class Selection(unittest.TestCase):
         self.assertEqual(len(inc), 3); self.assertEqual((ex['cohort'], ex['source']), (1, 1))
 
 
+    def test_first_policy_never_uses_a_later_exposure(self):
+        early, late = '2026-10-21T00:00:00Z', '2026-10-22T00:00:00Z'
+        d = [session('P1', at=late, summary={'m': 0}), session('P1', at=early, summary={'m': 1}),
+             session('P2', at=early, summary={'m': None}), session('P2', at=late, summary={'m': 0}),
+             session('P3', at=early, completion='partial'), session('P3', at=late, summary={'m': 0}),
+             session('P4', at=early, sim=True), session('P4', at=late, summary={'m': 0})]
+        inc, ex, _ = ps.select_sessions(d, 'A03', metric='m', policy='first')
+        self.assertEqual([(s['participant_id'], s['summary']['m']) for s in inc], [('P1', 1), ('P4', 0)])
+        self.assertEqual((ex['duplicate'], ex['missing'], ex['incomplete'], ex['source']), (3, 1, 1, 1))
+        with self.assertRaises(ValueError):
+            ps.select_sessions(d, 'A03', policy='frist')
+
+
 class Stats(unittest.TestCase):
     def test_one_sample_reference_values(self):
         inc = [session(f'P{i}', summary={'d': v}) for i, v in enumerate([10, 20, 30, 40, 50])]
@@ -59,6 +74,20 @@ class Stats(unittest.TestCase):
         for vals in ([5], [5, 5, 5]):
             r = ps.test_hypothesis([session(f'P{i}', summary={'d': v}) for i, v in enumerate(vals)], {'dvKey': 'd'})
             self.assertFalse(r['estimable']); self.assertTrue(math.isnan(r['p']))
+
+    def test_floating_point_noise_is_zero_variance(self):
+        noisy = [0.1 + 0.2, 0.3, 0.3, 0.1 + 0.2]
+        self.assertGreater(np.std(noisy, ddof=1), 0)
+        r = ps.test_hypothesis([session(f'P{i}', summary={'d': v}) for i, v in enumerate(noisy)], {'dvKey': 'd'})
+        self.assertFalse(r['estimable']); self.assertTrue(math.isnan(r['p']))
+        r = ps.test_hypothesis([session(f'P{i}', summary={'d': v * 1e6, 'group': 'ab'[i // 2]}) for i, v in enumerate(noisy)],
+                               {'dvKey': 'd', 'design': 'between', 'groups': ['a', 'b']})
+        self.assertFalse(r['estimable'])
+
+    def test_calibration_flags_a_worst_of_two_metric(self):
+        rng = np.random.default_rng(3); base, a, b = rng.normal(0, 1, (3, 4000))
+        self.assertLess(null_rate(base - (a + b) / 2)['ci'][0], 0.05); self.assertGreater(null_rate(base - np.minimum(a, b))['ci'][0], 0.05)
+        x = rng.normal(4.7, 1, 200); self.assertTrue(recovery(x, 4.7)['covers']); self.assertFalse(recovery(x, 6.85)['covers'])
 
     def test_estimate_design_has_ci_but_no_p(self):
         r = ps.test_hypothesis([session(f'P{i}', summary={'d': v}) for i, v in enumerate([7, 8, 9])], {'dvKey': 'd', 'design': 'estimate'})
@@ -141,6 +170,18 @@ class EndToEnd(unittest.TestCase):
         r = subprocess.run([sys.executable, SCRIPTS / 'plan_sample_size.py', '--pilot', d / 'inferential_metrics.csv'], capture_output=True)
         self.assertNotEqual(r.returncode, 0)
 
+    def test_site_export_is_group_level_only(self):
+        d = Path(tempfile.mkdtemp())
+        sess = [session(f'SUBJ-{i:03d}', summary={'flanker_low': 40 + 5 * i}) for i in range(6)]
+        (d / 'sessions.json').write_text(json.dumps(sess))
+        run_analysis(d, simulation=False)
+        site = build(d, 'T'); by = {t['id']: t for t in site['tasks']}
+        self.assertEqual(len(by), 35); self.assertIsNone(by['A05']['result']); self.assertTrue(by['A12']['oneShot'])
+        self.assertEqual((by['A03']['result']['n'], by['A03']['result']['simulated'], site['familySize']), (6, False, 1))
+        self.assertAlmostEqual(by['A03']['result']['estimate'], 52.5); self.assertEqual(leaked_ids(site, sess), [])
+        by['A03']['result']['note'] = '排除 SUBJ-003'
+        self.assertEqual(leaked_ids(site, sess), ['SUBJ-003'])
+
     def test_sessions_without_id_are_kept(self):
         d = Path(tempfile.mkdtemp()); a, b = session('P1'), session('P2'); del a['session_id'], b['session_id']
         (d / 's.jsonl').write_text('\n'.join(map(json.dumps, [a, b])))
@@ -154,8 +195,12 @@ class Registry(unittest.TestCase):
             self.assertEqual(h['id'], k); self.assertIn(h.get('design', 'one_sample'), ('one_sample', 'between', 'proportion', 'estimate'))
             self.assertIn(h['expectedDirection'], ('greater_than_zero', 'less_than_zero')); self.assertTrue(h['dvKey'])
             self.assertIn(h['benchmark_check']['status'], ('unverified', 'consistent', 'conflict', 'different_metric'))
+            self.assertIn(h.get('session_policy', 'latest'), ('latest', 'first'))
             if h['benchmark_check']['status'] != 'unverified':
                 self.assertTrue(h['benchmark_check']['source'].startswith('https://'))
+
+    def test_one_shot_and_biased_measures(self):
+        r = load_registry(); self.assertEqual(r['A12']['session_policy'], 'first'); self.assertEqual(r['A21']['design'], 'estimate')
 
 
 if __name__ == '__main__':

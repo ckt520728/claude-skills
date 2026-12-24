@@ -148,17 +148,20 @@ It runs on Claude or any OpenAI-compatible endpoint, in English or Traditional C
 
 ### cognitive_task_pilot_skill
 
-Simulate, quality-check and analyse a cognitive-psychology task battery before and while running real participants. First built for the 2026 Attention & Memory battery (35 tasks). Version 2.0 was checked against that project's 350 simulated sessions.
+Simulate, quality-check and analyse a cognitive-psychology task battery before and while running real participants. First built for the 2026 Attention & Memory battery (35 tasks). Version 2.1 was checked against that project's 350 simulated sessions and its real task modules.
 
 - **Simulate:** headless virtual participants with trial-level noise and a separate random stream per participant and task.
 - **Check each new participant:** timeouts, anticipations, dropped frames, tab switches and chance-level accuracy are computed from the trials, so every task is covered. The report lists exclusion candidates and what was not checked.
 - **Analyse the group:** one session per participant per cohort, Holm correction, and a declared design per hypothesis (`one_sample`, `between`, `proportion`, `estimate`). N < 2 or zero variance is reported as not estimable, and a missing primary DV is never swapped for another column.
 - **Plan the study:** participants × trials trade-off, or a conservative estimate from real pilot data. Simulated effect sizes are refused.
 - **Check reliability:** split-half reliability of a condition difference.
+- **Calibrate a measure:** large simulated samples show whether the programmed effect is recovered and whether null data stay near 5% false positives. A simulated responder that reads a missing field now fails at once.
+- **Share it:** a starter website (Next.js, Supabase login and shared notes, Vercel) that shows group-level results only, with a permission test and a pre-share check. Step-by-step guide in `references/share-website.md`.
 
 Only 5 of the 35 literature benchmarks have been checked so far; the registry marks the rest as unverified.
 
 - Skill folder: `cognitive_task_pilot_skill/` (start with `SKILL.md`; tests in `tests/`). Bundle: `cognitive-task-pilot.skill`
+- Session wrap-up and pitfalls: `2026-12-24_Cognitive_Task_Battery_Website_Lessons_and_Pitfalls.md`
 
 ### voice2txt (app)
 

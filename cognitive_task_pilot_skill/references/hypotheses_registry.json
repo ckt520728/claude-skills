@@ -421,7 +421,8 @@
       "note": "Mack & Rock (1998) 靜態十字作業約 25% 受試者沒看到，低於參考範圍 0.40–0.75。本作業的非預期刺激同樣在象限內（約 2.3°），建議以此重訂。",
       "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5777565"
     },
-    "trial_accuracy": "secondary"
+    "trial_accuracy": "secondary",
+    "session_policy": "first"
   },
   "A13": {
     "id": "A13",
@@ -605,7 +606,9 @@
     "benchmark": "+30% ~ +60%",
     "benchmark_check": {
       "status": "unverified"
-    }
+    },
+    "design": "estimate",
+    "dv_note": "blink_depth 取 lag 2、3 中較低的一個，抽樣誤差會讓它系統性偏高：沒有瞬脫時仍有 21–25% 達顯著（full preset，每研究 10 人，兩次獨立模擬各 200 個研究）。因此只給估計，不檢定。要檢定請改用 blink_depth_mean（設計文件亦建議）；是否正式更換主要 DV 由 PI 決定。"
   },
   "A22": {
     "id": "A22",

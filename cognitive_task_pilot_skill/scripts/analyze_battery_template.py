@@ -32,10 +32,11 @@ def run_analysis(out_dir_str, registry_path_str=None, simulation=True):
 
     rows, qc_out = [], {}
     for tid in tasks:
-        qc_inc, ex, key = select_sessions(sessions, tid, simulation=simulation)
         hyp = registry.get(tid)
+        policy = (hyp or {}).get('session_policy')
+        qc_inc, ex, key = select_sessions(sessions, tid, simulation=simulation, policy=policy)
         dv = (hyp or {}).get('dvKey')
-        included = select_sessions(sessions, tid, simulation=simulation, cohort=key, metric=dv)[0] if dv else qc_inc
+        included = select_sessions(sessions, tid, simulation=simulation, cohort=key, metric=dv, policy=policy)[0] if dv else qc_inc
         qc = task_qc(qc_inc, hyp)
         qc_out[tid] = qc
         pd.DataFrame([{'participant_id': s['participant_id'], **{k: v for k, v in s.get('summary', {}).items()
@@ -69,7 +70,7 @@ def run_analysis(out_dir_str, registry_path_str=None, simulation=True):
     # 描述統計
     desc = []
     for tid in tasks:
-        included, _, _ = select_sessions(sessions, tid, simulation=simulation)
+        included, _, _ = select_sessions(sessions, tid, simulation=simulation, policy=registry.get(tid, {}).get('session_policy'))
         df = pd.DataFrame([s.get('summary', {}) for s in included])
         for col in df.columns:
             arr = pd.to_numeric(df[col], errors='coerce').dropna().to_numpy(float)

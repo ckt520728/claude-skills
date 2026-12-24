@@ -6,7 +6,7 @@ Part of cognitive_task_pilot_skill
 
 新受試者資料進來時：計算描述／推論統計、與模擬基準對照，並執行品質檢查。
 規則：
-- 實測只收完成、非模擬、同一 cohort 的場次，每位受試者取最新一場；基準只收模擬場次。
+- 實測只收完成、非模擬、同一 cohort 的場次，每位受試者取一場（預設最新；session_policy = first 取最早）；基準只收模擬場次。
 - N < 2 或零變異：不可估計（不回報 p = 0）。登錄表 DV 缺失時不自動換指標。
 - 「效應反向」只在 N ≥ 2、p < .05 且方向相反時提出；狀態取最嚴重者，不被後續檢查覆寫。
 - 模擬效應量是反應器設定值：實測／模擬比率只作附註，不判定「設計缺陷」。
@@ -53,10 +53,10 @@ def run_comparison(empirical_input, baseline_input, out_dir_str, registry_path_s
     rows, diag_out, emp_pids = [], [], set()
     for tid in emp_tasks:
         hyp = registry.get(tid, {})
-        dv = hyp.get('dvKey')
-        qc_inc, ex, key = select_sessions(emp_all, tid, simulation=False)
-        included = select_sessions(emp_all, tid, simulation=False, cohort=key, metric=dv)[0] if dv and qc_inc else []
-        base_inc, _, _ = select_sessions(base_all, tid, simulation=True, metric=dv)
+        dv, policy = hyp.get('dvKey'), hyp.get('session_policy')
+        qc_inc, ex, key = select_sessions(emp_all, tid, simulation=False, policy=policy)
+        included = select_sessions(emp_all, tid, simulation=False, cohort=key, metric=dv, policy=policy)[0] if dv and qc_inc else []
+        base_inc, _, _ = select_sessions(base_all, tid, simulation=True, metric=dv, policy=policy)
         emp_pids.update(s['participant_id'] for s in qc_inc)
         state = task_qc(qc_inc, hyp)
         alerts, notes, checks = state['alerts'], state['notes'], state['checks']
