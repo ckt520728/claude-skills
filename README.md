@@ -2,6 +2,15 @@
 
 A collection of custom Claude Code skills.
 
+### line-patient-interface
+
+A workflow and tested starter for building a patient-facing interface on a LINE Official Account (Traditional Chinese). The patient sends a meal photo or text, the bot asks how much will be eaten, the server does the arithmetic, and the patient confirms before anything is saved.
+
+- Covers webhook signatures, one-time linking codes, per-patient message order, free local photo recognition with Ollama, a low-glucose rule that runs before every other rule, and go-live with only the webhook path public
+- `assets/starter/` is a single-file FastAPI + SQLite bot with 10 tests that need no LINE account or model
+- Not proven: the starter itself has not been connected to a live LINE account or model. Its food rows, wording and thresholds are examples that need clinical approval. **Synthetic data only**
+- Skill folder: `line-patient-interface/` (start with `SKILL.md`). Bundle: `line-patient-interface.skill`
+
 ### hospital-his-platform
 
 A reusable, stage-gated workflow for building an in-hospital web platform that exchanges data with a HIS, distilled from `lab-report-platform` below (Traditional Chinese). It runs from requirements interview and legal check, through prototype, build and independent verification, to a trial site and a go-live checklist.
